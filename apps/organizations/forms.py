@@ -1,29 +1,15 @@
 from django import forms
-from django.core.exceptions import ValidationError
 from django.utils.translation import gettext_lazy as _
-from PIL import Image
+
+from apps.core.images import check_image
 
 from .models import Organization
 from .roles import ROLE_DESCRIPTIONS, assignable_roles
 
-MAX_LOGO_BYTES = 2 * 1024 * 1024
-ALLOWED_LOGO_FORMATS = {"PNG", "JPEG", "WEBP"}
-
 
 def validate_logo(file) -> None:
-    if file.size > MAX_LOGO_BYTES:
-        raise ValidationError(_("The logo must be 2 MB or smaller."))
-    try:
-        file.seek(0)
-        with Image.open(file) as img:
-            fmt = img.format
-            img.verify()
-    except Exception as exc:  # noqa: BLE001
-        raise ValidationError(_("Upload a valid PNG, JPEG or WebP image.")) from exc
-    finally:
-        file.seek(0)
-    if fmt not in ALLOWED_LOGO_FORMATS:
-        raise ValidationError(_("Upload a valid PNG, JPEG or WebP image."))
+    """Any size is accepted; big logos are resized on save (``apps.core.images``)."""
+    check_image(file)
 
 
 class OrganizationCreateForm(forms.ModelForm):

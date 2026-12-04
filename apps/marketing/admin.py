@@ -5,7 +5,7 @@ from django.utils.translation import gettext_lazy as _
 from unfold.admin import ModelAdmin, TabularInline
 from unfold.decorators import display
 
-from .models import ContactMessage, ContactPage, Post, PostImage, Promo
+from .models import ContactMessage, ContactPage, FreeQRStats, Post, PostImage, Promo
 
 
 class PostImageInline(TabularInline):
@@ -231,3 +231,34 @@ class SeoSettingsAdmin(ModelAdmin):
 
     def has_delete_permission(self, request, obj=None):
         return False
+
+
+@admin.register(FreeQRStats)
+class FreeQRStatsAdmin(ModelAdmin):
+    """Read-only statistics page for the free (no sign-up) QR generator."""
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
+
+    def changelist_view(self, request, extra_context=None):
+        from django.template.response import TemplateResponse
+
+        from .free_stats import compute
+
+        if not self.has_view_permission(request):
+            from django.core.exceptions import PermissionDenied
+
+            raise PermissionDenied
+        context = {
+            **self.admin_site.each_context(request),
+            "opts": self.model._meta,
+            "title": _("Free QR generator statistics"),
+            "stats": compute(request.GET.get("period", "30")),
+        }
+        return TemplateResponse(request, "admin/marketing/free_qr_stats.html", context)

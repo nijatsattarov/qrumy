@@ -102,7 +102,9 @@ def graph(*nodes) -> str:
 # ------------------------------------------------------------------------------ events
 FUNNEL = ["tool_view", "qr_type_selected", "qr_generated", "qr_download_png",
           "qr_download_svg", "pricing_view", "cta_dynamic_click", "cta_upgrade_click",
-          "signup_completed", "signup_google", "subscription_started"]
+          "signup_completed", "signup_google", "subscription_started",
+          # free generator broken down by QR type (page = "type:<key>")
+          "qr_generated_type", "qr_download_type"]
 
 
 def traffic_source(request) -> str:

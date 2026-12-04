@@ -12,6 +12,7 @@ from PIL import Image
 
 from apps.audit_logs.services import record
 from apps.core import quotas
+from apps.core.images import shrink_upload
 from apps.notifications.services import notify, send_templated_email
 from apps.organizations.models import Membership
 
@@ -149,6 +150,7 @@ def validate_upload(upload, *, images_only=False) -> tuple[str, str]:
 
 
 def add_document(*, asset, actor, upload) -> AssetDocument:
+    upload = shrink_upload(upload)  # big photos are resized; PDFs are left as they are
     kind, content_type = validate_upload(upload)
     doc = AssetDocument.objects.create(
         organization=asset.organization, asset=asset, kind=kind, file=upload,
@@ -178,6 +180,7 @@ def report_fault(*, asset, category: str, description: str, priority: str, photo
                  reporter_name="", reporter_contact="", reported_by=None,
                  via_qr=False) -> FaultReport:
     if photo is not None:
+        photo = shrink_upload(photo)
         validate_upload(photo, images_only=True)
     path = loc_helpers.paths(asset.organization).get(asset.location_id, "")
     fault = FaultReport.objects.create(

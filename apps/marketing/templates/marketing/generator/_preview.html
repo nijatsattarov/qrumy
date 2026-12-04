@@ -3,7 +3,7 @@
 {% if sample %}<div class="qr-frame overflow-hidden rounded-xl opacity-25" aria-hidden="true">{{ sample|safe }}</div>{% endif %}
 <p class="{% if sample %}mt-3 text-center text-xs{% else %}flex aspect-square items-center justify-center rounded-xl border border-dashed border-line-strong p-6 text-center text-sm{% endif %} text-muted">{% translate "Fill in the fields and your QR code appears here." %}</p>
 {% else %}
-<div class="qr-frame overflow-hidden rounded-xl">{{ svg|safe }}</div>
+<div class="qr-frame overflow-hidden rounded-xl"{% if scannable and not problems %} data-gen-ok="{{ gen_type.key }}"{% endif %}>{{ svg|safe }}</div>
 {% if problems %}
   <div class="mt-3 space-y-1">{% for p in problems %}<p class="flex gap-2 text-xs text-danger">{% icon 'alert' 'size-4 shrink-0' %}{{ p }}</p>{% endfor %}</div>
 {% elif scannable %}

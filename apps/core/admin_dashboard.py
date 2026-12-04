@@ -96,6 +96,18 @@ def dashboard_callback(request, context):
          "note": _("%(n)s in the last 30 days") % {"n": _fmt(scans_30)},
          "href": "", "icon": "bar_chart"},
     ]
+    Event = _model("marketing.SiteEvent")  # noqa: N806
+    if Event is not None:
+        free = dict(Event.objects.filter(
+            day__gte=timezone.localdate() - timedelta(days=29),
+            name__in=["qr_generated", "qr_download_png", "qr_download_svg"])
+            .values_list("name").annotate(n=Sum("count")))
+        kpis.append({
+            "title": _("Free QR generator (30 days)"),
+            "value": _fmt(free.get("qr_generated", 0)),
+            "note": _("generated without sign-up · %(n)s downloads") % {
+                "n": _fmt(free.get("qr_download_png", 0) + free.get("qr_download_svg", 0))},
+            "href": _admin_url("marketing.FreeQRStats"), "icon": "bolt"})
     if Survey is not None:
         kpis.append({"title": _("Surveys"), "value": _fmt(Survey.objects.count()),
                      "note": _("%(n)s responses") % {"n": _fmt(Response.objects.count())},

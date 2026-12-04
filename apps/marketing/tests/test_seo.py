@@ -157,7 +157,7 @@ def test_funnel_events(client, django_capture_on_commit_callbacks):
     client.get("/qr-generator/fields/?type=sms", **UA)
     data = {"type": "text", "c-text": "hi", "page": "tool:text-qr-code-generator", **STYLE}
     client.post("/qr-generator/preview/", data, **UA)
-    client.post("/qr-generator/preview/", {**data, "counted": "1"}, **UA)  # same view: once
+    client.post("/qr-generator/preview/", {**data, "counted": "text"}, **UA)  # same view: once
     client.post("/qr-generator/download/svg/", data, **UA)
     client.post("/qr-generator/download/png/", data, **UA)
     client.get("/pricing/", **UA)
@@ -201,3 +201,35 @@ def test_seo_admin(client, make_user):
     assert "Pulsuz QR Kod Generatoru" in page  # built-in text shown
     assert client.get("/qadmin/marketing/seosettings/").status_code == 200
     assert "Müştəri cəlbi qıfı" in client.get("/qadmin/").content.decode()
+
+
+def test_free_generator_stats_by_type_and_admin_page(client, make_user):
+    from allauth.mfa.models import Authenticator
+
+    data = {"type": "wifi", "c-ssid": "Cafe", "c-security": "WPA", "c-password": "secret12",
+            "page": "home", **STYLE}
+    empty = client.post("/qr-generator/preview/", {"type": "wifi", "page": "home", **STYLE},
+                        **UA).content.decode()
+    assert "opacity-25" in empty and "data-gen-ok" not in empty  # the sample does not count
+    assert 'data-gen-ok="wifi"' in client.post("/qr-generator/preview/", data,
+                                               **UA).content.decode()
+    client.post("/qr-generator/preview/", {**data, "counted": "wifi"}, **UA)  # already counted
+    client.post("/qr-generator/download/png/", data, **UA)
+    client.post("/qr-generator/preview/", {"counted": "wifi", "type": "text", "c-text": "hi",
+                                           "page": "home", **STYLE}, **UA)
+    typed = {(e.name, e.page): e.count for e in
+             SiteEvent.objects.filter(name__in=["qr_generated_type", "qr_download_type"])}
+    assert typed == {("qr_generated_type", "type:wifi"): 1,
+                     ("qr_generated_type", "type:text"): 1,
+                     ("qr_download_type", "type:wifi"): 1}
+
+    url = "/qadmin/marketing/freeqrstats/"
+    staff = make_user(email="s@example.com", is_staff=True, is_superuser=True)
+    Authenticator.objects.create(user=staff, type=Authenticator.Type.TOTP, data={})
+    client.force_login(staff)
+    for period in ("7", "30", "all", "bogus"):
+        body = client.get(f"{url}?period={period}").content.decode()
+        assert "Wi-Fi" in body and "Mətn" in body
+    assert url in client.get("/qadmin/").content.decode()  # dashboard card links here
+    client.force_login(make_user(email="u@example.com"))
+    assert client.get(url).status_code == 404

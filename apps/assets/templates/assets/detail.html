@@ -121,7 +121,7 @@
       <form method="post" enctype="multipart/form-data" action="{% url 'asset_action' org_slug=current_organization.slug pk=asset.pk %}" class="space-y-3 p-5 {% if documents %}border-t border-line{% endif %}">{% csrf_token %}<input type="hidden" name="action" value="document">
         {{ document_form.file.as_field_group }}
         <button class="btn btn-secondary btn-sm">{% icon 'upload' 'size-4' %}{% translate "Upload" %}</button>
-        <p class="text-xs text-muted">{% translate "Manuals, invoices or photos. PDF, PNG, JPEG or WebP, up to 10 MB. Files are private to your team." %}</p>
+        <p class="text-xs text-muted">{% translate "Manuals, invoices or photos. PDF up to 10 MB; large photos are resized automatically. Files are private to your team." %}</p>
       </form>
       {% endif %}
     </section>

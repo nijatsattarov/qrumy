@@ -104,8 +104,10 @@ def generator_preview(request):
                       {"empty": True, "sample": sample, "gen_type": t})
     problems = contrast_problems(style)
     scannable = not problems and is_scannable(content, style, logo)
-    if scannable and request.POST.get("counted") != "1":
+    # The page sends back the type it already counted, so each type counts once per view.
+    if scannable and request.POST.get("counted") != t.key:
         _track(request, "qr_generated")
+        _track(request, "qr_generated_type", page=f"type:{t.key}")
     return render(request, "marketing/generator/_preview.html", {
         "svg": render_svg(content, style, logo), "problems": problems,
         "scannable": scannable, "gen_type": t})
@@ -128,6 +130,7 @@ def generator_download(request, fmt: str):
         return redirect(back)
     name = f"qrumy-{t.key}"
     _track(request, "qr_download_svg" if fmt == "svg" else "qr_download_png")
+    _track(request, "qr_download_type", page=f"type:{t.key}")
     if fmt == "svg":
         resp = HttpResponse(render_svg(content, style, logo), content_type="image/svg+xml")
         resp["Content-Disposition"] = f'attachment; filename="{name}.svg"'

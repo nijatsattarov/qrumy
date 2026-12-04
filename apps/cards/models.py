@@ -1,32 +1,19 @@
 """Qrumy Card: digital business cards for people and companies."""
 
 from django.conf import settings
-from django.core.exceptions import ValidationError
 from django.db import models
 from django.utils.translation import gettext_lazy as _
-from PIL import Image
 
+from apps.core.images import check_image
 from apps.core.models import TenantModel
 from apps.core.utils import generate_token
 
-MAX_IMAGE_BYTES = 5 * 1024 * 1024
 MAX_GALLERY = 12
 
 
 def validate_image(file) -> None:
-    if file.size > MAX_IMAGE_BYTES:
-        raise ValidationError(_("The image must be 5 MB or smaller."))
-    try:
-        file.seek(0)
-        with Image.open(file) as img:
-            fmt = img.format
-            img.verify()
-    except Exception as exc:  # noqa: BLE001
-        raise ValidationError(_("Upload a valid PNG, JPEG or WebP image.")) from exc
-    finally:
-        file.seek(0)
-    if fmt not in ("PNG", "JPEG", "WEBP"):
-        raise ValidationError(_("Upload a valid PNG, JPEG or WebP image."))
+    """Any size is accepted; big photos are resized on save (``apps.core.images``)."""
+    check_image(file)
 
 
 def card_upload_to(instance, filename: str) -> str:

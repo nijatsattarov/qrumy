@@ -274,7 +274,8 @@ document.addEventListener("click", (event) => {
 });
 
 // Anonymous funnel counters (no cookies, no personal data): CTA clicks on public pages,
-// and "QR generated" counted once per page view.
+// and "QR generated" counted once per QR type per page view (the faded sample shown
+// before the fields are filled in is not a generated code and does not count).
 (function () {
   const root = document.querySelector("[data-track-endpoint]");
   const endpoint = root && root.dataset.trackEndpoint;
@@ -288,9 +289,11 @@ document.addEventListener("click", (event) => {
     if (el) send(el.dataset.track);
   });
   document.addEventListener("htmx:afterSwap", (event) => {
-    if (event.target && event.target.id === "gen-preview" && event.target.querySelector(".qr-frame svg")) {
+    const ok = event.target && event.target.id === "gen-preview" &&
+      event.target.querySelector("[data-gen-ok]");
+    if (ok) {
       const flag = document.querySelector("[data-gen-counted]");
-      if (flag) flag.value = "1";
+      if (flag) flag.value = ok.dataset.genOk;
     }
   });
 })();

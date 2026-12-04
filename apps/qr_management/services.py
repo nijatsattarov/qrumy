@@ -7,6 +7,7 @@ from django.utils.translation import gettext as _
 
 from apps.audit_logs.services import record
 from apps.core import quotas
+from apps.core.images import shrink_upload
 
 from .engine import QRStyle, contrast_problems, is_scannable
 from .files import validate_hosted_file
@@ -51,6 +52,7 @@ def check_design(content: str, style: QRStyle, logo: bytes | None) -> None:
 
 
 def _attach_file(qr: QRCode, upload, actor) -> None:
+    upload = shrink_upload(upload)  # big photos are resized; PDFs are left as they are
     content_type = validate_hosted_file(upload, qr.type_def.hosted_file,
                                         quotas.get_limit(qr.organization, "qr.file_mb"))
     HostedFile.objects.filter(qr_code=qr).delete()

@@ -4,7 +4,7 @@
 <div class="card">
   <div class="card-header"><h2 class="section-title">{% translate "Photo gallery" %}</h2><span class="text-xs text-muted">{{ photos|length }} / {{ max_gallery }}</span></div>
   <div class="card-body space-y-5">
-    <p class="text-sm text-muted">{% translate "Show your products, work, office or team. Up to 12 photos, 5 MB each." %}</p>
+    <p class="text-sm text-muted">{% translate "Show your products, work, office or team. Up to 12 photos. Large photos are resized automatically." %}</p>
     {% if photos|length < max_gallery %}
     <form method="post" enctype="multipart/form-data" action="{% url 'card_photo_add' org_slug=current_organization.slug pk=card.pk %}" class="grid items-end gap-3 rounded-xl border border-dashed border-line-strong bg-canvas p-4 sm:grid-cols-[1fr_1fr_auto]">
       {% csrf_token %}

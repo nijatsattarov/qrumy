@@ -8,7 +8,7 @@
       {% csrf_token %}
       <input type="hidden" name="next" value="{{ request.path }}">
       <input type="hidden" name="page" value="{{ seo.page|default:'home' }}">
-      <input type="hidden" name="counted" value="0" data-gen-counted>
+      <input type="hidden" name="counted" value="" data-gen-counted>
       <div class="space-y-8 p-5 sm:p-7">
         <div>
           <h2 class="flex items-center gap-2 text-lg font-semibold"><span class="inline-flex size-6 items-center justify-center rounded-full bg-navy-900 text-xs text-white">1</span>{% translate "Choose the content" %}</h2>

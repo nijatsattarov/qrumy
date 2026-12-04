@@ -1,13 +1,15 @@
 from django import forms
 from django.core.exceptions import ValidationError
 from django.utils.translation import gettext_lazy as _
-from PIL import Image
+
+from apps.core.images import check_image, shrink_upload
 
 from .engine.style import QRStyle, StyleError
 from .models import Folder, QRCode
 from .types import DYNAMIC, STATIC
 
 MAX_LOGO_BYTES = 1024 * 1024
+LOGO_MAX_SIDE = 1024
 
 
 class QRMetaForm(forms.Form):
@@ -78,13 +80,12 @@ class StyleForm(forms.Form):
     def clean_logo(self):
         logo = self.cleaned_data.get("logo")
         if logo and hasattr(logo, "content_type"):
+            check_image(logo)
+            # Any size is accepted: the logo sits in a small part of the code, so it is
+            # stored and embedded at a modest size.
+            logo = shrink_upload(logo, max_side=LOGO_MAX_SIDE, target_bytes=MAX_LOGO_BYTES)
             if logo.size > MAX_LOGO_BYTES:
                 raise ValidationError(_("The logo must be 1 MB or smaller."))
-            logo.seek(0)
-            with Image.open(logo) as img:
-                if img.format not in ("PNG", "JPEG", "WEBP"):
-                    raise ValidationError(_("Upload a PNG, JPEG or WebP image."))
-            logo.seek(0)
         return logo
 
     def style(self) -> QRStyle:

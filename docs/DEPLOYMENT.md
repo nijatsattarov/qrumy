@@ -159,3 +159,17 @@ raw IP is hashed with a daily salt and never stored.
 | `beat` | Celery beat: drains the scan buffer every 15 s, purges old raw scans |
 | `db` | PostgreSQL 16 |
 | `redis` | cache, sessions, Celery broker |
+
+### Uploads
+Photos and images of any size up to 25 MB are accepted and made smaller by the app before
+they are stored (at most 2048 px on the long side, about 1.5 MB, phone rotation fixed,
+EXIF/GPS metadata removed; QR logos at most 1024 px / 1 MB). PDFs are not changed and still
+follow their own limits. Nginx therefore allows request bodies up to 30 MB
+(`client_max_body_size 30m` in `docker/nginx/qrumy.conf`). If you put another proxy in front
+(for example Hostinger's or Cloudflare's), allow at least 30 MB there too, otherwise big
+photos fail with "413 Request Entity Too Large" before they reach the app.
+
+### Free QR generator statistics
+Admin → Marketing → "Free QR generator statistics" shows codes generated and downloaded
+without sign-up (by day, QR type, page and language) for 7 / 30 / 90 days, 12 months or all
+time. A summary card is on the admin dashboard. Anonymous counters only, no cookies.
