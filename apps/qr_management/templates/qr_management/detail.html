@@ -68,6 +68,7 @@
   </aside>
 
   <div class="min-w-0 space-y-6">
+    {% if event %}{% include "qr_management/_event_guests.html" %}{% endif %}
     {% if analytics %}
     <section class="card">
       <div class="card-header flex-wrap">

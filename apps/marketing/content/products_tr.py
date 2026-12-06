@@ -38,7 +38,7 @@ PRODUCTS = {
     "digital-business-card": _p(
         "QR Kodlu Dijital Kartvizit – Qrumy Card",
         "QR kodlu dijital kartvizit oluşturun: fotoğraf, telefonlar, e-posta, web sitesi, "
-        "harita, sosyal bağlantılar ve galeri. Kişi tek dokunuşla kaydedilir. Betada ücretsiz.",
+        "harita, sosyal bağlantılar ve galeri. Tek dokunuşla kaydedilir. Betada ücretsiz.",
         "QR Kodlu Dijital Kartvizit",
         "Qrumy Card, bir kişi veya şirket için mobil iletişim sayfasıdır. Yaka kartı, masa "
         "veya kâğıt kartvizitteki tek bir QR kod onu açar; ziyaretçiler kişinizi tek "
@@ -223,4 +223,43 @@ PRODUCTS = {
           "Qrumy Card ise “Kişiyi kaydet”, fotoğraf, harita ve galeri içeren tam bir iletişim "
           "sayfasıdır.")],
         "Çoklu bağlantı sayfası", "Telefonda sosyal bağlantılı Qrumy çoklu bağlantı sayfası"),
+    "event-qr-code": _p(
+        "Etkinlik QR Kodu – Kayıt, Takvime Ekle ve Check-in | Qrumy",
+        "Etkinlik QR kodu oluşturun: misafirler tek taramayla kayıt olur, etkinliği Google, "
+        "Apple veya Outlook takvimine ekler, bilet ve hatırlatma alır. Betada ücretsiz.",
+        "Kayıt ve Check-in Özellikli Etkinlik QR Kodu",
+        "Tek tarama etkinlik sayfanızı açar: tarih, mekân, harita ve çevrim içi bağlantı. "
+        "Misafirler kayıt olur, etkinliği takvimine ekler ve ekibinizin girişte taradığı QR "
+        "kodlu bir bilet alır.",
+        [("Tek taramayla kayıt", "Misafirler kendi telefonlarında ad ve e-postayla kayıt olur "
+          "— uygulama gerekmez. Kontenjan belirleyin, dolunca kayıt kapanır."),
+         ("Her takvime", "Google Takvim ve Outlook.com bağlantıları, Apple Takvim ve Outlook "
+          "için .ics dosyası — doğru saat diliminde."),
+         ("Bilet ve check-in", "Her misafir kişisel QR kodlu bir bilet alır. Ekibiniz onu "
+          "telefon kamerasıyla tarar ve “Check-in” düğmesine dokunur."),
+         ("Hatırlatma ve geri bildirim", "Bir gün önce otomatik e-posta hatırlatması, "
+          "etkinlikten sonra da geri bildirim bağlantısı — örneğin bir Qrumy anketi.")],
+        ["Dinamik bir QR kod oluşturun ve “Etkinlik” türünü seçin: ad, tarih, saat dilimi, "
+         "mekân veya çevrim içi bağlantı.",
+         "Kaydı açın, kontenjanı ve isterseniz geri bildirim bağlantısını ekleyin.",
+         "Kodu davetiyelere, afişlere ve yaka kartlarına basın. Kayıtları ve check-in'leri QR "
+         "kodun sayfasında izleyin ve CSV olarak indirin."],
+        ["Buluşmalar, atölyeler ve konferanslar", "Restoran ve otel etkinlikleri",
+         "Okul, üniversite ve topluluk etkinlikleri", "Ürün lansmanları ve açık kapı günleri"],
+        [("Etkinlik QR kodu nedir?", "Tarih, yer ve ayrıntıların bulunduğu bir etkinlik "
+          "sayfasını açan QR koddur. Misafirler orada kayıt olur, etkinliği takvime ekler ve "
+          "bilet alır."),
+         ("Misafirler etkinliği takvime ekleyebilir mi?", "Evet. Sayfada Google Takvim ve "
+          "Outlook.com düğmeleri ile Apple Takvim, Outlook ve diğer takvimlerle çalışan bir "
+          ".ics dosyası bulunur."),
+         ("Check-in nasıl çalışır?", "Her misafir QR kodlu bir bilet bağlantısı alır. Qrumy'ye "
+          "giriş yapmış bir ekip üyesi onu telefon kamerasıyla tarar ve “Check-in” düğmesine "
+          "dokunur. Misafirleri paneldeki listeden de işaretleyebilirsiniz."),
+         ("Kendi bilet sayfamı kullanabilir miyim?", "Evet. Harici bir kayıt bağlantısı "
+          "ekleyin; sayfada Qrumy kaydı yerine “Kayıt ol” düğmesi görünür."),
+         ("Statik bir sürümü var mı?", "Evet. Statik etkinlik QR kodu etkinliğin kendisini "
+          "saklar ve telefon onu takvime eklemeyi önerir. Kayıt, bilet ve istatistik "
+          "içermez.")],
+        "Etkinlik QR kodu", "Telefonda kayıt ve takvime ekle düğmeleri olan Qrumy etkinlik "
+        "sayfası"),
 }

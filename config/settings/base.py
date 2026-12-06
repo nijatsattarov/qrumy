@@ -179,15 +179,16 @@ SOCIALACCOUNT_EMAIL_AUTHENTICATION = True
 SOCIALACCOUNT_EMAIL_AUTHENTICATION_AUTO_CONNECT = True
 
 # ---------------------------------------------------------------------------
-# i18n — English (default), Azerbaijani, Russian, Turkish, German
+# i18n — English (default), Azerbaijani, Russian, Turkish, German, Hindi
 # ---------------------------------------------------------------------------
 LANGUAGE_CODE = "en"
 LANGUAGES = [("en", _("English")), ("az", _("Azerbaijani")), ("ru", _("Russian")),
-             ("tr", _("Turkish")), ("de", _("German"))]
+             ("tr", _("Turkish")), ("de", _("German")), ("hi", _("Hindi"))]
 # Each language's own name (language menus) and its Open Graph locale.
 LANGUAGE_NATIVE_NAMES = {"en": "English", "az": "Azərbaycanca", "ru": "Русский",
-                         "tr": "Türkçe", "de": "Deutsch"}
-OG_LOCALES = {"en": "en_US", "az": "az_AZ", "ru": "ru_RU", "tr": "tr_TR", "de": "de_DE"}
+                         "tr": "Türkçe", "de": "Deutsch", "hi": "हिन्दी"}
+OG_LOCALES = {"en": "en_US", "az": "az_AZ", "ru": "ru_RU", "tr": "tr_TR", "de": "de_DE",
+              "hi": "hi_IN"}
 # locale/ is ours (makemessages writes there); locale_vendor/ holds Azerbaijani
 # translations for third-party packages that ship none (django-unfold).
 LOCALE_PATHS = [BASE_DIR / "locale", BASE_DIR / "locale_vendor"]
@@ -316,6 +317,8 @@ CELERY_BEAT_SCHEDULE = {
         "task": "apps.analytics.tasks.process_scan_buffer", "schedule": 15.0},
     "analytics-purge-old-scans": {
         "task": "apps.analytics.tasks.purge_old_scans", "schedule": 60 * 60 * 6},
+    "qr-event-emails": {
+        "task": "apps.qr_management.tasks.send_event_emails", "schedule": 60 * 15},
 }
 
 # ---------------------------------------------------------------------------

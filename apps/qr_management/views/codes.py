@@ -22,6 +22,7 @@ from ..engine import QRStyle, contrast_problems, is_scannable, render_png, rende
 from ..forms import SORTS, STATUS_FILTERS, QRMetaForm, StyleForm
 from ..models import SHORT_CODE_LENGTH, Folder, HostedFile, QRCode, Tag
 from ..types import DYNAMIC, TYPES, listed_types, payload_from_form
+from . import attendees
 
 PER_PAGE = 24
 
@@ -239,6 +240,7 @@ def qr_detail(request, org_slug, pk):
         "hosted_file": HostedFile.objects.filter(qr_code=qr).first()
         if qr.type_def.hosted_file else None,
         "periods": PERIODS,
+        "event": attendees.summary(qr) if qr.qr_type == "event" and qr.is_dynamic else None,
     })
 
 

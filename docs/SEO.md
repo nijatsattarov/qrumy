@@ -3,18 +3,18 @@
 Full audit, keyword map and deployment notes: [SEO_AUDIT.md](SEO_AUDIT.md).
 
 ## What is in place
-- **Five languages**: English (no prefix), Azerbaijani `/az/`, Russian `/ru/`, Turkish `/tr/`,
-  German `/de/`. Public pages, tool pages and product pages are translated; the dashboard
+- **Six languages**: English (no prefix), Azerbaijani `/az/`, Russian `/ru/`, Turkish `/tr/`,
+  German `/de/`, Hindi `/hi/`. Public pages, tool pages and product pages are translated; the dashboard
   is EN/AZ (other languages fall back to English). A page whose text exists only in another
   language (legal, contact, an empty blog list) is `noindex`, has no hreflang and is not in
   the sitemap.
-- **Product landing pages** (`apps/marketing/seo_products.py`, RU/TR/DE in
+- **Product landing pages** (`apps/marketing/seo_products.py`, RU/TR/DE/HI in
   `apps/marketing/content/`): `/dynamic-qr-code-generator/`, `/digital-business-card/`,
   `/digital-menu/`, `/qr-code-survey/`, `/event-lead-capture/`,
-  `/qr-code-asset-management/`, `/multi-link-page/` — only for released modules
+  `/qr-code-asset-management/`, `/multi-link-page/`, `/event-qr-code/` — only for released modules
   (`QRUMY_AVAILABLE_MODULES`), otherwise 404. Admin page keys: `product:<slug>`.
 - **Free QR generator without an account** on the homepage and on 10 landing pages, each for
-  its own search intent (all five languages): `/qr-code-generator/`, `/url-qr-code-generator/`,
+  its own search intent (all six languages): `/qr-code-generator/`, `/url-qr-code-generator/`,
   `/wifi-qr-code-generator/`, `/email-qr-code-generator/`, `/phone-qr-code-generator/`,
   `/whatsapp-qr-code-generator/`, `/sms-qr-code-generator/`, `/vcard-qr-code-generator/`,
   `/location-qr-code-generator/`, `/text-qr-code-generator/` (Azerbaijani: `/az/…`).

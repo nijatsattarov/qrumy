@@ -132,6 +132,10 @@ def _respond(request, info, code):
         return _no_store(render(request, "qr_management/public/app.html", {"info": info}))
     if kind == "file":
         return _serve_file(request, info)
+    if info["type"] == "event":
+        from .event_views import page
+
+        return page(request, info, code)
     template = f"qr_management/public/{info['type']}.html"
     return _no_store(render(request, template, {"info": info, "p": info["payload"],
                                                 "code": code}))
@@ -174,5 +178,9 @@ def preview_landing(request, org_slug, pk):
     info = _build_info(qr)
     if info["kind"] != "landing":
         raise Http404
+    if qr.qr_type == "event":
+        from .event_views import page
+
+        return page(request, info, qr.short_code, preview=True)
     return render(request, f"qr_management/public/{qr.qr_type}.html",
                   {"info": info, "p": qr.payload, "code": qr.short_code, "preview": True})

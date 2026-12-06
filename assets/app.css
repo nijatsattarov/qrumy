@@ -31,7 +31,7 @@
    Design tokens — change the brand here; everything else follows.
 ------------------------------------------------------------------- */
 @theme {
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif;
 
   --color-navy-950: #0a1126;
   --color-navy-900: #101B3A;   /* primary */

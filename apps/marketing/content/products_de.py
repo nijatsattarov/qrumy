@@ -219,4 +219,47 @@ PRODUCTS = {
           "konzentriert sich auf Links. Eine Qrumy Card ist eine vollständige Kontaktseite mit "
           "„Kontakt speichern“, Foto, Karte und Galerie.")],
         "Multi-Link-Seite", "Qrumy-Multi-Link-Seite mit Social Links auf einem Handy"),
+    "event-qr-code": _p(
+        "Event-QR-Code – Anmeldung, Kalender & Check-in | Qrumy",
+        "Erstellen Sie einen Event-QR-Code: Gäste melden sich mit einem Scan an, speichern den "
+        "Termin in Google, Apple oder Outlook, erhalten Ticket und Erinnerung. Gratis.",
+        "Event-QR-Code mit Anmeldung und Check-in",
+        "Ein Scan öffnet Ihre Event-Seite: Datum, Ort, Karte und Online-Link. Gäste melden "
+        "sich an, speichern den Termin im Kalender und erhalten ein Ticket mit QR-Code, das Ihr "
+        "Team am Eingang scannt.",
+        [("Anmeldung mit einem Scan", "Gäste melden sich mit Name und E-Mail auf dem eigenen "
+          "Handy an — ohne App. Legen Sie Plätze fest; ist alles belegt, schließt die "
+          "Anmeldung."),
+         ("In jeden Kalender", "Links für Google Kalender und Outlook.com sowie eine .ics-Datei "
+          "für Apple Kalender und Outlook — in der richtigen Zeitzone."),
+         ("Tickets und Check-in", "Jeder Gast erhält ein Ticket mit persönlichem QR-Code. Ihr "
+          "Team scannt es mit der Handykamera und tippt auf „Einchecken“."),
+         ("Erinnerung und Feedback", "Eine automatische E-Mail-Erinnerung am Vortag und nach "
+          "dem Event ein Feedback-Link — zum Beispiel zu einer Qrumy-Umfrage.")],
+        ["Erstellen Sie einen dynamischen QR-Code und wählen Sie „Event“: Name, Datum, "
+         "Zeitzone, Ort oder Online-Link.",
+         "Aktivieren Sie die Anmeldung, legen Sie Plätze fest und fügen Sie bei Bedarf einen "
+         "Feedback-Link hinzu.",
+         "Drucken Sie den Code auf Einladungen, Plakate und Namensschilder. Verfolgen Sie "
+         "Anmeldungen und Check-ins auf der Seite des QR-Codes und exportieren Sie sie als "
+         "CSV."],
+        ["Meetups, Workshops und Konferenzen", "Events in Restaurants und Hotels",
+         "Schul-, Hochschul- und Vereinsveranstaltungen", "Produktvorstellungen und Tage der "
+         "offenen Tür"],
+        [("Was ist ein Event-QR-Code?", "Ein QR-Code, der eine Event-Seite mit Datum, Ort und "
+          "Details öffnet. Dort melden sich Gäste an, speichern den Termin und erhalten ein "
+          "Ticket."),
+         ("Können Gäste den Termin im Kalender speichern?", "Ja. Die Seite hat Buttons für "
+          "Google Kalender und Outlook.com sowie eine .ics-Datei für Apple Kalender, Outlook "
+          "und andere Kalender-Apps."),
+         ("Wie funktioniert der Check-in?", "Jeder Gast erhält einen Ticket-Link mit QR-Code. "
+          "Ein bei Qrumy angemeldetes Teammitglied scannt ihn mit der Handykamera und tippt auf "
+          "„Einchecken“. Gäste lassen sich auch in der Liste im Dashboard einchecken."),
+         ("Kann ich meine eigene Ticketseite nutzen?", "Ja. Fügen Sie einen externen "
+          "Anmeldelink hinzu, dann zeigt die Seite statt der Qrumy-Anmeldung einen Button "
+          "„Anmelden“."),
+         ("Gibt es eine statische Version?", "Ja. Ein statischer Event-QR-Code enthält den "
+          "Termin selbst, und das Handy bietet an, ihn im Kalender zu speichern. Anmeldung, "
+          "Tickets und Statistiken gibt es dabei nicht.")],
+        "Event-QR-Code", "Qrumy-Event-Seite mit Anmeldung und Kalender-Buttons auf einem Handy"),
 }

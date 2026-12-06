@@ -1,0 +1,44 @@
+{% extends "qr_management/public/base.html" %}
+{% load i18n qrumy %}
+{% block title %}{% translate "Ticket" %} · {{ p.title }}{% endblock %}
+{% block page %}
+<div class="mb-4">{% include "components/messages.html" %}</div>
+{% if can_check_in %}
+<section class="card mb-4 border-2 {% if guest.checked_in_at %}border-success{% else %}border-accent-500{% endif %} p-5">
+  <p class="text-xs font-medium uppercase tracking-wide text-muted">{% translate "Check-in" %}</p>
+  <p class="mt-1 text-lg font-semibold">{{ guest.name }}{% if guest.guests > 1 %} · {% blocktranslate count n=guest.guests %}{{ n }} person{% plural %}{{ n }} people{% endblocktranslate %}{% endif %}</p>
+  {% if guest.checked_in_at %}
+    <p class="mt-1 flex items-center gap-1.5 text-sm text-[#166534]">{% icon 'check' 'size-4' %}{% blocktranslate with t=guest.checked_in_at|date:"j M, H:i" %}Checked in {{ t }}{% endblocktranslate %}</p>
+    <form method="post" action="{% url 'qr_event_check_in' code=code token=guest.token %}" class="mt-3">{% csrf_token %}<input type="hidden" name="undo" value="1"><button class="btn btn-secondary btn-sm">{% translate "Undo check-in" %}</button></form>
+  {% else %}
+    <form method="post" action="{% url 'qr_event_check_in' code=code token=guest.token %}" class="mt-3">{% csrf_token %}<button class="btn btn-primary w-full">{% translate "Check in" %}</button></form>
+  {% endif %}
+</section>
+{% endif %}
+
+<article class="card overflow-hidden text-center">
+  <div class="bg-navy-900 px-6 py-5 text-white">
+    <p class="text-xs font-medium uppercase tracking-wide text-white/70">{% translate "Your ticket" %}</p>
+    <h1 class="mt-1 text-xl font-semibold leading-tight text-white">{{ p.title }}</h1>
+  </div>
+  <div class="px-6 py-5">
+    <p class="text-lg font-semibold">{{ guest.name }}</p>
+    {% if guest.guests > 1 %}<p class="text-sm text-muted">{% blocktranslate count n=guest.guests %}{{ n }} person{% plural %}{{ n }} people{% endblocktranslate %}</p>{% endif %}
+    <div class="mx-auto mt-4 w-56 [&_svg]:h-auto [&_svg]:w-full" role="img" aria-label="{% translate 'Check-in QR code' %}">{{ svg|safe }}</div>
+    <p class="mt-2 text-xs text-muted">{% if guest.checked_in_at %}{% translate "Checked in. Enjoy the event!" %}{% else %}{% translate "Show this code at the entrance." %}{% endif %}</p>
+  </div>
+  <dl class="divide-y divide-line border-t border-line text-left text-sm">
+    {% if when_start %}<div class="flex gap-3 px-6 py-3"><dt class="text-muted">{% icon 'calendar' 'size-5' %}</dt><dd><span class="capitalize">{{ when_start|date:"l, j F Y" }}</span><br><span class="text-muted">{{ when_start|time:"H:i" }}–{{ when_end|time:"H:i" }} · {{ tz_label }}</span></dd></div>{% endif %}
+    {% if location %}<div class="flex gap-3 px-6 py-3"><dt class="text-muted">{% icon 'pin' 'size-5' %}</dt><dd>{{ location }}</dd></div>{% endif %}
+  </dl>
+</article>
+{% if state != "ended" %}
+<div class="mt-4 grid grid-cols-3 gap-2">
+  <a href="{{ google_url }}" rel="noopener noreferrer nofollow" class="btn btn-secondary btn-sm">Google</a>
+  <a href="{% url 'qr_event_ics' code=code %}" class="btn btn-secondary btn-sm">Apple</a>
+  <a href="{{ outlook_url }}" rel="noopener noreferrer nofollow" class="btn btn-secondary btn-sm">Outlook</a>
+</div>
+{% endif %}
+<p class="mt-4 text-center text-xs text-muted">{% translate "Keep this page: the link is your ticket. We also emailed it to you." %}</p>
+<p class="mt-2 text-center text-sm"><a href="{% url 'qr_scan' code=code %}">{% translate "Event details" %}</a></p>
+{% endblock %}

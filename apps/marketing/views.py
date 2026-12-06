@@ -88,8 +88,8 @@ FAQ = [
      _("Yes. Invite colleagues to your organization and give each person a role — Owner, Admin, "
        "Manager, Member or Viewer. Each organization's data is private to that organization.")),
     (_("Which languages is Qrumy available in?"),
-     _("The website and public pages are available in English, Azerbaijani, Russian, Turkish "
-       "and German. The dashboard is fully translated into English and Azerbaijani. You can "
+     _("The website and public pages are available in English, Azerbaijani, Russian, Turkish, "
+       "German and Hindi. The dashboard is fully translated into English and Azerbaijani. You can "
        "switch the language at any time.")),
 ]
 

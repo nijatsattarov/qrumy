@@ -6,6 +6,7 @@
 {% elif t == "location" %}{{ p.label|default:"" }} ({{ p.latitude }}, {{ p.longitude }})
 {% elif t == "vcard" %}{{ p.first_name }} {{ p.last_name }}{% if p.organization %} · {{ p.organization }}{% endif %}
 {% elif t == "text" %}{{ p.text|truncatechars:120 }}
+{% elif t == "event" %}{{ p.title }}{% if p.starts_at %} · {{ p.starts_at|slice:":10" }} {{ p.starts_at|slice:"11:16" }}{% endif %}
 {% elif t == "app" %}{{ p.app_name }}
 {% elif t == "coupon" %}{{ p.title }}{% if p.code %} · {{ p.code }}{% endif %}
 {% elif t == "links" %}{{ p.title }} · {% blocktranslate count n=p.links|length %}{{ n }} link{% plural %}{{ n }} links{% endblocktranslate %}

@@ -1,4 +1,4 @@
-"""Texts of the public SEO pages in Russian, Turkish and German.
+"""Texts of the public SEO pages in Russian, Turkish, German and Hindi.
 
 English and Azerbaijani live next to the page definitions (``seo_tools``, ``seo_products``).
 Each language is written for its own searches, not translated word for word.

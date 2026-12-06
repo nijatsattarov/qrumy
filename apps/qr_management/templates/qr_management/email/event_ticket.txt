@@ -1,0 +1,10 @@
+{% load i18n %}{% blocktranslate with name=rsvp.name %}Hi {{ name }}, you are registered.{% endblocktranslate %}
+
+{{ p.title }}
+{% if when_start %}{{ when_start|date:"l, j F Y" }}, {{ when_start|time:"H:i" }}–{{ when_end|time:"H:i" }} ({{ tz_label }})
+{% endif %}{% if location %}{{ location }}
+{% endif %}
+{% translate "Open your ticket and show its QR code at the entrance." %}
+{{ ticket_url }}
+
+{% translate "Add to calendar" %}: {{ ics_url }}

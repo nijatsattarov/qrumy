@@ -1,0 +1,4 @@
+{% load i18n %}{% blocktranslate with name=rsvp.name %}Hi {{ name }}, thank you for coming!{% endblocktranslate %}
+
+{% translate "Tell the organizer what you thought, it takes a minute." %}
+{{ p.feedback_url }}

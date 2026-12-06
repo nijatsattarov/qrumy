@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Qrumy\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 14:00+0000\n"
+"POT-Creation-Date: 2026-12-06 14:33+0000\n"
 "PO-Revision-Date: 2026-11-25 00:00+0000\n"
 "Last-Translator: Qrumy team\n"
 "Language-Team: Azerbaijani\n"
@@ -90,7 +90,7 @@ msgstr "sənəd"
 #: apps/accounts/legal.py:15 apps/accounts/models.py:36
 #: apps/marketing/models.py:30 apps/marketing/models.py:142
 #: apps/marketing/models.py:202 apps/marketing/models.py:265
-#: apps/marketing/models.py:341
+#: apps/marketing/models.py:341 apps/qr_management/models.py:186
 msgid "language"
 msgstr "dil"
 
@@ -277,7 +277,7 @@ msgstr "Avtomatik yaratmaq üçün boş saxlayın (AST-00001)."
 #: apps/assets/forms.py:26 apps/assets/templates/assets/email/fault.txt:5
 #: apps/assets/templates/assets/list.html:33
 #: apps/assets/templates/assets/public/profile.html:13
-#: apps/qr_management/types.py:359
+#: apps/qr_management/types.py:432
 msgid "Location"
 msgstr "Məkan"
 
@@ -313,6 +313,7 @@ msgstr "Bu ID artıq başqa aktivdə istifadə olunur."
 #: apps/menus/templates/menus/_option_rows.html:5
 #: apps/menus/templates/menus/builder.html:21 apps/qr_management/forms.py:16
 #: apps/qr_management/forms.py:122
+#: apps/qr_management/templates/qr_management/_event_guests.html:21
 msgid "Name"
 msgstr "Ad"
 
@@ -351,7 +352,8 @@ msgid "Photo"
 msgstr "Foto"
 
 #: apps/assets/forms.py:123 apps/events/forms.py:43
-#: apps/marketing/contact.py:33 apps/surveys/forms.py:87
+#: apps/marketing/contact.py:33 apps/qr_management/event_views.py:33
+#: apps/surveys/forms.py:87
 msgid "Your name"
 msgstr "Adınız"
 
@@ -370,6 +372,7 @@ msgstr "Prioritet"
 
 #: apps/assets/forms.py:138 apps/assets/templates/assets/detail.html:38
 #: apps/menus/templates/menus/builder.html:22 apps/qr_management/types.py:258
+#: apps/qr_management/types.py:296
 msgid "Description"
 msgstr "Təsvir"
 
@@ -386,8 +389,8 @@ msgstr "Foto və ya PDF"
 #: apps/marketing/models.py:258 apps/menus/models.py:112
 #: apps/menus/models.py:165 apps/qr_management/models.py:35
 #: apps/qr_management/models.py:49 apps/qr_management/models.py:75
-#: apps/subscriptions/models.py:10 apps/surveys/models.py:116
-#: apps/surveys/models.py:144
+#: apps/qr_management/models.py:181 apps/subscriptions/models.py:10
+#: apps/surveys/models.py:116 apps/surveys/models.py:144
 msgid "name"
 msgstr "ad"
 
@@ -1423,7 +1426,7 @@ msgstr "Hamısına bax"
 msgid "Asset added."
 msgstr "Aktiv əlavə edildi."
 
-#: apps/assets/views/assets.py:103 apps/qr_management/views/codes.py:171
+#: apps/assets/views/assets.py:103 apps/qr_management/views/codes.py:172
 msgid "Changes saved."
 msgstr "Dəyişikliklər saxlanıldı."
 
@@ -1697,8 +1700,8 @@ msgstr "məs. 2015-ci ildən qəhvə və şirniyyat"
 #: apps/events/forms.py:91 apps/events/templates/events/lead_detail.html:18
 #: apps/marketing/contact.py:25
 #: apps/marketing/templates/marketing/contact.html:18 apps/menus/forms.py:24
-#: apps/qr_management/social.py:110 apps/qr_management/types.py:91
-#: apps/surveys/qtypes.py:129
+#: apps/qr_management/event_views.py:36 apps/qr_management/social.py:110
+#: apps/qr_management/types.py:91 apps/surveys/qtypes.py:129
 msgid "Phone"
 msgstr "Telefon"
 
@@ -1709,7 +1712,7 @@ msgstr "İkinci telefon"
 #: apps/cards/forms.py:77 apps/cards/templates/cards/public/card.html:25
 #: apps/cards/templates/cards/public/card.html:45
 #: apps/qr_management/social.py:114 apps/qr_management/types.py:93
-#: apps/qr_management/types.py:344
+#: apps/qr_management/types.py:417
 msgid "Website"
 msgstr "Veb sayt"
 
@@ -1794,7 +1797,7 @@ msgstr "örtük şəkli"
 
 #: apps/cards/models.py:58 apps/events/models.py:117
 #: apps/marketing/models.py:207 apps/marketing/models.py:260
-#: apps/menus/models.py:50
+#: apps/menus/models.py:50 apps/qr_management/models.py:183
 msgid "phone"
 msgstr "telefon"
 
@@ -1804,7 +1807,8 @@ msgstr "ikinci telefon"
 
 #: apps/cards/models.py:60 apps/events/models.py:116
 #: apps/marketing/models.py:206 apps/marketing/models.py:259
-#: apps/organizations/models.py:105 apps/surveys/models.py:145
+#: apps/organizations/models.py:105 apps/qr_management/models.py:182
+#: apps/surveys/models.py:145
 msgid "email"
 msgstr "e-poçt"
 
@@ -1846,6 +1850,7 @@ msgstr "rəqəmsal kartlar"
 #: apps/events/templates/events/public/portal.html:18
 #: apps/marketing/admin.py:128 apps/marketing/seo.py:194
 #: apps/marketing/templates/marketing/contact.html:10
+#: apps/qr_management/templates/qr_management/_event_guests.html:21
 #: apps/surveys/templates/surveys/response_detail.html:25
 #: templates/layouts/marketing.html:33 templates/layouts/marketing.html:54
 #: templates/layouts/marketing.html:89
@@ -2020,10 +2025,10 @@ msgstr "Zəng et"
 #: apps/core/admin_dashboard.py:154 apps/events/forms.py:44
 #: apps/events/templates/events/lead_detail.html:17
 #: apps/marketing/templates/marketing/contact.html:17
-#: apps/organizations/forms.py:39 apps/qr_management/social.py:112
-#: apps/qr_management/types.py:92 apps/qr_management/types.py:373
-#: apps/surveys/models.py:136 apps/surveys/qtypes.py:128
-#: apps/surveys/templates/surveys/share.html:41
+#: apps/organizations/forms.py:39 apps/qr_management/event_views.py:34
+#: apps/qr_management/social.py:112 apps/qr_management/types.py:92
+#: apps/qr_management/types.py:449 apps/surveys/models.py:136
+#: apps/surveys/qtypes.py:128 apps/surveys/templates/surveys/share.html:41
 msgid "Email"
 msgstr "E-poçt"
 
@@ -2050,7 +2055,7 @@ msgstr "Haqqımızda"
 
 #: apps/cards/templates/cards/public/card.html:46
 #: apps/marketing/templates/marketing/contact.html:20
-#: apps/qr_management/types.py:94
+#: apps/qr_management/types.py:94 apps/qr_management/types.py:293
 msgid "Address"
 msgstr "Ünvan"
 
@@ -2382,8 +2387,8 @@ msgstr "Qeydiyyatlar"
 #: apps/qr_management/templates/qr_management/_chart.html:3
 #: apps/qr_management/templates/qr_management/_chart.html:6
 #: apps/qr_management/templates/qr_management/analytics.html:19
-#: apps/qr_management/templates/qr_management/detail.html:74
-#: apps/qr_management/templates/qr_management/detail.html:81
+#: apps/qr_management/templates/qr_management/detail.html:75
+#: apps/qr_management/templates/qr_management/detail.html:82
 msgid "Scans"
 msgstr "Skanlar"
 
@@ -2752,7 +2757,8 @@ msgstr "mərhələ"
 msgid "source"
 msgstr "mənbə"
 
-#: apps/events/models.py:131 apps/surveys/models.py:146
+#: apps/events/models.py:131 apps/qr_management/models.py:187
+#: apps/surveys/models.py:146
 msgid "consent given"
 msgstr "razılıq verilib"
 
@@ -2965,7 +2971,7 @@ msgid "Event settings"
 msgstr "Tədbir ayarları"
 
 #: apps/events/templates/events/form.html:10
-#: apps/events/templates/events/list.html:16
+#: apps/events/templates/events/list.html:16 apps/qr_management/types.py:434
 msgid "Event"
 msgstr "Tədbir"
 
@@ -3164,6 +3170,7 @@ msgstr "CSV yüklə"
 
 #: apps/events/templates/events/public/portal.html:18
 #: apps/qr_management/templates/qr_management/_chart.html:6
+#: apps/qr_management/templates/qr_management/public/event.html:16
 #: apps/surveys/qtypes.py:130
 msgid "Date"
 msgstr "Tarix"
@@ -3345,7 +3352,7 @@ msgstr "Qiymətlər"
 
 #: apps/marketing/admin.py:127
 #: apps/marketing/templates/marketing/blog_index.html:10
-#: apps/marketing/views.py:297 templates/404.html:23
+#: apps/marketing/views.py:298 templates/404.html:23
 #: templates/layouts/marketing.html:31 templates/layouts/marketing.html:52
 #: templates/layouts/marketing.html:87
 msgid "Blog"
@@ -3416,27 +3423,27 @@ msgstr "Təşəkkür edirik! Mesajınız göndərildi. Sizə e-poçtla cavab ver
 msgid "Contact the Qrumy team."
 msgstr "Qrumy komandası ilə əlaqə saxlayın."
 
-#: apps/marketing/free_stats.py:20 apps/qr_management/views/codes.py:245
+#: apps/marketing/free_stats.py:20 apps/qr_management/views/codes.py:247
 #: apps/surveys/forms.py:120 apps/surveys/templates/surveys/results.html:10
 msgid "7 days"
 msgstr "7 gün"
 
-#: apps/marketing/free_stats.py:20 apps/qr_management/views/codes.py:245
+#: apps/marketing/free_stats.py:20 apps/qr_management/views/codes.py:247
 #: apps/surveys/forms.py:120 apps/surveys/templates/surveys/results.html:11
 msgid "30 days"
 msgstr "30 gün"
 
-#: apps/marketing/free_stats.py:21 apps/qr_management/views/codes.py:246
+#: apps/marketing/free_stats.py:21 apps/qr_management/views/codes.py:248
 #: apps/surveys/forms.py:120 apps/surveys/templates/surveys/results.html:12
 msgid "90 days"
 msgstr "90 gün"
 
-#: apps/marketing/free_stats.py:21 apps/qr_management/views/codes.py:246
+#: apps/marketing/free_stats.py:21 apps/qr_management/views/codes.py:248
 msgid "12 months"
 msgstr "12 ay"
 
 #: apps/marketing/free_stats.py:22
-#: apps/qr_management/templates/qr_management/detail.html:83
+#: apps/qr_management/templates/qr_management/detail.html:84
 #: apps/surveys/forms.py:120 apps/surveys/templates/surveys/results.html:13
 msgid "All time"
 msgstr "Bütün dövr"
@@ -3795,7 +3802,7 @@ msgstr "popup təkliflər"
 msgid "Use a site page like /pricing/ or a https:// link."
 msgstr "/pricing/ kimi sayt səhifəsi və ya https:// link istifadə edin."
 
-#: apps/marketing/models.py:191
+#: apps/marketing/models.py:191 apps/qr_management/types.py:332
 msgid "The end must be after the start."
 msgstr "Bitmə vaxtı başlamadan sonra olmalıdır."
 
@@ -4835,19 +4842,19 @@ msgstr "Qrumy hansı dillərdə mövcuddur?"
 #: apps/marketing/views.py:91
 msgid ""
 "The website and public pages are available in English, Azerbaijani, Russian, "
-"Turkish and German. The dashboard is fully translated into English and "
-"Azerbaijani. You can switch the language at any time."
+"Turkish, German and Hindi. The dashboard is fully translated into English and"
+" Azerbaijani. You can switch the language at any time."
 msgstr ""
-"Sayt və ictimai səhifələr ingilis, Azərbaycan, rus, türk və alman dillərində "
-"mövcuddur. İdarə paneli ingilis və Azərbaycan dillərinə tam tərcümə olunub. "
-"Dili istənilən vaxt dəyişə bilərsiniz."
+"Sayt və ictimai səhifələr ingilis, Azərbaycan, rus, türk, alman və hind "
+"dillərində mövcuddur. İdarə paneli ingilis və Azərbaycan dillərinə tam "
+"tərcümə olunub. Dili istənilən vaxt dəyişə bilərsiniz."
 
 #: apps/marketing/views.py:119
 msgid "Free static QR code generator, no signup"
 msgstr "Pulsuz statik QR kod generatoru, qeydiyyatsız"
 
 #: apps/marketing/views.py:151 apps/marketing/views.py:205
-#: apps/marketing/views.py:297
+#: apps/marketing/views.py:298
 msgid "Home"
 msgstr "Ana səhifə"
 
@@ -5373,7 +5380,8 @@ msgid "Publish menu"
 msgstr "Menyunu dərc et"
 
 #: apps/menus/templates/menus/share.html:27 apps/qr_management/models.py:102
-#: apps/surveys/models.py:134 apps/surveys/templates/surveys/share.html:12
+#: apps/qr_management/models.py:180 apps/surveys/models.py:134
+#: apps/surveys/templates/surveys/share.html:12
 msgid "QR code"
 msgstr "QR kod"
 
@@ -6131,6 +6139,7 @@ msgid "Remove %(name)s from the organization?"
 msgstr "%(name)s təşkilatdan çıxarılsın?"
 
 #: apps/organizations/templates/organizations/team.html:43
+#: apps/qr_management/templates/qr_management/_event_guests.html:30
 msgid "Remove"
 msgstr "Çıxar"
 
@@ -6288,6 +6297,44 @@ msgstr "Kodun rəngləri ilə fon arasındakı kontrastı artırın."
 #: apps/qr_management/engine/verify.py:42
 msgid "The frame color is too close to the background color."
 msgstr "Çərçivənin rəngi fonun rənginə çox yaxındır."
+
+#: apps/qr_management/event_views.py:35
+msgid "We send your ticket here."
+msgstr "Biletinizi bura göndəririk."
+
+#: apps/qr_management/event_views.py:37
+#: apps/qr_management/templates/qr_management/_event_guests.html:9
+#: apps/qr_management/templates/qr_management/_event_guests.html:21
+msgid "People"
+msgstr "Nəfər"
+
+#: apps/qr_management/event_views.py:48
+#, python-format
+msgid "I agree that %(organizer)s stores my details to manage this event."
+msgstr ""
+"%(organizer)s şirkətinin bu tədbiri idarə etmək üçün məlumatlarımı "
+"saxlamasına razıyam."
+
+#: apps/qr_management/event_views.py:146
+msgid "This email is already registered. We sent the ticket to it again."
+msgstr "Bu e-poçt artıq qeydiyyatdan keçib. Bileti ona yenidən göndərdik."
+
+#: apps/qr_management/event_views.py:151
+msgid "Not enough places left."
+msgstr "Kifayət qədər yer qalmayıb."
+
+#: apps/qr_management/event_views.py:194
+msgid "Check-in undone."
+msgstr "Check-in ləğv edildi."
+
+#: apps/qr_management/event_views.py:197
+#, python-format
+msgid "%(name)s is checked in."
+msgstr "%(name)s check-in edildi."
+
+#: apps/qr_management/event_views.py:199
+msgid "Already checked in."
+msgstr "Artıq check-in edilib."
 
 #: apps/qr_management/files.py:33
 msgid "This file type is not supported here."
@@ -6500,19 +6547,36 @@ msgstr "etiketlər"
 msgid "last scan"
 msgstr "son skan"
 
-#: apps/qr_management/models.py:174
+#: apps/qr_management/models.py:184
+msgid "people"
+msgstr "nəfər"
+
+#: apps/qr_management/models.py:188
+msgid "checked in at"
+msgstr "check-in vaxtı"
+
+#: apps/qr_management/models.py:196
+#: apps/qr_management/templates/qr_management/public/event.html:59
+msgid "RSVP"
+msgstr "Qeydiyyat"
+
+#: apps/qr_management/models.py:197
+msgid "RSVPs"
+msgstr "Qeydiyyatlar"
+
+#: apps/qr_management/models.py:211
 msgid "domain"
 msgstr "domen"
 
-#: apps/qr_management/models.py:175 apps/subscriptions/models.py:106
+#: apps/qr_management/models.py:212 apps/subscriptions/models.py:106
 msgid "reason"
 msgstr "səbəb"
 
-#: apps/qr_management/models.py:180
+#: apps/qr_management/models.py:217
 msgid "blocked domain"
 msgstr "bloklanmış domen"
 
-#: apps/qr_management/models.py:181
+#: apps/qr_management/models.py:218
 msgid "blocked domains"
 msgstr "bloklanmış domenlər"
 
@@ -6603,16 +6667,90 @@ msgstr "Cədvəl kimi göstər"
 msgid "Network"
 msgstr "Şəbəkə"
 
-#: apps/qr_management/templates/qr_management/_content_summary.html:11
+#: apps/qr_management/templates/qr_management/_content_summary.html:12
 #, python-format
 msgid "%(n)s link"
 msgid_plural "%(n)s links"
 msgstr[0] "%(n)s link"
 msgstr[1] "%(n)s link"
 
-#: apps/qr_management/templates/qr_management/_content_summary.html:16
+#: apps/qr_management/templates/qr_management/_content_summary.html:17
 msgid "Preview page"
 msgstr "Səhifəyə önizləmə"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:4
+msgid "Guests"
+msgstr "Qonaqlar"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:8
+msgid "Registrations"
+msgstr "Qeydiyyatlar"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:10
+msgid "Checked in"
+msgstr "Check-in edilib"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:13
+msgid ""
+"RSVPs are switched off for this event. Turn them on in Edit to let guests "
+"register and get tickets."
+msgstr ""
+"Bu tədbir üçün qeydiyyat söndürülüb. Qonaqların qeydiyyatdan keçib bilet "
+"alması üçün onu Redaktədə yandırın."
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:15
+msgid ""
+"Guests register on your external registration page, so they are not listed "
+"here."
+msgstr ""
+"Qonaqlar xarici qeydiyyat səhifənizdə qeydiyyatdan keçir, ona görə burada "
+"göstərilmir."
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:17
+msgid ""
+"No registrations yet. Share the QR code or the link: guests register on the "
+"event page and get a ticket with a check-in QR code."
+msgstr ""
+"Hələ qeydiyyat yoxdur. QR kodu və ya linki paylaşın: qonaqlar tədbir "
+"səhifəsində qeydiyyatdan keçir və check-in QR kodu olan bilet alır."
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:21
+msgid "Registered"
+msgstr "Qeydiyyatdan keçib"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:21
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:8
+msgid "Check-in"
+msgstr "Check-in"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:29
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:12
+msgid "Undo check-in"
+msgstr "Check-in-i ləğv et"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:29
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:14
+msgid "Check in"
+msgstr "Check-in et"
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:30
+msgid "Remove this registration? The ticket will stop working."
+msgstr "Bu qeydiyyat silinsin? Bilet işləməyəcək."
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:36
+#, python-format
+msgid "%(n)s more registration in the CSV."
+msgid_plural "%(n)s more registrations in the CSV."
+msgstr[0] "CSV-də daha %(n)s qeydiyyat var."
+msgstr[1] "CSV-də daha %(n)s qeydiyyat var."
+
+#: apps/qr_management/templates/qr_management/_event_guests.html:38
+msgid ""
+"At the entrance, scan a guest's ticket with your phone camera while signed in"
+" to Qrumy, then tap “Check in”."
+msgstr ""
+"Girişdə Qrumy-yə daxil olmuş halda qonağın biletini telefon kamerası ilə skan"
+" edin və “Check-in et” düyməsinə toxunun."
 
 #: apps/qr_management/templates/qr_management/_period.html:2
 #: apps/surveys/templates/surveys/responses.html:20
@@ -6629,7 +6767,7 @@ msgid "Scans of all dynamic QR codes in this organization."
 msgstr "Bu təşkilatdakı bütün dinamik QR kodların skanları."
 
 #: apps/qr_management/templates/qr_management/analytics.html:20
-#: apps/qr_management/templates/qr_management/detail.html:82
+#: apps/qr_management/templates/qr_management/detail.html:83
 msgid "Unique (estimated)"
 msgstr "Unikal (təxmini)"
 
@@ -6646,7 +6784,7 @@ msgid "No scans in this period."
 msgstr "Bu dövrdə skan yoxdur."
 
 #: apps/qr_management/templates/qr_management/analytics.html:41
-#: apps/qr_management/templates/qr_management/detail.html:90
+#: apps/qr_management/templates/qr_management/detail.html:91
 msgid ""
 "Locations are approximate and based on IP address. Visitor IP addresses are "
 "never stored. Bots and link previews are excluded."
@@ -6799,19 +6937,19 @@ msgstr "Kodlaşdırılmış məzmun"
 msgid "Expires"
 msgstr "Bitmə vaxtı"
 
-#: apps/qr_management/templates/qr_management/detail.html:77
+#: apps/qr_management/templates/qr_management/detail.html:78
 msgid "Export CSV"
 msgstr "CSV ixrac et"
 
-#: apps/qr_management/templates/qr_management/detail.html:92
+#: apps/qr_management/templates/qr_management/detail.html:93
 msgid "You don't have access to analytics."
 msgstr "Analitikaya girişiniz yoxdur."
 
-#: apps/qr_management/templates/qr_management/detail.html:95
+#: apps/qr_management/templates/qr_management/detail.html:96
 msgid "Static code — no analytics"
 msgstr "Statik kod — analitika yoxdur"
 
-#: apps/qr_management/templates/qr_management/detail.html:96
+#: apps/qr_management/templates/qr_management/detail.html:97
 msgid ""
 "The content is stored directly in the pattern, so scans don't reach Qrumy and"
 " can't be counted or redirected. Create a dynamic code to edit it after "
@@ -6820,6 +6958,88 @@ msgstr ""
 "Məzmun birbaşa naxışın içində saxlanılır, ona görə skanlar Qrumy-yə çatmır və"
 " sayıla və ya yönləndirilə bilmir. Çapdan sonra dəyişmək və skan "
 "statistikasını görmək üçün dinamik kod yaradın."
+
+#: apps/qr_management/templates/qr_management/email/_event_base.html:14
+#, python-format
+msgid ""
+"You receive this email because you registered for this event organized by "
+"%(org)s."
+msgstr ""
+"Bu e-poçtu %(org)s tərəfindən təşkil olunan bu tədbirə qeydiyyatdan "
+"keçdiyiniz üçün alırsınız."
+
+#: apps/qr_management/templates/qr_management/email/_event_base.html:16
+msgid "Sent with Qrumy"
+msgstr "Qrumy ilə göndərildi"
+
+#: apps/qr_management/templates/qr_management/email/event_feedback.html:2
+#: apps/qr_management/templates/qr_management/email/event_feedback.txt:1
+#, python-format
+msgid "Hi %(name)s, thank you for coming!"
+msgstr "Salam, %(name)s! Gəldiyiniz üçün təşəkkür edirik!"
+
+#: apps/qr_management/templates/qr_management/email/event_feedback.html:2
+#: apps/qr_management/templates/qr_management/email/event_feedback.txt:3
+msgid "Tell the organizer what you thought, it takes a minute."
+msgstr "Təşkilatçıya fikrinizi bildirin, bir dəqiqə çəkir."
+
+#: apps/qr_management/templates/qr_management/email/event_feedback.html:3
+#: apps/qr_management/templates/qr_management/public/event.html:85
+msgid "Give feedback"
+msgstr "Rəy bildir"
+
+#: apps/qr_management/templates/qr_management/email/event_feedback_subject.txt:1
+#, python-format
+msgid "How was %(title)s?"
+msgstr "%(title)s necə keçdi?"
+
+#: apps/qr_management/templates/qr_management/email/event_reminder.html:2
+#: apps/qr_management/templates/qr_management/email/event_reminder.txt:1
+#, python-format
+msgid "Hi %(name)s, see you soon!"
+msgstr "Salam, %(name)s! Tezliklə görüşərik!"
+
+#: apps/qr_management/templates/qr_management/email/event_reminder.html:2
+msgid "Here are the details and your ticket."
+msgstr "Təfərrüatlar və biletiniz buradadır."
+
+#: apps/qr_management/templates/qr_management/email/event_reminder.html:3
+#: apps/qr_management/templates/qr_management/email/event_reminder.txt:8
+#: apps/qr_management/templates/qr_management/email/event_ticket.html:3
+msgid "Open my ticket"
+msgstr "Biletimi aç"
+
+#: apps/qr_management/templates/qr_management/email/event_reminder.html:4
+#: apps/qr_management/templates/qr_management/public/event.html:29
+msgid "Open in maps"
+msgstr "Xəritədə aç"
+
+#: apps/qr_management/templates/qr_management/email/event_reminder_subject.txt:1
+#, python-format
+msgid "Reminder: %(title)s is tomorrow"
+msgstr "Xatırlatma: %(title)s sabahdır"
+
+#: apps/qr_management/templates/qr_management/email/event_ticket.html:2
+#: apps/qr_management/templates/qr_management/email/event_ticket.txt:1
+#, python-format
+msgid "Hi %(name)s, you are registered."
+msgstr "Salam, %(name)s! Qeydiyyatınız tamamlandı."
+
+#: apps/qr_management/templates/qr_management/email/event_ticket.html:2
+#: apps/qr_management/templates/qr_management/email/event_ticket.txt:7
+msgid "Open your ticket and show its QR code at the entrance."
+msgstr "Biletinizi açın və girişdə QR kodunu göstərin."
+
+#: apps/qr_management/templates/qr_management/email/event_ticket.html:4
+#: apps/qr_management/templates/qr_management/email/event_ticket.txt:10
+#: apps/qr_management/templates/qr_management/public/event.html:45
+msgid "Add to calendar"
+msgstr "Təqvimə əlavə et"
+
+#: apps/qr_management/templates/qr_management/email/event_ticket_subject.txt:1
+#, python-format
+msgid "Your ticket: %(title)s"
+msgstr "Biletiniz: %(title)s"
 
 #: apps/qr_management/templates/qr_management/form.html:3
 #: apps/qr_management/templates/qr_management/form.html:9
@@ -6840,7 +7060,7 @@ msgstr ""
 "köhnə məzmunu saxlayacaq."
 
 #: apps/qr_management/templates/qr_management/form.html:30
-#: apps/qr_management/types.py:271
+#: apps/qr_management/types.py:338
 msgid "File"
 msgstr "Fayl"
 
@@ -7054,6 +7274,120 @@ msgstr "%(d)s tarixinədək etibarlıdır"
 msgid "Use offer"
 msgstr "Təklifdən istifadə et"
 
+#: apps/qr_management/templates/qr_management/public/event.html:8
+msgid "Happening now"
+msgstr "İndi davam edir"
+
+#: apps/qr_management/templates/qr_management/public/event.html:9
+msgid "This event has ended"
+msgstr "Bu tədbir başa çatıb"
+
+#: apps/qr_management/templates/qr_management/public/event.html:11
+#, python-format
+msgid "Hosted by %(name)s"
+msgstr "Təşkilatçı: %(name)s"
+
+#: apps/qr_management/templates/qr_management/public/event.html:25
+#: apps/qr_management/types.py:292
+msgid "Venue"
+msgstr "Məkan"
+
+#: apps/qr_management/templates/qr_management/public/event.html:35
+msgid "Online"
+msgstr "Onlayn"
+
+#: apps/qr_management/templates/qr_management/public/event.html:36
+msgid "Join online"
+msgstr "Onlayn qoşul"
+
+#: apps/qr_management/templates/qr_management/public/event.html:51
+msgid ""
+"Apple downloads an .ics file that also works in Outlook desktop and other "
+"calendar apps."
+msgstr ""
+"Apple .ics faylı yükləyir, o, Outlook masaüstü və digər təqvim tətbiqlərində "
+"də işləyir."
+
+#: apps/qr_management/templates/qr_management/public/event.html:56
+msgid "Register"
+msgstr "Qeydiyyatdan keç"
+
+#: apps/qr_management/templates/qr_management/public/event.html:60
+#, python-format
+msgid "%(n)s place left."
+msgid_plural "%(n)s places left."
+msgstr[0] "%(n)s yer qalıb."
+msgstr[1] "%(n)s yer qalıb."
+
+#: apps/qr_management/templates/qr_management/public/event.html:60
+msgid "You get a ticket with a QR code for check-in."
+msgstr "Check-in üçün QR kodlu bilet alacaqsınız."
+
+#: apps/qr_management/templates/qr_management/public/event.html:61
+msgid "The form is shown to guests. It cannot be sent from the preview."
+msgstr "Forma qonaqlara göstərilir. Önizləmədən göndərilə bilməz."
+
+#: apps/qr_management/templates/qr_management/public/event.html:74
+msgid "Get my ticket"
+msgstr "Biletimi al"
+
+#: apps/qr_management/templates/qr_management/public/event.html:78
+msgid "This event is full. Registration is closed."
+msgstr "Bu tədbirdə yer qalmayıb. Qeydiyyat bağlıdır."
+
+#: apps/qr_management/templates/qr_management/public/event.html:83
+msgid "How was it?"
+msgstr "Necə keçdi?"
+
+#: apps/qr_management/templates/qr_management/public/event.html:84
+msgid ""
+"Thank you for coming. Tell the organizer what you thought, it takes a minute."
+msgstr ""
+"Gəldiyiniz üçün təşəkkür edirik. Təşkilatçıya fikrinizi bildirin, bir dəqiqə "
+"çəkir."
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:3
+msgid "Ticket"
+msgstr "Bilet"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:9
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:26
+#, python-format
+msgid "%(n)s person"
+msgid_plural "%(n)s people"
+msgstr[0] "%(n)s nəfər"
+msgstr[1] "%(n)s nəfər"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:11
+#, python-format
+msgid "Checked in %(t)s"
+msgstr "Check-in: %(t)s"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:21
+msgid "Your ticket"
+msgstr "Biletiniz"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:27
+msgid "Check-in QR code"
+msgstr "Check-in QR kodu"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:28
+msgid "Checked in. Enjoy the event!"
+msgstr "Check-in edildi. Xoş vaxt keçirin!"
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:28
+msgid "Show this code at the entrance."
+msgstr "Bu kodu girişdə göstərin."
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:42
+msgid "Keep this page: the link is your ticket. We also emailed it to you."
+msgstr ""
+"Bu səhifəni saxlayın: link sizin biletinizdir. Onu e-poçtunuza da göndərdik."
+
+#: apps/qr_management/templates/qr_management/public/event_ticket.html:43
+msgid "Event details"
+msgstr "Tədbir təfərrüatları"
+
 #: apps/qr_management/templates/qr_management/public/status.html:3
 #: apps/qr_management/templates/qr_management/public/status.html:7
 msgid "Temporarily inactive"
@@ -7102,7 +7436,7 @@ msgstr "Düzgün telefon nömrəsi daxil edin."
 msgid "Website URL"
 msgstr "Veb saytın ünvanı"
 
-#: apps/qr_management/types.py:68 apps/qr_management/types.py:365
+#: apps/qr_management/types.py:68 apps/qr_management/types.py:441
 msgid "Text"
 msgstr "Mətn"
 
@@ -7271,111 +7605,195 @@ msgstr "Düymənin mətni"
 msgid "Button link"
 msgstr "Düymənin linki"
 
-#: apps/qr_management/types.py:270
+#: apps/qr_management/types.py:282
+msgid "Enter a valid date and time."
+msgstr "Düzgün tarix və vaxt daxil edin."
+
+#: apps/qr_management/types.py:287
+msgid "Event name"
+msgstr "Tədbirin adı"
+
+#: apps/qr_management/types.py:288
+msgid "Starts"
+msgstr "Başlayır"
+
+#: apps/qr_management/types.py:289
+msgid "Ends"
+msgstr "Bitir"
+
+#: apps/qr_management/types.py:290
+msgid "Empty: one hour after the start."
+msgstr "Boş qalsa: başlanğıcdan bir saat sonra."
+
+#: apps/qr_management/types.py:291
+msgid "Time zone"
+msgstr "Saat qurşağı"
+
+#: apps/qr_management/types.py:294
+msgid "Online meeting link"
+msgstr "Onlayn görüş linki"
+
+#: apps/qr_management/types.py:295
+msgid "Zoom, Google Meet, Teams or a stream."
+msgstr "Zoom, Google Meet, Teams və ya yayım."
+
+#: apps/qr_management/types.py:298
+msgid "Organizer"
+msgstr "Təşkilatçı"
+
+#: apps/qr_management/types.py:300
+msgid "Collect RSVPs on the event page"
+msgstr "Tədbir səhifəsində qeydiyyat topla"
+
+#: apps/qr_management/types.py:301
+msgid ""
+"Guests register with their name and email and get a ticket with a check-in QR"
+" code. Only for dynamic codes."
+msgstr ""
+"Qonaqlar ad və e-poçtla qeydiyyatdan keçir və check-in QR kodu olan bilet "
+"alır. Yalnız dinamik kodlar üçün."
+
+#: apps/qr_management/types.py:303
+msgid "Places"
+msgstr "Yer sayı"
+
+#: apps/qr_management/types.py:305
+msgid "Ask for a phone number"
+msgstr "Telefon nömrəsi soruş"
+
+#: apps/qr_management/types.py:307
+msgid "External registration link"
+msgstr "Xarici qeydiyyat linki"
+
+#: apps/qr_management/types.py:308
+msgid "Use your own ticketing page instead of Qrumy RSVPs."
+msgstr "Qrumy qeydiyyatı əvəzinə öz bilet səhifənizdən istifadə edin."
+
+#: apps/qr_management/types.py:310
+msgid "Email a reminder one day before"
+msgstr "Bir gün əvvəl e-poçtla xatırlatma göndər"
+
+#: apps/qr_management/types.py:312
+msgid "Feedback link after the event"
+msgstr "Tədbirdən sonra rəy linki"
+
+#: apps/qr_management/types.py:313
+msgid ""
+"For example a Qrumy survey. Shown on the page and emailed to guests after the"
+" event."
+msgstr ""
+"Məsələn, Qrumy sorğusu. Tədbirdən sonra səhifədə göstərilir və qonaqlara "
+"e-poçtla göndərilir."
+
+#: apps/qr_management/types.py:337
 msgid "Title"
 msgstr "Başlıq"
 
-#: apps/qr_management/types.py:344
+#: apps/qr_management/types.py:417
 msgid "Open any web page"
 msgstr "İstənilən veb səhifəni açın"
 
-#: apps/qr_management/types.py:346
+#: apps/qr_management/types.py:419
 msgid "Multi-link & social"
 msgstr "Çoxlu link və sosial şəbəkələr"
 
-#: apps/qr_management/types.py:347
+#: apps/qr_management/types.py:420
 msgid "A mobile page with several links"
 msgstr "Bir neçə linkdən ibarət mobil səhifə"
 
-#: apps/qr_management/types.py:348
+#: apps/qr_management/types.py:421
 msgid "PDF"
 msgstr "PDF"
 
-#: apps/qr_management/types.py:348
+#: apps/qr_management/types.py:421
 msgid "Share a PDF document"
 msgstr "PDF sənəd paylaşın"
 
-#: apps/qr_management/types.py:350 templates/layouts/marketing.html:44
+#: apps/qr_management/types.py:423 templates/layouts/marketing.html:44
 msgid "Menu"
 msgstr "Menyu"
 
-#: apps/qr_management/types.py:350
+#: apps/qr_management/types.py:423
 msgid "Restaurant menu as PDF or image"
 msgstr "PDF və ya şəkil şəklində restoran menyusu"
 
-#: apps/qr_management/types.py:353
+#: apps/qr_management/types.py:426
 msgid "Image"
 msgstr "Şəkil"
 
-#: apps/qr_management/types.py:353
+#: apps/qr_management/types.py:426
 msgid "Show an image"
 msgstr "Şəkil göstərin"
 
-#: apps/qr_management/types.py:355
+#: apps/qr_management/types.py:428
 msgid "Contact card"
 msgstr "Vizit kartı"
 
-#: apps/qr_management/types.py:355
+#: apps/qr_management/types.py:428
 msgid "Save contact details (vCard)"
 msgstr "Əlaqə məlumatlarını saxlayın (vCard)"
 
-#: apps/qr_management/types.py:357
+#: apps/qr_management/types.py:430
 msgid "WhatsApp"
 msgstr "WhatsApp"
 
-#: apps/qr_management/types.py:357
+#: apps/qr_management/types.py:430
 msgid "Start a WhatsApp chat"
 msgstr "WhatsApp söhbəti başladın"
 
-#: apps/qr_management/types.py:359
+#: apps/qr_management/types.py:432
 msgid "Open a place on the map"
 msgstr "Xəritədə məkanı açın"
 
-#: apps/qr_management/types.py:361
+#: apps/qr_management/types.py:435
+msgid "Event page with RSVP, tickets and add to calendar"
+msgstr "Qeydiyyat, bilet və təqvimə əlavə ilə tədbir səhifəsi"
+
+#: apps/qr_management/types.py:437
 msgid "App download"
 msgstr "Tətbiq yükləmə"
 
-#: apps/qr_management/types.py:361
+#: apps/qr_management/types.py:437
 msgid "Send people to the right app store"
 msgstr "İnsanları düzgün tətbiq mağazasına yönləndirin"
 
-#: apps/qr_management/types.py:363
+#: apps/qr_management/types.py:439
 msgid "Coupon"
 msgstr "Kupon"
 
-#: apps/qr_management/types.py:363
+#: apps/qr_management/types.py:439
 msgid "Show a discount or offer"
 msgstr "Endirim və ya təklif göstərin"
 
-#: apps/qr_management/types.py:365
+#: apps/qr_management/types.py:441
 msgid "Show a short text"
 msgstr "Qısa mətn göstərin"
 
-#: apps/qr_management/types.py:367
+#: apps/qr_management/types.py:443
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: apps/qr_management/types.py:367
+#: apps/qr_management/types.py:443
 msgid "Join a Wi-Fi network"
 msgstr "Wi-Fi şəbəkəsinə qoşulun"
 
-#: apps/qr_management/types.py:369
+#: apps/qr_management/types.py:445
 msgid "Phone call"
 msgstr "Zəng"
 
-#: apps/qr_management/types.py:369
+#: apps/qr_management/types.py:445
 msgid "Call a number"
 msgstr "Nömrəyə zəng edin"
 
-#: apps/qr_management/types.py:371
+#: apps/qr_management/types.py:447
 msgid "SMS"
 msgstr "SMS"
 
-#: apps/qr_management/types.py:371
+#: apps/qr_management/types.py:447
 msgid "Send a text message"
 msgstr "SMS göndərin"
 
-#: apps/qr_management/types.py:373
+#: apps/qr_management/types.py:449
 msgid "Write an email"
 msgstr "E-poçt yazın"
 
@@ -7407,84 +7825,88 @@ msgstr "Bu ünvana Qrumy-də icazə verilmir."
 msgid "This link was flagged as unsafe and cannot be used."
 msgstr "Bu link təhlükəli kimi işarələnib və istifadə edilə bilməz."
 
+#: apps/qr_management/views/attendees.py:84
+msgid "Registration removed."
+msgstr "Qeydiyyat silindi."
+
 #: apps/qr_management/views/bulk.py:31
 #, python-format
 msgid "%(n)s QR codes created."
 msgstr "%(n)s QR kod yaradıldı."
 
-#: apps/qr_management/views/codes.py:142
+#: apps/qr_management/views/codes.py:143
 msgid "QR code created."
 msgstr "QR kod yaradıldı."
 
-#: apps/qr_management/views/codes.py:154
+#: apps/qr_management/views/codes.py:155
 msgid "This QR code was suspended by Qrumy and cannot be edited."
 msgstr "Bu QR kod Qrumy tərəfindən bloklanıb və redaktə edilə bilməz."
 
-#: apps/qr_management/views/codes.py:248
+#: apps/qr_management/views/codes.py:250
 msgid "Devices"
 msgstr "Cihazlar"
 
-#: apps/qr_management/views/codes.py:248
+#: apps/qr_management/views/codes.py:250
 msgid "Operating systems"
 msgstr "Əməliyyat sistemləri"
 
-#: apps/qr_management/views/codes.py:249
+#: apps/qr_management/views/codes.py:251
 msgid "Browsers"
 msgstr "Brauzerlər"
 
-#: apps/qr_management/views/codes.py:249
+#: apps/qr_management/views/codes.py:251
 msgid "Countries"
 msgstr "Ölkələr"
 
-#: apps/qr_management/views/codes.py:250
+#: apps/qr_management/views/codes.py:252
 msgid "Cities"
 msgstr "Şəhərlər"
 
-#: apps/qr_management/views/codes.py:250
+#: apps/qr_management/views/codes.py:252
 msgid "Referrers"
 msgstr "Mənbə saytlar"
 
-#: apps/qr_management/views/codes.py:251
+#: apps/qr_management/views/codes.py:253
 msgid "UTM sources"
 msgstr "UTM mənbələri"
 
-#: apps/qr_management/views/codes.py:251
+#: apps/qr_management/views/codes.py:253
 msgid "Campaigns"
 msgstr "Kampaniyalar"
 
-#: apps/qr_management/views/codes.py:286
+#: apps/qr_management/views/codes.py:288
 msgid "QR code activated."
 msgstr "QR kod aktivləşdirildi."
 
-#: apps/qr_management/views/codes.py:287
+#: apps/qr_management/views/codes.py:289
 msgid "QR code paused. Scans now show an 'inactive' page."
 msgstr ""
 "QR kod dayandırıldı. Skan edənlər indi 'aktiv deyil' səhifəsini görəcək."
 
-#: apps/qr_management/views/codes.py:299
+#: apps/qr_management/views/codes.py:301
 msgid "QR code deleted."
 msgstr "QR kod silindi."
 
-#: apps/qr_management/views/codes.py:314
+#: apps/qr_management/views/codes.py:316
 msgid "Select at least one QR code."
 msgstr "Ən azı bir QR kod seçin."
 
-#: apps/qr_management/views/codes.py:318
+#: apps/qr_management/views/codes.py:320
 #, python-format
 msgid "Export up to %(n)s codes at a time."
 msgstr "Bir dəfəyə ən çox %(n)s kod ixrac edin."
 
-#: apps/qr_management/views/codes.py:329
+#: apps/qr_management/views/codes.py:331
 #, python-format
 msgid "%(n)s QR codes updated."
 msgstr "%(n)s QR kod yeniləndi."
 
-#: apps/qr_management/views/codes.py:337
+#: apps/qr_management/views/codes.py:339
 #, python-format
 msgid "%(n)s QR codes moved."
 msgstr "%(n)s QR kod köçürüldü."
 
-#: apps/qr_management/views/codes.py:343
+#: apps/qr_management/views/codes.py:345
 #, python-format
 msgid "%(n)s QR codes deleted."
 msgstr "%(n)s QR kod silindi."
@@ -8559,6 +8981,10 @@ msgstr "Türk dili"
 #: config/settings/base.py:186
 msgid "German"
 msgstr "Alman dili"
+
+#: config/settings/base.py:186
+msgid "Hindi"
+msgstr "Hind dili"
 
 #: templates/403.html:3 templates/403.html:10
 msgid "Access denied"

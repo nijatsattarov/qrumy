@@ -115,7 +115,7 @@ To change them, open the admin → **Accounts → Legal documents**:
 
 ## 9. Blog
 Write posts in the admin → **Marketing → Blog posts**. Each post is written in one language
-(English, Azerbaijani, Russian, Turkish or German; give translations the same "translation
+(English, Azerbaijani, Russian, Turkish, German or Hindi; give translations the same "translation
 group") and appears at `/blog/<slug>/` or `/az/blog/<slug>/`. Leave
 "published at" empty for a draft, set a future time to schedule. To put an image inside the
 text, upload it under "Images for the text", save, and paste the line shown into the text.
@@ -160,7 +160,7 @@ raw IP is hashed with a daily salt and never stored.
 | `nginx` | TLS, HTTP→HTTPS redirect, rejects unknown hosts, serves public media and (via X-Accel) files behind QR codes |
 | `web` | Gunicorn (Django); static files via WhiteNoise |
 | `worker` | Celery worker (emails, background jobs) |
-| `beat` | Celery beat: drains the scan buffer every 15 s, purges old raw scans |
+| `beat` | Celery beat: drains the scan buffer every 15 s, purges old raw scans, sends event reminder and feedback emails every 15 min |
 | `db` | PostgreSQL 16 |
 | `redis` | cache, sessions, Celery broker |
 

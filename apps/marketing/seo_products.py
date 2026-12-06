@@ -1,6 +1,6 @@
 """Product landing pages: one page per Qrumy product and search intent.
 
-English and Azerbaijani are here; Russian, Turkish and German are in ``content/``.
+English and Azerbaijani are here; Russian, Turkish, German and Hindi are in ``content/``.
 Every claim on these pages describes a feature that exists today. Titles, descriptions
 and H1s can be overridden in the admin (Page SEO, page key ``product:<slug>``).
 """
@@ -503,13 +503,95 @@ PRODUCTS = [
               "olan tam əlaqə səhifəsidir.")],
             "Multi-link səhifəsi", "Telefonda sosial linkləri olan Qrumy multi-link səhifəsi"),
     }),
+    Product("event-qr-code", "qr", "ticket", "event-qr", False,
+            ("event-lead-capture", "qr-code-survey", "dynamic-qr-code-generator"),
+            ("location-qr-code-generator", "url-qr-code-generator"), {
+        "en": _p(
+            "Event QR Code – RSVP, Add to Calendar & Check-in | Qrumy",
+            "Create an event QR code: guests RSVP in one scan, add the event to Google, Apple "
+            "or Outlook calendar, get a ticket for check-in and a reminder. Free in beta.",
+            "Event QR Code with RSVP and Check-in",
+            "One scan opens your event page: date, venue, map and online link. Guests RSVP, "
+            "add the event to their calendar and get a ticket with a QR code that your team "
+            "scans at the door.",
+            [("RSVP in one scan", "Guests register with name and email on their own phone — "
+              "no app. Set a number of places and registration closes when it is full."),
+             ("Add to any calendar", "Google Calendar and Outlook.com links and an .ics file "
+              "for Apple Calendar and Outlook desktop, in the right time zone."),
+             ("Tickets and check-in", "Every guest gets a ticket with a personal QR code. Your "
+              "team scans it with a phone camera and taps “Check in”."),
+             ("Reminders and feedback", "An automatic email reminder the day before, and a "
+              "feedback link after the event — for example a Qrumy survey.")],
+            ["Create a dynamic QR code and choose “Event”: name, date, time zone, venue or "
+             "online link.",
+             "Turn on RSVPs, set the number of places and add a feedback link if you like.",
+             "Print the code on invitations, posters and badges. Follow registrations and "
+             "check-ins on the QR code's page and export them as CSV."],
+            ["Meetups, workshops and conferences", "Restaurant and hotel events",
+             "School, university and community events", "Product launches and open days"],
+            [("What is an event QR code?", "A QR code that opens an event page with the date, "
+              "place and details, where guests can RSVP, add the event to their calendar and "
+              "get a ticket."),
+             ("Can guests add the event to their calendar?", "Yes. The page has buttons for "
+              "Google Calendar and Outlook.com and an .ics file that works with Apple Calendar, "
+              "Outlook desktop and other calendar apps."),
+             ("How does check-in work?", "Each guest gets a ticket link with a QR code. A team "
+              "member signed in to Qrumy scans it with the phone camera and taps “Check in”. "
+              "You can also check guests in from the list in the dashboard."),
+             ("Can I use my own ticketing page?", "Yes. Add an external registration link and "
+              "the page shows a “Register” button instead of Qrumy RSVPs."),
+             ("Is there a static version?", "Yes. A static event QR code stores the event "
+              "itself, so phones offer to add it to the calendar. It has no RSVP, tickets or "
+              "statistics.")],
+            "Event QR code", "Qrumy event page with RSVP and add-to-calendar on a phone"),
+        "az": _p(
+            "Tədbir QR Kodu – Qeydiyyat, Təqvimə Əlavə və Check-in | Qrumy",
+            "Tədbir QR kodu yaradın: qonaqlar bir skanla qeydiyyatdan keçir, tədbiri Google, "
+            "Apple və ya Outlook təqviminə əlavə edir, bilet və xatırlatma alır. Betada pulsuz.",
+            "Qeydiyyat və Check-in ilə Tədbir QR Kodu",
+            "Bir skan tədbir səhifənizi açır: tarix, məkan, xəritə və onlayn link. Qonaqlar "
+            "qeydiyyatdan keçir, tədbiri təqvimə əlavə edir və girişdə komandanızın skan "
+            "etdiyi QR kodlu bilet alır.",
+            [("Bir skanla qeydiyyat", "Qonaqlar öz telefonlarında ad və e-poçtla qeydiyyatdan "
+              "keçir — tətbiq lazım deyil. Yer sayını təyin edin, dolanda qeydiyyat bağlanır."),
+             ("İstənilən təqvimə", "Google Calendar və Outlook.com linkləri, Apple Calendar və "
+              "Outlook üçün .ics faylı — düzgün saat qurşağında."),
+             ("Bilet və check-in", "Hər qonaq şəxsi QR kodlu bilet alır. Komandanız onu telefon "
+              "kamerası ilə skan edib “Check-in” düyməsinə toxunur."),
+             ("Xatırlatma və rəy", "Bir gün əvvəl avtomatik e-poçt xatırlatması, tədbirdən sonra "
+              "isə rəy linki — məsələn, Qrumy sorğusu.")],
+            ["Dinamik QR kod yaradın və “Tədbir” növünü seçin: ad, tarix, saat qurşağı, məkan "
+             "və ya onlayn link.",
+             "Qeydiyyatı aktiv edin, yer sayını və istəsəniz rəy linkini əlavə edin.",
+             "Kodu dəvətnamələrə, afişalara və bəyclərə çap edin. Qeydiyyat və check-in-ləri "
+             "QR kodun səhifəsində izləyin və CSV kimi yükləyin."],
+            ["Görüşlər, vorkşoplar və konfranslar", "Restoran və otel tədbirləri",
+             "Məktəb, universitet və icma tədbirləri", "Məhsul təqdimatları və açıq qapı günləri"],
+            [("Tədbir QR kodu nədir?", "Tarix, məkan və təfərrüatların olduğu tədbir səhifəsini "
+              "açan QR koddur. Qonaqlar orada qeydiyyatdan keçir, tədbiri təqvimə əlavə edir və "
+              "bilet alır."),
+             ("Qonaqlar tədbiri təqvimə əlavə edə bilər?", "Bəli. Səhifədə Google Calendar və "
+              "Outlook.com düymələri, həmçinin Apple Calendar, Outlook və digər təqvimlərlə "
+              "işləyən .ics faylı var."),
+             ("Check-in necə işləyir?", "Hər qonaq QR kodlu bilet linki alır. Qrumy-yə daxil "
+              "olmuş komanda üzvü onu telefon kamerası ilə skan edib “Check-in” düyməsinə "
+              "toxunur. Qonaqları paneldəki siyahıdan da qeyd edə bilərsiniz."),
+             ("Öz bilet satışı səhifəmdən istifadə edə bilərəm?", "Bəli. Xarici qeydiyyat linki "
+              "əlavə edin, səhifədə Qrumy qeydiyyatı əvəzinə “Qeydiyyat” düyməsi görünəcək."),
+             ("Statik versiyası var?", "Bəli. Statik tədbir QR kodu tədbirin özünü saxlayır, "
+              "telefon onu təqvimə əlavə etməyi təklif edir. Qeydiyyat, bilet və statistika "
+              "olmur.")],
+            "Tədbir QR kodu", "Telefonda qeydiyyat və təqvimə əlavə düymələri olan Qrumy "
+            "tədbir səhifəsi"),
+    }),
 ]
 
 
 def _add_languages() -> None:
-    from .content import products_de, products_ru, products_tr
+    from .content import products_de, products_hi, products_ru, products_tr
 
-    for module, lang in ((products_ru, "ru"), (products_tr, "tr"), (products_de, "de")):
+    for module, lang in ((products_ru, "ru"), (products_tr, "tr"), (products_de, "de"),
+                         (products_hi, "hi")):
         for product in PRODUCTS:
             product.content[lang] = module.PRODUCTS[product.slug]
 

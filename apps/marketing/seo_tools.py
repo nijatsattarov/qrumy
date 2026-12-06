@@ -1,5 +1,5 @@
 """Content of the free QR generator landing pages (English and Azerbaijani here;
-Russian, Turkish and German in ``content/``).
+Russian, Turkish, German and Hindi in ``content/``).
 
 Each page serves its own search intent: a specific QR type with its own instructions,
 examples and FAQs. Titles, descriptions and H1s can be overridden in the admin (Page SEO).
@@ -504,9 +504,10 @@ TOOLS = [
 ]
 
 def _add_languages() -> None:
-    from .content import tools_de, tools_ru, tools_tr
+    from .content import tools_de, tools_hi, tools_ru, tools_tr
 
-    for module, lang in ((tools_ru, "ru"), (tools_tr, "tr"), (tools_de, "de")):
+    for module, lang in ((tools_ru, "ru"), (tools_tr, "tr"), (tools_de, "de"),
+                         (tools_hi, "hi")):
         for tool in TOOLS:
             tool.content[lang] = module.TOOLS[tool.slug]
 

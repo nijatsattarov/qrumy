@@ -168,6 +168,43 @@ class HostedFile(TenantModel):
         return self.original_name
 
 
+def _ticket_token() -> str:
+    return generate_token(18)
+
+
+class EventRSVP(TenantModel):
+    """A guest who registered on an event QR code's page. Their ticket link
+    (/q/<code>/t/<token>) is the check-in QR code."""
+
+    qr_code = models.ForeignKey(QRCode, on_delete=models.CASCADE, related_name="rsvps",
+                                verbose_name=_("QR code"))
+    name = models.CharField(_("name"), max_length=120)
+    email = models.EmailField(_("email"), blank=True)
+    phone = models.CharField(_("phone"), max_length=32, blank=True)
+    guests = models.PositiveSmallIntegerField(_("people"), default=1)
+    token = models.CharField(max_length=32, unique=True, default=_ticket_token, editable=False)
+    language = models.CharField(_("language"), max_length=8, blank=True)
+    consent = models.BooleanField(_("consent given"), default=False)
+    checked_in_at = models.DateTimeField(_("checked in at"), null=True, blank=True)
+    checked_in_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+                                      null=True, blank=True, related_name="+")
+    reminder_sent_at = models.DateTimeField(null=True, blank=True)
+    feedback_sent_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-created_at"]
+        verbose_name = _("RSVP")
+        verbose_name_plural = _("RSVPs")
+        indexes = [models.Index(fields=["qr_code", "email"])]
+
+    def __str__(self) -> str:
+        return f"{self.name} ({self.qr_code})"
+
+    @property
+    def ticket_url(self) -> str:
+        return f"{self.qr_code.short_url}/t/{self.token}"
+
+
 class BlockedDomain(models.Model):
     """Destinations staff have banned (phishing, malware, ...). Subdomains are included."""
 

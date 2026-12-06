@@ -1,0 +1,39 @@
+{% load i18n qrumy %}
+<section class="card" id="guests">
+  <div class="card-header flex-wrap">
+    <h2 class="section-title">{% translate "Guests" %}</h2>
+    {% if event.totals.registrations and can.content_edit %}<a href="{% url 'qr_rsvps_export' org_slug=current_organization.slug pk=qr.pk %}" class="btn btn-sm btn-secondary">{% icon 'download' 'size-4' %}CSV</a>{% endif %}
+  </div>
+  <div class="grid grid-cols-3 divide-x divide-line border-b border-line text-center">
+    <div class="p-4"><p class="text-2xl font-semibold">{{ event.totals.registrations }}</p><p class="text-xs text-muted">{% translate "Registrations" %}</p></div>
+    <div class="p-4"><p class="text-2xl font-semibold">{{ event.totals.people }}{% if qr.payload.capacity %}<span class="text-base font-normal text-muted"> / {{ qr.payload.capacity }}</span>{% endif %}</p><p class="text-xs text-muted">{% translate "People" %}</p></div>
+    <div class="p-4"><p class="text-2xl font-semibold">{{ event.totals.people_in }}</p><p class="text-xs text-muted">{% translate "Checked in" %}</p></div>
+  </div>
+  {% if not qr.payload.rsvp %}
+    <p class="p-5 text-sm text-muted">{% translate "RSVPs are switched off for this event. Turn them on in Edit to let guests register and get tickets." %}</p>
+  {% elif qr.payload.registration_url %}
+    <p class="p-5 text-sm text-muted">{% translate "Guests register on your external registration page, so they are not listed here." %}</p>
+  {% elif not event.guests %}
+    <p class="p-5 text-sm text-muted">{% translate "No registrations yet. Share the QR code or the link: guests register on the event page and get a ticket with a check-in QR code." %}</p>
+  {% else %}
+  <div class="overflow-x-auto">
+    <table class="table">
+      <thead><tr><th>{% translate "Name" %}</th><th>{% translate "Contact" %}</th><th class="text-right">{% translate "People" %}</th><th>{% translate "Registered" %}</th><th>{% translate "Check-in" %}</th>{% if can.content_delete %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+      {% for g in event.guests %}
+        <tr>
+          <td class="font-medium">{{ g.name }}</td>
+          <td class="text-sm text-muted">{{ g.email }}{% if g.phone %}<br>{{ g.phone }}{% endif %}</td>
+          <td class="text-right">{{ g.guests }}</td>
+          <td class="whitespace-nowrap text-sm text-muted">{{ g.created_at|date:"j M, H:i" }}</td>
+          <td>{% if can.content_edit %}<form method="post" action="{% url 'qr_rsvp_check_in' org_slug=current_organization.slug pk=qr.pk rsvp_id=g.pk %}">{% csrf_token %}<button class="badge {% if g.checked_in_at %}badge-success{% else %}badge-neutral{% endif %}" title="{% if g.checked_in_at %}{% translate 'Undo check-in' %}{% else %}{% translate 'Check in' %}{% endif %}">{% if g.checked_in_at %}{% icon 'check' 'size-3.5' %}{{ g.checked_in_at|date:"H:i" }}{% else %}{% translate "Check in" %}{% endif %}</button></form>{% elif g.checked_in_at %}<span class="badge badge-success">{{ g.checked_in_at|date:"H:i" }}</span>{% endif %}</td>
+          {% if can.content_delete %}<td><form method="post" action="{% url 'qr_rsvp_delete' org_slug=current_organization.slug pk=qr.pk rsvp_id=g.pk %}" data-confirm="{% translate 'Remove this registration? The ticket will stop working.' %}">{% csrf_token %}<button class="btn-ghost rounded p-1.5 text-muted hover:text-danger" aria-label="{% translate 'Remove' %}">{% icon 'trash' 'size-4' %}</button></form></td>{% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if event.more %}<p class="border-t border-line px-5 py-3 text-xs text-muted">{% blocktranslate count n=event.more %}{{ n }} more registration in the CSV.{% plural %}{{ n }} more registrations in the CSV.{% endblocktranslate %}</p>{% endif %}
+  {% endif %}
+  <p class="border-t border-line px-5 py-3 text-xs text-muted">{% translate "At the entrance, scan a guest's ticket with your phone camera while signed in to Qrumy, then tap “Check in”." %}</p>
+</section>

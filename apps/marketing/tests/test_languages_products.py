@@ -10,7 +10,7 @@ from apps.marketing.models import Post
 from apps.marketing.seo_products import PRODUCTS
 
 pytestmark = pytest.mark.django_db
-LANGS = ["en", "az", "ru", "tr", "de"]
+LANGS = ["en", "az", "ru", "tr", "de", "hi"]
 
 
 def _prefix(lang):
@@ -56,6 +56,8 @@ def test_product_pages(client, lang):
         assert "data-track-endpoint" in body and 'data-track="cta_dynamic_click"' in body
         title = re.search(r"<title>(.*?)</title>", body, re.S).group(1).strip()
         assert len(title) <= 70, (url, title)
+        desc = re.search(r'<meta name="description" content="([^"]*)"', body).group(1)
+        assert 100 <= len(desc) <= 165, (url, desc)
         titles.add(title)
     assert len(titles) == len(PRODUCTS)
 
@@ -90,11 +92,13 @@ def test_fallback_language_pages_are_noindex(client):
     assert '<link rel="alternate" hreflang="az"' in body
     body = client.get("/de/blog/").content.decode()  # no German posts published yet
     assert 'content="noindex, follow"' in body
+    body = client.get("/hi/blog/").content.decode()  # no Hindi posts at all
+    assert 'content="noindex, follow"' in body
 
 
-def test_language_switcher_lists_five_languages(client):
+def test_language_switcher_lists_every_language(client):
     body = client.get("/").content.decode()
-    for name in ("English", "Azərbaycanca", "Русский", "Türkçe", "Deutsch"):
+    for name in ("English", "Azərbaycanca", "Русский", "Türkçe", "Deutsch", "हिन्दी"):
         assert name in body
     r = client.get("/lang/ru/?next=/digital-menu/")
     assert r.status_code == 302
@@ -103,7 +107,7 @@ def test_language_switcher_lists_five_languages(client):
 def test_seeded_drafts_are_hidden_until_published(client):
     drafts = Post.objects.filter(published_at__isnull=True)
     assert drafts.filter(language="ru").count() >= 8
-    assert set(drafts.values_list("language", flat=True)) == set(LANGS)
+    assert set(drafts.values_list("language", flat=True)) == set(LANGS) - {"hi"}
     draft = drafts.get(language="ru", translation_group="static-vs-dynamic")
     assert client.get(f"/ru/blog/{draft.slug}/").status_code == 404
     draft.published_at = timezone.now()
@@ -126,3 +130,14 @@ def test_blog_markup_numbered_list():
 
     html = content_markup("1. One <b>\n2. **Two**")
     assert html == "<ol><li>One &lt;b&gt;</li><li><strong>Two</strong></li></ol>"
+
+
+def test_event_qr_product_page_and_hindi(client):
+    body = client.get("/event-qr-code/").content.decode()
+    assert "Event QR Code with RSVP and Check-in" in body
+    assert "event-qr-en.webp" in body
+    hi = client.get("/hi/event-qr-code/").content.decode()
+    assert '<html lang="hi"' in hi and 'content="hi_IN"' in hi
+    assert "इवेंट QR कोड" in hi
+    home = client.get("/").content.decode()
+    assert 'href="/event-qr-code/"' in home  # footer / product links reach the new page

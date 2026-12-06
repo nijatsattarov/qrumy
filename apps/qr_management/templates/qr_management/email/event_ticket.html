@@ -1,0 +1,4 @@
+{% extends "qr_management/email/_event_base.html" %}{% load i18n %}
+{% block lead %}{% blocktranslate with name=rsvp.name %}Hi {{ name }}, you are registered.{% endblocktranslate %} {% translate "Open your ticket and show its QR code at the entrance." %}{% endblock %}
+{% block actions %}<a href="{{ ticket_url }}" style="display:inline-block;background:#101B3A;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:8px">{% translate "Open my ticket" %}</a>
+<p style="margin:16px 0 0;font-size:13px;color:#46516A">{% translate "Add to calendar" %}: <a href="{{ google_url }}" style="color:#101B3A">Google</a> · <a href="{{ ics_url }}" style="color:#101B3A">Apple / Outlook (.ics)</a> · <a href="{{ outlook_url }}" style="color:#101B3A">Outlook.com</a></p>{% endblock %}

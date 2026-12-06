@@ -81,6 +81,7 @@ http→https and www→apex in one hop (Nginx); 404 page with status 404 and noi
 | `/digital-menu/` | qr code menu / digital menu | qr menyu / rəqəmsal menyu | qr меню | qr menü | qr code speisekarte |
 | `/qr-code-survey/` | qr code survey / customer feedback | qr sorğu / müştəri rəyi | qr опрос / отзывы клиентов | qr anket | qr code umfrage |
 | `/event-lead-capture/` | trade show lead capture | sərgidə müştəri toplama | сбор лидов на выставке | fuar müşteri adayı toplama | messe leads erfassen |
+| `/event-qr-code/` | event qr code / rsvp qr code | tədbir qr kodu | qr-код для мероприятия | etkinlik qr kodu | event qr code |
 | `/qr-code-asset-management/` | qr code asset management | avadanlıq uçotu qr | учёт оборудования qr | qr varlık yönetimi | qr code inventarverwaltung |
 | `/multi-link-page/` | link in bio / multi-link qr | multi-link səhifə | мультиссылка | çoklu bağlantı sayfası | link in bio seite |
 | `/pricing/` | qr code generator pricing | qiymətlər | цены | fiyatlar | preise |
@@ -88,6 +89,7 @@ http→https and www→apex in one hop (Nginx); 404 page with status 404 and noi
 
 Cannibalization rules applied:
 - The **vCard tool** targets "vcard qr code" (static and free). The **digital card** targets "digital business card".
+- **Event QR code** (`/event-qr-code/`) targets guests: RSVP, add to calendar, tickets and check-in. **Event lead capture** (`/event-lead-capture/`) targets exhibitors collecting leads at a stand. The two pages link to each other.
 - The **QR code generator** tool targets the generic term. **Dynamic** has its own page.
 - Blog posts target questions ("how to…", "size", "static vs dynamic") and link to the commercial page instead of competing with it.
 
@@ -242,6 +244,8 @@ Content gaps worth owning:
 |---|---|---|
 | `*_more_languages` (6 apps) | Changes `choices` of `language` fields to include ru/tr/de. `sqlmigrate` prints no SQL; Django keeps choices in Python only. | None |
 | `marketing/0012_post_translation_group` | `ADD COLUMN translation_group varchar(80) DEFAULT '' NOT NULL` plus an index. | None (additive, empty default) |
+| `*_language_hindi` (6 apps: accounts 0007, events 0003, marketing 0014, menus 0004, organizations 0003, surveys 0003) | Adds `hi` to the `choices` of `language` fields. No SQL. | None |
+| `qr_management/0002_event_rsvp` | `CREATE TABLE qr_management_eventrsvp` (event registrations) with an index on (qr_code, email). | None (a new, empty table; nothing existing changes) |
 | `marketing/0013_seed_draft_posts` | Fills `translation_group` only where it is empty, and only for the 4 starter posts. Adds draft posts only where the slug is free and no version of that article exists in that language. Writes cover JPEGs to `MEDIA_ROOT/public/blog/`. | None. Existing posts are never edited. The reverse migration removes only seeded drafts that were never published. |
 
 No migration deletes or renames anything. All of them run automatically on container start (`RUN_MIGRATIONS=1`).
@@ -293,3 +297,12 @@ These are instructions only. Nothing has been deployed.
   - The header at 1024, 1280 and 1440 px in all 5 languages, with no wrapping or overflow.
   - The Cyrillic cover image renders correctly.
 - **Not run:** a Docker production build on this machine, Lighthouse, and real-device tests.
+
+## 14. Event QR code and Hindi (follow-up)
+
+- **Event QR code** is a new QR type (`event`) in QR Management, not a separate module: a public event page (date, venue + map, online link), add-to-calendar (Google, Outlook.com, `.ics` for Apple/Outlook desktop, with a one-hour alarm), RSVP with required consent and a honeypot, optional capacity, tickets with a private check-in QR code, check-in only by signed-in team members with edit rights, guest list + CSV export (audit-logged, formula-safe) on the QR code's page, an email reminder the day before and a feedback link after the event. A static version stores a VEVENT so phones offer to add it to the calendar.
+- New Celery beat task `qr-event-emails` (every 15 minutes). Reminder and feedback emails need the worker, beat and Resend.
+- Product page `/event-qr-code/` in all six languages, with real screenshots (`event-qr-en.webp`, `event-qr-az.webp`).
+- **Hindi** (`/hi/`, `hi_IN`): public pages, the free generator, 10 tool pages and 8 product pages are translated. There are no Hindi blog posts, so `/hi/blog/` is `noindex` and not in the sitemap. Devanagari uses the system font (Noto Sans Devanagari, Nirmala UI or Kohinoor Devanagari); no new font files were added. Legal pages and the contact page have no Hindi version, so they fall back to English and are `noindex` in Hindi.
+- Also fixed: the design options of the free generator (pattern, corners, frame, colours, logo) were untranslated in RU/TR/DE.
+- Tests: 437 pass (`pytest`), including product pages × 6 languages with a 100–165 character description check, the new event product test, 16 event QR tests and tenant isolation tests for the new guest routes.

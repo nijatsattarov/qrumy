@@ -1,0 +1,8 @@
+{% load i18n %}{% blocktranslate with name=rsvp.name %}Hi {{ name }}, see you soon!{% endblocktranslate %}
+
+{{ p.title }}
+{% if when_start %}{{ when_start|date:"l, j F Y" }}, {{ when_start|time:"H:i" }}–{{ when_end|time:"H:i" }} ({{ tz_label }})
+{% endif %}{% if location %}{{ location }}
+{% endif %}{% if p.online_url %}{{ p.online_url }}
+{% endif %}
+{% translate "Open my ticket" %}: {{ ticket_url }}

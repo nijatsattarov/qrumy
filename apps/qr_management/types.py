@@ -266,6 +266,73 @@ class CouponForm(forms.Form):
     button_url = SafeURLField(label=_("Button link"), required=False)
 
 
+class LocalDateTimeField(forms.CharField):
+    """Date and time as on the venue's clock ("2026-12-20T18:00"); the zone is separate."""
+
+    widget = forms.DateTimeInput(attrs={"type": "datetime-local"})
+
+    def clean(self, value):
+        from .event_calendar import LOCAL_FORMAT, parse_local
+
+        value = super().clean(value)
+        if not value:
+            return value
+        parsed = parse_local(value)
+        if parsed is None:
+            raise forms.ValidationError(_("Enter a valid date and time."))
+        return parsed.strftime(LOCAL_FORMAT)
+
+
+class EventForm(forms.Form):
+    title = forms.CharField(label=_("Event name"), max_length=120)
+    starts_at = LocalDateTimeField(label=_("Starts"))
+    ends_at = LocalDateTimeField(label=_("Ends"), required=False,
+                                 help_text=_("Empty: one hour after the start."))
+    timezone = forms.ChoiceField(label=_("Time zone"), initial="Asia/Baku")
+    venue = forms.CharField(label=_("Venue"), max_length=120, required=False)
+    address = forms.CharField(label=_("Address"), max_length=200, required=False)
+    online_url = SafeURLField(label=_("Online meeting link"), required=False,
+                              help_text=_("Zoom, Google Meet, Teams or a stream."))
+    description = forms.CharField(label=_("Description"), max_length=1500, required=False,
+                                  widget=forms.Textarea(attrs={"rows": 3}))
+    organizer = forms.CharField(label=_("Organizer"), max_length=120, required=False)
+    rsvp = forms.BooleanField(
+        label=_("Collect RSVPs on the event page"), required=False, initial=True,
+        help_text=_("Guests register with their name and email and get a ticket with a "
+                    "check-in QR code. Only for dynamic codes."))
+    capacity = forms.IntegerField(label=_("Places"), min_value=1,
+                                  max_value=100000, required=False)
+    ask_phone = forms.BooleanField(label=_("Ask for a phone number"), required=False)
+    registration_url = SafeURLField(
+        label=_("External registration link"), required=False,
+        help_text=_("Use your own ticketing page instead of Qrumy RSVPs."))
+    reminders = forms.BooleanField(
+        label=_("Email a reminder one day before"), required=False, initial=True)
+    feedback_url = SafeURLField(
+        label=_("Feedback link after the event"), required=False,
+        help_text=_("For example a Qrumy survey. Shown on the page and emailed to guests "
+                    "after the event."))
+
+    def __init__(self, *args, **kwargs):
+        from .event_calendar import TIMEZONES
+
+        super().__init__(*args, **kwargs)
+        zones = list(TIMEZONES)
+        current = (self.initial or {}).get("timezone")
+        if current and current not in zones:
+            zones.insert(0, current)
+        self.fields["timezone"].choices = [(z, z.replace("_", " ")) for z in zones]
+
+    def clean(self):
+        from .event_calendar import parse_local
+
+        data = super().clean()
+        start, end = parse_local(data.get("starts_at", "")), parse_local(data.get("ends_at", ""))
+        if start and end and end <= start:
+            self.add_error("ends_at", _("The end must be after the start."))
+        return data
+
+
 class FileForm(forms.Form):
     title = forms.CharField(label=_("Title"), max_length=120, required=False)
     file = forms.FileField(label=_("File"), required=False)
@@ -299,6 +366,12 @@ def _sms(p) -> str:
 def _email(p) -> str:
     return helpers.make_make_email_data(p["email"], subject=p.get("subject") or None,
                                         body=p.get("body") or None)
+
+
+def _vevent(p) -> str:
+    from .event_calendar import vevent
+
+    return vevent(p)
 
 
 def _wifi(p) -> str:
@@ -358,6 +431,9 @@ register(QRType("whatsapp", _("WhatsApp"), "message", _("Start a WhatsApp chat")
                 WhatsAppForm, (DYNAMIC, STATIC), encode=_wa_url, destination=_wa_url))
 register(QRType("location", _("Location"), "pin", _("Open a place on the map"), LocationForm,
                 (DYNAMIC, STATIC), encode=_maps_url, destination=_maps_url))
+register(QRType("event", _("Event"), "calendar",
+                _("Event page with RSVP, tickets and add to calendar"), EventForm,
+                (DYNAMIC, STATIC), encode=_vevent, landing=True))
 register(QRType("app", _("App download"), "phone-device", _("Send people to the right app store"),
                 AppForm, (DYNAMIC,)))
 register(QRType("coupon", _("Coupon"), "ticket", _("Show a discount or offer"), CouponForm,

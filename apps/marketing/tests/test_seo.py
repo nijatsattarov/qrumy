@@ -44,7 +44,7 @@ def test_homepage_targets_free_qr_code_generator(client):
     assert _head(az)[0].startswith("Pulsuz QR Kod Generatoru")
 
 
-@pytest.mark.parametrize("lang", ["en", "az", "ru", "tr", "de"])
+@pytest.mark.parametrize("lang", ["en", "az", "ru", "tr", "de", "hi"])
 def test_tool_pages_unique_and_complete(client, lang):
     titles, descs, h1s = set(), set(), set()
     prefix = "" if lang == "en" else f"/{lang}"
@@ -57,7 +57,7 @@ def test_tool_pages_unique_and_complete(client, lang):
         assert len(h1) == 1 and 'id="gen-form"' in body  # the free generator is on the page
         assert f'name="type" value="{tool.type_key}"' in body
         assert f'rel="canonical" href="http://localhost:8000{url}"' in body
-        for code in ("en", "az", "ru", "tr", "de", "x-default"):
+        for code in ("en", "az", "ru", "tr", "de", "hi", "x-default"):
             assert f'<link rel="alternate" hreflang="{code}"' in body
         assert f'<html lang="{lang}"' in body
         _, types = _ld(body)

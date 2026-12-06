@@ -20,6 +20,7 @@ OBJECT_ROUTES_COVERED = {
     # QR Management
     "qr_detail", "qr_edit", "qr_set_status", "qr_delete", "qr_download", "qr_landing_preview",
     "qr_analytics_export", "qr_folder_rename", "qr_folder_delete",
+    "qr_rsvps_export", "qr_rsvp_check_in", "qr_rsvp_delete",
     "qr_create",  # extra kwarg is a type key, not an object id
     # Surveys
     "survey_builder", "survey_create_qr", "survey_delete", "survey_preview",
@@ -176,6 +177,31 @@ def test_cannot_touch_foreign_qr_codes(client, two_orgs, victim_qr, name, extra,
     assert resp.status_code == 404
     victim_qr.refresh_from_db()
     assert victim_qr.status == "active" and victim_qr.deleted_at is None
+
+
+def test_cannot_touch_foreign_event_guests(client, two_orgs, make_qr):
+    from apps.qr_management.models import EventRSVP
+
+    victim, attacker_org, attacker = two_orgs
+    payload = {"title": "Secret party", "starts_at": "2030-05-01T18:00", "timezone": "UTC",
+               "rsvp": True}
+    victim_event = make_qr(victim, qr_type="event", name="Victim event", payload=payload)
+    own_event = make_qr(attacker_org, qr_type="event", name="Own event", payload=payload)
+    guest = EventRSVP.objects.create(organization=victim, qr_code=victim_event,
+                                     name="Guest", email="guest@example.com", consent=True)
+    client.force_login(attacker)
+    for pk in (victim_event.pk, own_event.pk):  # foreign event, or own event + foreign guest
+        kw = {"org_slug": attacker_org.slug, "pk": pk}
+        if pk == victim_event.pk:
+            assert client.get(reverse("qr_rsvps_export", kwargs=kw)).status_code == 404
+        for name in ("qr_rsvp_check_in", "qr_rsvp_delete"):
+            url = reverse(name, kwargs={**kw, "rsvp_id": guest.pk})
+            assert client.post(url).status_code == 404
+    own_csv = client.get(reverse("qr_rsvps_export", kwargs={"org_slug": attacker_org.slug,
+                                                             "pk": own_event.pk}))
+    assert b"guest@example.com" not in own_csv.content
+    guest.refresh_from_db()
+    assert guest.checked_in_at is None
 
 
 def test_bulk_action_ignores_foreign_ids(client, two_orgs, victim_qr):
