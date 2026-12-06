@@ -1,0 +1,31 @@
+title: QR-Etiketten für Geräte: Wartung und Störungen per Scan erfassen
+slug: qr-etiketten-geraete-wartung
+excerpt: Ein QR-Etikett an jeder Maschine: Mitarbeitende sehen per Scan die Historie oder melden eine Störung, und Sie sehen, was wie oft ausfällt.
+keywords: qr code inventar, qr etikett geräte, wartung qr code
+---
+In vielen Unternehmen stehen Gerätedaten in einer Tabelle, die niemand pflegt, und Störungen werden telefonisch oder gar nicht gemeldet. Ein QR-Etikett an jedem Gerät bringt die richtigen Informationen genau dorthin, wo sie gebraucht werden.
+
+## So funktioniert es
+1. Legen Sie für jedes Gerät ein Profil an: Name, Standort, Seriennummer, Fotos und Dokumente wie Bedienungsanleitungen.
+2. Drucken Sie das QR-Etikett und kleben Sie es auf Maschine, Werkzeug, Fahrzeug oder Möbelstück.
+3. Wer den Code scannt, sieht das öffentliche Profil. Mitarbeitende melden auf derselben Seite eine Störung, mit Beschreibung und Foto.
+4. Das zuständige Team erhält die Meldung, behebt das Problem und trägt die Arbeit in die Wartungshistorie ein.
+
+## Was Sie gewinnen
+- **Schnellere Störungsmeldungen**: keine Formulare suchen, keine Anrufe. Ein Scan dauert Sekunden.
+- **Vollständige Historie**: jede Störung und jede Wartung wird beim Gerät gespeichert.
+- **Klare Standorte**: Geräte nach Gebäude, Etage und Raum ordnen.
+- **Bessere Entscheidungen**: sehen, welche Geräte am häufigsten ausfallen, und Ersatz planen.
+
+## Wo es sich bewährt
+- Fabriken und Werkstätten mit Maschinen und Werkzeugen.
+- Hotels, Büros und Schulen mit Möbeln, Klimaanlagen und IT-Geräten.
+- Verleihfirmen, die Geräte an Kunden ausgeben.
+- Facility-Teams, die viele Standorte betreuen.
+
+## Tipps für Etiketten
+- Für draußen oder in der Industrie robuste, wetterfeste Etiketten verwenden.
+- Das Etikett gut erreichbar anbringen, nicht hinter der Maschine.
+- Einen kurzen Hinweis ergänzen, etwa „Scannen, um ein Problem zu melden“.
+
+Testen Sie die [QR-Inventarverwaltung](/de/qr-code-asset-management/) von Qrumy, während der Beta kostenlos.

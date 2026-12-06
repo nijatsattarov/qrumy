@@ -35,6 +35,17 @@ class StaticViewSitemap(SiteUrlSitemap):
     def location(self, item):
         return reverse(item)
 
+    def get_languages_for_item(self, item):
+        from . import seo
+
+        if item == "contact":
+            return seo.contact_languages()
+        if item == "blog":
+            return seo.blog_languages()
+        if item in ("terms", "privacy"):
+            return seo.legal_languages(item)
+        return super().get_languages_for_item(item)
+
     def priority(self, item):
         return {"home": 1.0, "pricing": 0.7, "blog": 0.6}.get(item, 0.4)
 
@@ -57,6 +68,28 @@ class ToolSitemap(SiteUrlSitemap):
 
     def priority(self, tool):
         return 0.9 if tool.slug == "qr-code-generator" else 0.8
+
+
+class ProductSitemap(SiteUrlSitemap):
+    """Product landing pages for the modules that are released."""
+
+    i18n = True
+    alternates = True
+    x_default = True
+    changefreq = "monthly"
+
+    def items(self):
+        from .seo_products import PRODUCTS
+
+        live = set(settings.QRUMY_AVAILABLE_MODULES)
+        return [p for p in PRODUCTS
+                if p.module in live and not _noindexed(f"product:{p.slug}")]
+
+    def location(self, product):
+        return reverse(product.url_name)
+
+    def priority(self, product):
+        return 0.8
 
 
 class BlogSitemap(SiteUrlSitemap):

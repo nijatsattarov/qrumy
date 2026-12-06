@@ -1,0 +1,121 @@
+{% extends "layouts/marketing.html" %}
+{% load i18n qrumy %}
+{% block title %}{{ seo.title }}{% endblock %}
+{% block title_suffix %}{% endblock %}
+{% block meta_description %}{{ seo.description }}{% endblock %}
+{% block extra_head %}<link rel="preload" as="image" href="{{ screen }}" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">{{ ld_json }}</script>{% endblock %}
+{% block content %}
+{% url 'account_signup' as signup_url %}{% url 'app_home' as app_url %}
+<div data-track-endpoint="{% url 'track_event' %}" data-track-page="product:{{ product.slug }}">
+<section class="relative overflow-hidden">
+  <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(ellipse_60%_60%_at_50%_0%,rgb(79_124_255/0.10),transparent)]"></div>
+  <div class="relative mx-auto max-w-6xl px-4 pt-6 sm:px-6">{% include "marketing/_breadcrumbs.html" %}</div>
+  <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-8 sm:px-6 {% if product.wide %}lg:grid-cols-[1fr_1.1fr]{% else %}lg:grid-cols-[1.2fr_0.8fr]{% endif %}">
+    <div>
+      <p class="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-xs font-medium text-muted"><span class="size-1.5 rounded-full bg-accent-500"></span>{% translate "Free during the beta" %} · {% translate "No credit card" %}</p>
+      <h1 class="mt-4 text-4xl font-semibold leading-[1.1] tracking-[-0.03em] sm:text-5xl">{{ seo.h1 }}</h1>
+      <p class="mt-5 max-w-xl text-lg leading-relaxed text-muted">{{ c.intro }}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="{% if user.is_authenticated %}{{ app_url }}{% else %}{{ signup_url }}{% endif %}" class="btn btn-primary" data-track="cta_dynamic_click">{% translate "Start free" %}{% icon 'arrow-right' 'size-4' %}</a>
+        <a href="#how" class="btn btn-secondary">{% translate "How it works" %}</a>
+      </div>
+      <ul class="mt-8 grid gap-2 text-sm text-muted sm:grid-cols-2">
+        <li class="flex items-center gap-2">{% icon 'check' 'size-4 shrink-0 text-accent-500' %}{% translate "Sign up with email or Google" %}</li>
+        <li class="flex items-center gap-2">{% icon 'check' 'size-4 shrink-0 text-accent-500' %}{% translate "Works on any phone, no app" %}</li>
+        <li class="flex items-center gap-2">{% icon 'check' 'size-4 shrink-0 text-accent-500' %}{% translate "Edit anytime, no reprinting" %}</li>
+        <li class="flex items-center gap-2">{% icon 'check' 'size-4 shrink-0 text-accent-500' %}{% translate "Your team, roles and data in one place" %}</li>
+      </ul>
+    </div>
+    <figure class="{% if product.wide %}{% else %}mx-auto w-full max-w-[300px]{% endif %}">
+      {% if product.wide %}
+      <div class="overflow-hidden rounded-2xl border-[6px] border-t-[18px] border-navy-900 bg-surface shadow-[0_24px_60px_-20px_rgb(16_27_58/0.45)]">
+        <img src="{{ screen }}" alt="{{ c.screen_alt }}" width="1200" height="750" fetchpriority="high" decoding="async" class="block h-auto w-full">
+      </div>
+      {% else %}
+      <div class="overflow-hidden rounded-[2.4rem] border-[10px] border-navy-900 bg-surface shadow-[0_24px_60px_-20px_rgb(16_27_58/0.45)]">
+        <img src="{{ screen }}" alt="{{ c.screen_alt }}" width="780" height="1328" fetchpriority="high" decoding="async" class="block h-auto w-full">
+      </div>
+      {% endif %}
+      <figcaption class="mt-3 text-center text-xs text-muted">{% translate "A real Qrumy screen with demo data." %}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="border-t border-line bg-canvas py-16">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">{% blocktranslate with name=c.link_label %}Why teams choose Qrumy for {{ name }}{% endblocktranslate %}</h2>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+      {% for title, text in c.benefits %}
+      <div class="card p-6">
+        <h3 class="flex items-center gap-2 font-semibold">{% icon 'check' 'size-5 shrink-0 text-accent-500' %}{{ title }}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted">{{ text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="how" class="scroll-mt-20 py-16">
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-2">
+    <div>
+      <h2 class="text-2xl font-semibold tracking-tight">{% translate "How it works" %}</h2>
+      <ol class="mt-6 space-y-4">
+        {% for step in c.steps %}
+        <li class="flex gap-4"><span class="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-navy-900 text-sm font-semibold text-white">{{ forloop.counter }}</span><p class="pt-1 leading-relaxed">{{ step }}</p></li>
+        {% endfor %}
+      </ol>
+    </div>
+    <div>
+      <h2 class="text-2xl font-semibold tracking-tight">{% translate "Who uses it" %}</h2>
+      <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+        {% for use in c.uses %}<li class="flex items-start gap-2 rounded-xl border border-line bg-surface p-4 text-sm">{% icon 'check' 'size-4 mt-0.5 shrink-0 text-accent-500' %}{{ use }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="border-t border-line bg-canvas py-16">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h2 class="text-2xl font-semibold tracking-tight">{% translate "Frequently asked questions" %}</h2>
+    <div class="mt-6 divide-y divide-line rounded-2xl border border-line bg-surface">
+      {% for q, a in c.faq %}
+      <details class="group p-5"{% if forloop.first %} open{% endif %}>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium"><h3 class="text-base">{{ q }}</h3>{% icon 'chevron-down' 'size-4 shrink-0 text-muted transition-transform group-open:rotate-180' %}</summary>
+        <p class="mt-3 leading-relaxed text-muted">{{ a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="py-16">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    {% if related %}
+    <h2 class="text-2xl font-semibold tracking-tight">{% translate "Works well with" %}</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {% for r in related %}
+      <a href="{% url r.url_name %}" class="card flex flex-col p-5 text-ink no-underline hover:border-line-strong">
+        <span class="flex items-center gap-3 font-semibold"><span class="inline-flex size-9 items-center justify-center rounded-lg bg-canvas">{% icon r.icon 'size-4' %}</span>{{ r.label }}</span>
+        <span class="mt-2 text-sm leading-relaxed text-muted">{{ r.text }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <p class="mt-8 text-sm text-muted">{% translate "Free QR tools, no sign-up:" %}
+      {% for t in tools %}<a href="{% url t.url_name %}" class="chip ml-1">{% icon t.icon 'size-3.5' %}{{ t.label }}</a>{% endfor %}
+    </p>
+  </div>
+</section>
+
+<section class="pb-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="rounded-3xl bg-navy-900 px-6 py-12 text-center text-white sm:px-12">
+      <h2 class="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{% blocktranslate with name=c.link_label %}Start with {{ name }} today{% endblocktranslate %}</h2>
+      <p class="mx-auto mt-3 max-w-xl text-white/70">{% translate "Every released feature is free while Qrumy is in beta. Paid plans come later, and we will tell you well in advance." %}</p>
+      <a href="{% if user.is_authenticated %}{{ app_url }}{% else %}{{ signup_url }}{% endif %}" class="btn mt-6 bg-white text-navy-900 hover:bg-white/90" data-track="cta_dynamic_click">{% translate "Create a free account" %}{% icon 'arrow-right' 'size-4' %}</a>
+    </div>
+  </div>
+</section>
+</div>
+{% endblock %}

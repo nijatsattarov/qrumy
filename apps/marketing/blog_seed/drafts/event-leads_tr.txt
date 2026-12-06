@@ -1,0 +1,25 @@
+title: Etkinliklerde QR kod ile potansiyel müşteri toplama ve takip
+slug: etkinliklerde-qr-ile-musteri-toplama
+excerpt: Fuarda sohbet başlatmak kolaydır, onu kaybetmek de. QR tabanlı bir süreç standda iletişim bilgilerini toplar ve her potansiyel müşterinin takip edilmesini sağlar.
+keywords: etkinlik potansiyel müşteri toplama, fuar müşteri adayları, qr kod form
+---
+Yoğun bir fuardan sonra ekiplerin çoğu bir yığın kartvizit, telefonda birkaç not ve önce kimi araması gerektiğine dair net bir fikir olmadan döner. Potansiyel müşteriler birkaç gün içinde soğur. Basit bir QR süreci bunu çözer.
+
+## Standda
+1. QR kodu standınıza, broşürlere ve personelin yaka kartlarına basın.
+2. Ziyaretçiler kodu tarar ve kendi telefonlarında kısa bir forma iletişim bilgilerini bırakır. Uygulama veya yaka kartı okuyucu gerekmez.
+3. Personeliniz kısa bir not ve bir değerlendirme ekler: **sıcak**, **ılık** veya **soğuk**.
+
+## Formda ne sorulmalı
+Kısa tutun. Ad, şirket, e-posta veya telefon ve nitelendirmeye yardımcı bir iki soru: "Neyle ilgileniyorsunuz?" ve "Ne zaman karar vermeyi planlıyorsunuz?". Her ek alan formu tamamlayanların sayısını azaltır.
+
+## Etkinlikten sonra
+- Sohbet henüz tazeyken, 48 saat içinde **sıcak** adaylarla başlayın.
+- Her adayı bir çalışma arkadaşınıza atayın ve son tarihli bir görev oluşturun.
+- İlk e-posta için takip şablonlarını kullanın, sonra bir iki satırı kişiselleştirin.
+- Her adayı basit bir satış hattında izleyin: yeni, iletişime geçildi, kazanıldı veya kaybedildi.
+
+## Etkinliği ölçün
+Kaç aday topladığınızı, kaçının sıcak olduğunu ve kaçının toplantıya veya satışa dönüştüğünü sayın. Bir dahaki sefere hangi etkinliğin stanta değdiğini bileceksiniz.
+
+Qrumy'nin [etkinlik müşteri adayı toplama](/tr/event-lead-capture/) modülü tüm bunları tek yerde yapar: QR formlar, nitelendirme, satış hattı, görevler ve takip şablonları. Beta süresince ücretsizdir.

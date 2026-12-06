@@ -3,6 +3,7 @@ from django.views.decorators.csrf import csrf_exempt
 from django_ratelimit.decorators import ratelimit
 
 from . import contact, generator, views
+from .seo_products import PRODUCTS
 from .seo_tools import TOOLS
 
 urlpatterns = [
@@ -21,4 +22,7 @@ urlpatterns = [
     path("privacy/", views.legal, {"kind": "privacy"}, name="privacy"),
     # Free QR generator landing pages (one per QR type / search intent)
     *[path(f"{t.slug}/", views.tool_page, {"slug": t.slug}, name=t.url_name) for t in TOOLS],
+    # Product landing pages (one per product / search intent)
+    *[path(f"{p.slug}/", views.product_page, {"slug": p.slug}, name=p.url_name)
+      for p in PRODUCTS],
 ]

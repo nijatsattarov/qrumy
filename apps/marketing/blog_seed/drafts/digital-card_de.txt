@@ -1,0 +1,27 @@
+title: Digitale Visitenkarte: So funktioniert sie und darum wechseln Teams
+slug: digitale-visitenkarte-ratgeber
+excerpt: Eine digitale Visitenkarte teilt Kontaktdaten, Links und Foto mit einem Scan, landet direkt im Adressbuch des Handys und geht nie aus.
+keywords: digitale visitenkarte, qr visitenkarte, vcard qr code
+---
+Papiervisitenkarten gehen verloren, sind vor der Messe aufgebraucht und veralten, sobald sich eine Telefonnummer ändert. Eine digitale Visitenkarte ist eine kleine Webseite mit Ihren Daten, die per QR-Code oder Link geteilt wird.
+
+## So funktioniert es
+1. Sie erstellen eine Karte mit Name, Position, Foto, Telefon, E-Mail, Website, Standort und sozialen Netzwerken.
+2. Qrumy erzeugt dafür einen QR-Code und einen kurzen Link.
+3. Ihr Gegenüber scannt den Code mit der Handykamera. Die Karte öffnet sich im Browser, ohne App.
+4. Ein Tipp auf **Kontakt speichern** legt Sie im Adressbuch an.
+
+## Warum Teams digitale Visitenkarten nutzen
+- **Immer aktuell**: Telefonnummer oder Position einmal ändern, und jede geteilte Karte zeigt die neuen Daten.
+- **Einheitliche Marke**: Vorlage und Farben wählen und für das ganze Team nutzen.
+- **Messbar**: sehen, wie oft eine Karte aufgerufen, der Kontakt gespeichert oder ein Link geklickt wurde.
+- **Kein Nachdruck**: neue Mitarbeitende haben in Minuten eine Karte.
+
+## Wo der QR-Code Ihrer Karte hingehört
+- Auf die Rückseite gedruckter Karten, falls Sie noch welche verteilen.
+- In die E-Mail-Signatur und als Aufkleber auf den Laptop.
+- Auf das Namensschild oder den Stand auf der Messe.
+- Auf den Sperrbildschirm des Handys, um ihn persönlich zu zeigen.
+
+## vCard-QR-Code oder digitale Visitenkarte?
+Ein [vCard-QR-Code](/de/vcard-qr-code-generator/) speichert die Kontaktdaten im Code selbst. Er ist kostenlos und funktioniert offline, lässt sich nach dem Druck aber nicht ändern und hat weder Foto noch Links oder Statistiken. Eine [digitale Visitenkarte](/de/digital-business-card/) können Sie jederzeit bearbeiten, und sie zeigt viel mehr.

@@ -1,0 +1,27 @@
+title: How to share your Wi-Fi with a QR code
+slug: wifi-qr-code-guide
+excerpt: Guests scan once and join your network, without spelling out a long password. Here is how to make a Wi-Fi QR code and where to place it.
+keywords: wifi qr code, share wifi qr, wifi password qr code
+---
+Reading a long Wi-Fi password aloud, letter by letter, is slow and full of mistakes. A Wi-Fi QR code lets guests join your network with one scan: the phone camera reads the network name and password and offers to connect.
+
+## How to create a Wi-Fi QR code
+1. Open the free [Wi-Fi QR code generator](/wifi-qr-code-generator/). No sign-up is needed.
+2. Enter the network name (SSID) exactly as it appears, including capital letters.
+3. Choose the security type, usually WPA/WPA2, and type the password.
+4. Download the code as PNG for printing or SVG for design files.
+5. Test it with two different phones before you print.
+
+## Where to put it
+- **Cafés and restaurants**: on table tents, next to the menu code.
+- **Hotels and guest houses**: in the room, on the key card holder or at reception.
+- **Offices**: in meeting rooms and the reception area, on a separate guest network.
+- **At home**: on the fridge or by the router, for visiting friends and family.
+
+## Keep your network safe
+- Share a **guest network**, not the one your office computers and printers use.
+- A Wi-Fi QR code contains the password in readable form. Anyone who photographs it can join, so place it where only your guests can see it.
+- If you change the password, print a new code. A Wi-Fi code is static: the details are stored in the code itself.
+
+## Combine it with other codes
+Many venues place a Wi-Fi code next to a [digital menu](/digital-menu/) or a short feedback survey. Keep each code clearly labelled, such as "Wi-Fi" and "Menu", so guests scan the right one.

@@ -10,6 +10,10 @@ const files = [
    "static/vendor/fonts/inter-latin-wght-normal.woff2"],
   ["node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2",
    "static/vendor/fonts/inter-latin-ext-wght-normal.woff2"],
+  ["node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2",
+   "static/vendor/fonts/inter-cyrillic-wght-normal.woff2"],
+  ["node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2",
+   "static/vendor/fonts/inter-cyrillic-ext-wght-normal.woff2"],
 ];
 mkdirSync("static/vendor/fonts", { recursive: true });
 for (const [src, dest] of files) cpSync(src, dest);

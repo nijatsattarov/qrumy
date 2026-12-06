@@ -2,6 +2,7 @@ import json
 
 from django.conf import settings
 from django.shortcuts import render
+from django.templatetags.static import static
 from django.utils import translation
 from django.utils.translation import gettext_lazy as _
 
@@ -24,6 +25,11 @@ PRODUCTS = [
                   "location, social media and a gallery, shared by QR code or link."),
      "points": [_("Four templates in your colours"), _("“Save contact” with one tap"),
                 _("Views, saved contacts and link clicks")]},
+    {"key": "menus", "icon": "menu-book", "name": _("Digital Menu"),
+     "summary": _("A QR menu for restaurants, cafés and hotels: update dishes and prices "
+                  "instantly, without reprinting."),
+     "points": [_("Categories, photos and prices"), _("Edit anytime, no reprinting"),
+                _("Works on any phone, no app")]},
     {"key": "events", "icon": "calendar", "name": _("Event Lead Capture"),
      "summary": _("Turn trade-show and event conversations into qualified leads, then follow "
                   "up before they go cold."),
@@ -81,15 +87,22 @@ FAQ = [
     (_("Can I use Qrumy with my team?"),
      _("Yes. Invite colleagues to your organization and give each person a role — Owner, Admin, "
        "Manager, Member or Viewer. Each organization's data is private to that organization.")),
-    (_("Is Qrumy available in Azerbaijani?"),
-     _("Yes. Qrumy is available in English and Azerbaijani. You can switch the language at any "
-       "time.")),
+    (_("Which languages is Qrumy available in?"),
+     _("The website and public pages are available in English, Azerbaijani, Russian, Turkish "
+       "and German. The dashboard is fully translated into English and Azerbaijani. You can "
+       "switch the language at any time.")),
 ]
 
 
 def home(request):
     available = set(settings.QRUMY_AVAILABLE_MODULES)
-    products = [{**p, "available": p["key"] in available} for p in PRODUCTS]
+    from .seo_products import PRODUCTS as PRODUCT_PAGES
+
+    pages = {pp.module: pp.url_name for pp in PRODUCT_PAGES if pp.module != "qr"}
+    pages["qr"] = "product_dynamic_qr_code_generator"
+    products = [{**p, "available": p["key"] in available,
+                 "page": pages.get(p["key"]) if p["key"] in available else None}
+                for p in PRODUCTS]
     from . import seo
     from .generator import generator_context
     from .seo_tools import TOOLS, content
@@ -162,6 +175,49 @@ def tool_page(request, slug):
         **generator_context(request, request.GET.get("type") or tool.type_key)})
 
 
+def product_page(request, slug):
+    """A landing page for one Qrumy product (dynamic QR, cards, menus, surveys…)."""
+    from django.http import Http404
+    from django.urls import reverse
+
+    from . import seo
+    from .seo_products import PRODUCTS_BY_SLUG, content, screen_url
+    from .seo_tools import TOOLS_BY_SLUG
+    from .seo_tools import content as tool_content
+
+    product = PRODUCTS_BY_SLUG[slug]
+    if product.module not in settings.QRUMY_AVAILABLE_MODULES:
+        raise Http404
+    lang = translation.get_language()
+    c = content(product, lang)
+    meta = seo.page_meta(request, f"product:{slug}", title=c["title"],
+                         description=c["description"], h1=c["h1"])
+    related = []
+    for rel in product.related:
+        p = PRODUCTS_BY_SLUG[rel]
+        if p.module in settings.QRUMY_AVAILABLE_MODULES:
+            rc = content(p, lang)
+            related.append({"url_name": p.url_name, "icon": p.icon, "label": rc["link_label"],
+                            "text": rc["description"]})
+    tools = [{"url_name": TOOLS_BY_SLUG[t].url_name, "icon": TOOLS_BY_SLUG[t].icon,
+              "label": tool_content(TOOLS_BY_SLUG[t], lang)["link_label"]}
+             for t in product.tools]
+    crumbs = [(str(_("Home")), reverse("home")), (c["h1"], request.path)]
+    screen = static(screen_url(product, lang))
+    app_ld = {"@type": "SoftwareApplication", "name": f"Qrumy – {c['link_label']}",
+              "url": meta["url"], "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Any (web browser)", "inLanguage": lang,
+              "description": c["description"], "screenshot": settings.SITE_URL + screen,
+              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD",
+                         "description": str(_("Free during the beta"))},
+              "publisher": {"@id": settings.SITE_URL + "/#organization"}}
+    return render(request, "marketing/product.html", {
+        "product": product, "c": c, "seo": meta, "related": related, "tools": tools,
+        "crumbs": crumbs, "screen": screen,
+        "ld_json": seo.graph(seo.organization_ld(), app_ld, seo.breadcrumbs_ld(crumbs),
+                             seo.faq_ld(c["faq"]))})
+
+
 def pricing(request):
     from . import seo
 
@@ -187,6 +243,11 @@ def legal(request, kind):
     if len(first) > 155:
         first = first[:152].rsplit(" ", 1)[0] + "…"
     meta = seo.page_meta(request, kind, title=doc.title, description=first)
+    # A document shown in another language (English fallback) is a duplicate of the
+    # original: keep it out of the index and out of the hreflang set.
+    meta["languages"] = seo.legal_languages(kind)
+    if doc.language != translation.get_language():
+        meta["noindex"] = True
     return render(request, "marketing/legal.html", {"doc": doc, "seo": meta})
 
 
@@ -199,8 +260,11 @@ def blog_index(request):
     posts = Post.objects.published().filter(language=translation.get_language())
     page = Paginator(posts, 9).get_page(request.GET.get("page"))
     meta = seo.page_meta(request, "blog", **seo.defaults_for("blog"))
-    if page.number > 1:
-        meta["noindex"] = True  # page 2+ of the list: crawl links, don't index the list
+    meta["languages"] = seo.blog_languages()
+    if page.number > 1 or not page.paginator.count:
+        # page 2+ of the list: crawl links, don't index the list; a language without
+        # posts of its own yet is an empty page.
+        meta["noindex"] = True
     return render(request, "marketing/blog_index.html", {"page": page, "seo": meta})
 
 
@@ -218,8 +282,10 @@ def blog_post(request, slug):
     if post is None:
         # Switching language on a post leads to the same slug in the other language;
         # posts are written separately per language, so show that language's blog.
-        if Post.objects.published().filter(slug=slug).exists():
-            return redirect("blog")
+        other = Post.objects.published().filter(slug=slug).first()
+        if other is not None:
+            twin = other.translations().filter(language=translation.get_language()).first()
+            return redirect(twin.get_absolute_url() if twin else "blog")
         raise Http404
     more = (Post.objects.published().filter(language=post.language)
             .exclude(pk=post.pk)[:3])
@@ -242,13 +308,20 @@ def blog_post(request, slug):
                "image": meta["image"]}
     if post.keywords:
         posting["keywords"] = post.keywords
+    versions = sorted([post, *post.translations()],
+                      key=lambda p: [c for c, _n in settings.LANGUAGES].index(p.language))
+    alternates = [(p.language, site + p.get_absolute_url()) for p in versions]
+    default = next((url for code, url in alternates if code == settings.LANGUAGE_CODE), None)
+    if default and len(alternates) > 1:
+        alternates.append(("x-default", default))
     tools = [TOOLS_BY_SLUG[s] for s in ("qr-code-generator", "wifi-qr-code-generator",
                                         "whatsapp-qr-code-generator")]
     lang = post.language
     tool_links = [{"url_name": t.url_name, "icon": t.icon,
                    "label": content(t, lang)["link_label"]} for t in tools]
     return render(request, "marketing/blog_post.html", {
-        "post": post, "more": more, "seo": meta, "crumbs": crumbs, "tool_links": tool_links,
+        "post": post, "more": more, "seo": meta, "alternates": alternates, "crumbs": crumbs,
+        "tool_links": tool_links,
         "ld_json": seo.graph(seo.organization_ld(), posting, seo.breadcrumbs_ld(crumbs))})
 
 

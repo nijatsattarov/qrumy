@@ -179,10 +179,15 @@ SOCIALACCOUNT_EMAIL_AUTHENTICATION = True
 SOCIALACCOUNT_EMAIL_AUTHENTICATION_AUTO_CONNECT = True
 
 # ---------------------------------------------------------------------------
-# i18n — English (default) + Azerbaijani
+# i18n — English (default), Azerbaijani, Russian, Turkish, German
 # ---------------------------------------------------------------------------
 LANGUAGE_CODE = "en"
-LANGUAGES = [("en", _("English")), ("az", _("Azerbaijani"))]
+LANGUAGES = [("en", _("English")), ("az", _("Azerbaijani")), ("ru", _("Russian")),
+             ("tr", _("Turkish")), ("de", _("German"))]
+# Each language's own name (language menus) and its Open Graph locale.
+LANGUAGE_NATIVE_NAMES = {"en": "English", "az": "Azərbaycanca", "ru": "Русский",
+                         "tr": "Türkçe", "de": "Deutsch"}
+OG_LOCALES = {"en": "en_US", "az": "az_AZ", "ru": "ru_RU", "tr": "tr_TR", "de": "de_DE"}
 # locale/ is ours (makemessages writes there); locale_vendor/ holds Azerbaijani
 # translations for third-party packages that ship none (django-unfold).
 LOCALE_PATHS = [BASE_DIR / "locale", BASE_DIR / "locale_vendor"]

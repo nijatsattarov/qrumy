@@ -1,0 +1,31 @@
+title: Avadanlıq üçün QR etiketlər: təmir və nasazlıqları skanla izləyin
+slug: avadanliq-qr-etiketleri-texniki-xidmet
+excerpt: Hər maşına və alətə QR etiket vurun. İşçilər onu skan edib aktivin tarixçəsinə baxır və ya nasazlıq bildirir, rəhbərlər isə nəyin nə qədər tez-tez xarab olduğunu görür.
+keywords: aktiv qr kod, avadanlıq qr etiket, texniki xidmət izləmə
+---
+Bir çox şirkətdə avadanlıq məlumatları heç kimin yeniləmədiyi cədvəldə saxlanılır, nasazlıqlar isə telefonla bildirilir və ya ümumiyyətlə bildirilmir. Hər aktivdəki QR etiket lazım olan məlumatı tam lazım olan yerə gətirir.
+
+## Necə işləyir
+1. Hər aktiv üçün profil yaradın: ad, yer, seriya nömrəsi, şəkillər və təlimatlar kimi sənədlər.
+2. Onun QR etiketini çap edib maşına, alətə, nəqliyyat vasitəsinə və ya mebelə yapışdırın.
+3. Skan edən hər kəs aktivin ictimai profilini görür. İşçilər eyni səhifədən təsvir və şəkillə nasazlıq bildirə bilir.
+4. Məsul komanda bildirişi alır, problemi həll edir və işi texniki xidmət tarixçəsinə yazır.
+
+## Nə qazanırsınız
+- **Daha sürətli bildiriş**: forma axtarmaq və zəng etmək lazım deyil. Skan bir neçə saniyə çəkir.
+- **Tam tarixçə**: hər nasazlıq və təmir işi aktivlə birlikdə saxlanılır.
+- **Aydın yerləşmə**: aktivləri bina, mərtəbə və otaq üzrə qruplaşdırın.
+- **Daha yaxşı qərarlar**: hansı aktivlərin daha tez-tez xarab olduğunu görün və dəyişdirməni planlaşdırın.
+
+## Harada yaxşı işləyir
+- Maşın və alətləri olan zavod və emalatxanalarda.
+- Mebel, kondisioner və İT avadanlığı olan otel, ofis və məktəblərdə.
+- Müştərilərə avadanlıq verən icarə şirkətlərində.
+- Çoxlu obyektə xidmət edən texniki komandalarda.
+
+## Etiketlər üçün məsləhətlər
+- Açıq hava və ya sənaye şəraiti üçün davamlı etiketlərdən istifadə edin.
+- Etiketi maşının arxasına yox, asan çatılan yerə vurun.
+- "Problemi bildirmək üçün skan edin" kimi qısa yazı əlavə edin.
+
+Qrumy-nin [QR ilə aktivlərin idarə olunması](/az/qr-code-asset-management/) modulunu sınayın, beta dövründə pulsuzdur.

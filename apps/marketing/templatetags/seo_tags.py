@@ -42,14 +42,22 @@ def hreflang_links(context):
     match = getattr(request, "resolver_match", None)
     if match is None or not match.url_name:
         return ""
+    seo = context.get("seo") or {}
+    only = seo.get("languages") if hasattr(seo, "get") else None
+    if seo.get("noindex") if hasattr(seo, "get") else False:
+        return ""  # a page kept out of the index takes no part in the hreflang set
     links = []
     try:
         for code, _name in settings.LANGUAGES:
+            if only is not None and code not in only:
+                continue
             with translation.override(code):
                 links.append((code, settings.SITE_URL + reverse(match.view_name,
                                                                 kwargs=match.captured_kwargs)))
     except NoReverseMatch:
         return ""
+    if only is not None and settings.LANGUAGE_CODE not in only:
+        return format_html_join("\n  ", '<link rel="alternate" hreflang="{}" href="{}">', links)
     with translation.override(settings.LANGUAGE_CODE):
         links.append(("x-default", settings.SITE_URL + reverse(match.view_name,
                                                                kwargs=match.captured_kwargs)))
@@ -66,3 +74,17 @@ def free_tools():
     lang = translation.get_language()
     return [{"url_name": t.url_name, "icon": t.icon, "label": content(t, lang)["link_label"]}
             for t in TOOLS]
+
+
+@register.simple_tag
+def product_pages():
+    """Links to the product landing pages that are live, in the current language."""
+    from django.conf import settings
+    from django.utils import translation
+
+    from apps.marketing.seo_products import PRODUCTS, content
+
+    lang = translation.get_language()
+    live = set(settings.QRUMY_AVAILABLE_MODULES)
+    return [{"url_name": p.url_name, "icon": p.icon, "label": content(p, lang)["link_label"]}
+            for p in PRODUCTS if p.module in live]

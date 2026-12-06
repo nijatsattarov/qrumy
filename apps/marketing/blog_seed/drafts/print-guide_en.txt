@@ -1,0 +1,33 @@
+title: QR code size and printing guide: make every code scan
+slug: qr-code-printing-guide
+excerpt: The right size, contrast, quiet zone and file format decide whether a printed QR code scans on the first try. A practical checklist before you print.
+keywords: qr code size, print qr code, qr code minimum size
+---
+A QR code that does not scan is worse than no code at all. Most problems come from a few printing mistakes that are easy to avoid.
+
+## Size
+- The usual minimum is **2 × 2 cm** for a code scanned from hand distance, such as a business card or product label.
+- A simple rule: the code should be about one tenth of the scanning distance. A poster read from 2 metres needs a code of roughly 20 cm.
+- Dynamic QR codes hold a short link, so the pattern has fewer modules and stays readable at smaller sizes.
+
+## Contrast and colours
+- Dark code on a light background works best. Light codes on dark backgrounds fail on some phones.
+- Brand colours are fine as long as the contrast stays strong. Avoid yellow, light grey or pastel codes.
+- Do not place the code on a busy photo or a pattern.
+
+## Quiet zone
+Leave an empty margin around the code, about four modules wide. Text, borders or images that touch the code make it harder to find.
+
+## Logo
+A small logo in the centre is fine: QR codes have error correction that recovers missing parts. Keep the logo under about a fifth of the code's width and test the result.
+
+## File format
+- **SVG** for printers and designers: it stays sharp at any size.
+- **PNG** for documents and screens; download a large one for print.
+
+## Test before printing
+1. Print one test copy at the final size.
+2. Scan it with an iPhone and an Android phone, in normal light and in weak light.
+3. Check that it opens the right page.
+
+You can create and download codes in both formats with the free [QR code generator](/qr-code-generator/). For anything you will print in quantity, use a [dynamic QR code](/dynamic-qr-code-generator/), so a wrong link can be fixed without reprinting.

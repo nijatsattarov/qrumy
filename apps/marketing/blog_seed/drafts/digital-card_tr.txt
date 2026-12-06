@@ -1,0 +1,27 @@
+title: Dijital kartvizit: nasıl çalışır ve ekipler neden geçiyor
+slug: dijital-kartvizit-rehberi
+excerpt: Dijital kartvizit; iletişim bilgilerinizi, bağlantılarınızı ve fotoğrafınızı tek taramayla paylaşır, doğrudan telefon rehberine kaydedilir ve asla bitmez.
+keywords: dijital kartvizit, qr kartvizit, vcard qr kod
+---
+Kâğıt kartvizitler kaybolur, fuardan önce biter ve biri telefon numarasını değiştirdiğinde eskir. Dijital kartvizit, bilgilerinizin bulunduğu küçük bir web sayfasıdır ve QR kod ya da bağlantıyla paylaşılır.
+
+## Nasıl çalışır
+1. Adınız, unvanınız, fotoğrafınız, telefonunuz, e-postanız, web siteniz, konumunuz ve sosyal medya hesaplarınızla bir kart oluşturursunuz.
+2. Qrumy karta bir QR kod ve kısa bir bağlantı verir.
+3. Tanıştığınız kişi kodu telefon kamerasıyla tarar. Kart tarayıcıda açılır, uygulama gerekmez.
+4. **Kişiyi kaydet** düğmesine tek dokunuşla rehberine eklenirsiniz.
+
+## Ekipler neden dijital kartvizit kullanıyor
+- **Her zaman güncel**: numarayı veya unvanı bir kez değiştirin, paylaşılan tüm kartlarda yeni bilgi görünür.
+- **Tutarlı marka**: bir şablon ve renklerinizi seçin, tüm ekip için kullanın.
+- **Ölçülebilir**: kartın kaç kez görüntülendiğini, kişinin kaydedildiğini veya bağlantılara tıklandığını görün.
+- **Yeniden baskı yok**: yeni çalışanlar dakikalar içinde kart sahibi olur.
+
+## Kartın QR kodunu nereye koymalı
+- Hâlâ basılı kart dağıtıyorsanız arka yüzüne.
+- E-posta imzanıza ve dizüstü bilgisayarınızdaki etikete.
+- Fuar yaka kartınıza veya standınıza.
+- Yüz yüze göstermek için telefonun kilit ekranına.
+
+## vCard QR kod mu, dijital kartvizit mi?
+[vCard QR kod](/tr/vcard-qr-code-generator/) iletişim bilgilerini kodun içinde saklar. Ücretsizdir ve internetsiz çalışır; ancak basıldıktan sonra değiştirilemez, fotoğraf, bağlantı ve istatistik içermez. [Dijital kartvizit](/tr/digital-business-card/) ise istediğiniz zaman düzenlenebilir ve çok daha fazlasını gösterir.

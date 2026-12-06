@@ -1,0 +1,27 @@
+title: Restoranınız için QR kod menü nasıl oluşturulur
+slug: restoran-icin-qr-kod-menu
+excerpt: QR menü, misafirlerin yemekleri ve fiyatları kendi telefonlarında görmesini sağlar; siz de tek bir sayfayı yeniden basmadan saniyeler içinde değişiklik yaparsınız.
+keywords: qr kod menü, restoran qr menü, dijital menü
+---
+Basılı menüler bir fiyat değiştiğinde ya da bir yemek bittiğinde hemen eskir. QR kod menü bunu çözer: misafir masadaki kodu tarar ve güncel menüyü telefonunun tarayıcısında açar, uygulama yüklemesine gerek yoktur.
+
+## İyi bir QR menüde neler olmalı
+- **Kategoriler**: başlangıçlar, ana yemekler, tatlılar ve içecekler. Misafir aradığını hızla bulur.
+- **Fotoğraflar ve kısa açıklamalar**: daha çok satmak istediğiniz yemekler için.
+- **Tek yerden güncellenen fiyatlar**: değişiklik tüm masalarda anında görünür.
+- **Hızlı bir sayfa**: eski telefonlarda ve zayıf Wi-Fi'da da rahat açılır.
+
+## Adım adım
+1. [Qrumy dijital menü](/tr/digital-menu/) düzenleyicisinde menünüzü oluşturun: kategorileri, yemekleri, fotoğrafları ve fiyatları ekleyin.
+2. Menü için bir **dinamik QR kod** oluşturun. Kod kısa bir bağlantıya yönlendirir; böylece basılı kodu değiştirmeden menüyü sonradan güncelleyebilirsiniz.
+3. Kodu PNG veya SVG olarak indirin ve masa kartlarına, etiketlere ya da vitrine basın.
+4. Menüyü istediğiniz zaman güncelleyin. Basılı kodlar çalışmaya devam eder.
+
+## Restoranlar için ipuçları
+- Kodu en az 3 cm genişliğinde ve açık bir zemin üzerine basın.
+- Yanına "Menü için tarayın" gibi kısa bir not ekleyin.
+- Kâğıt menü isteyen misafirler için bir iki basılı menü bulundurun.
+- Menünün sonuna bir geri bildirim bağlantısı ekleyin. Kısa bir [QR anket](/tr/qr-code-survey/), misafirlerin düşüncesini herkese açık yorum yazmadan önce öğrenmenizi sağlar.
+
+## Statik mi, dinamik mi?
+PDF bağlantısı içeren statik bir QR kod basıldıktan sonra değiştirilemez. Dinamik kod değiştirilebilir ve ayrıca kaç kişinin ne zaman taradığını gösterir. Menüler için dinamik kod neredeyse her zaman daha iyi seçimdir.

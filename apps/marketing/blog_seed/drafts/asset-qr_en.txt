@@ -1,0 +1,31 @@
+title: Equipment QR labels: track maintenance and faults with a scan
+slug: equipment-qr-labels-maintenance
+excerpt: Put a QR label on every machine and tool. Staff scan it to see the asset's history or report a fault, and managers finally see what breaks and how often.
+keywords: asset qr code, equipment qr label, maintenance tracking qr
+---
+In many companies, equipment information lives in a spreadsheet nobody updates, and faults are reported by phone or not at all. A QR label on each asset puts the right information exactly where it is needed.
+
+## How it works
+1. Create a profile for each asset: name, location, serial number, photos and documents such as manuals.
+2. Print its QR label and stick it on the machine, tool, vehicle or piece of furniture.
+3. Anyone who scans it sees the asset's public profile. Staff can report a fault from the same page, with a description and a photo.
+4. The responsible team gets the report, fixes the problem and records the work in the maintenance history.
+
+## What you gain
+- **Faster fault reports**: no forms to find and no phone calls. A scan takes seconds.
+- **Full history**: every fault and maintenance job is stored with the asset.
+- **Clear locations**: organise assets by building, floor and room, and see where everything is.
+- **Better decisions**: see which assets break most often and plan replacements.
+
+## Where it works well
+- Factories and workshops with machines and tools.
+- Hotels, offices and schools with furniture, air conditioners and IT equipment.
+- Rental companies that hand equipment to customers.
+- Facility teams that maintain many sites.
+
+## Tips for labels
+- Use durable, weather-resistant labels for outdoor or industrial use.
+- Place the label where it is easy to reach, not behind the machine.
+- Add a short line such as "Scan to report a problem".
+
+Try it with Qrumy's [QR asset management](/qr-code-asset-management/), free during the beta.

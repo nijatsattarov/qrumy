@@ -1,0 +1,27 @@
+title: How to create a QR code menu for your restaurant
+slug: qr-code-menu-restaurant
+excerpt: A QR menu lets guests see dishes and prices on their own phone, and lets you change them in seconds without reprinting a single page.
+keywords: qr code menu, restaurant qr menu, digital menu
+---
+Printed menus go out of date the moment a price changes or a dish sells out. A QR code menu solves that: guests scan a code on the table and open your current menu in their phone's browser, with no app to install.
+
+## What a good QR menu needs
+- **Categories** such as starters, mains, desserts and drinks, so guests find things quickly.
+- **Photos and short descriptions** for the dishes you want to sell more of.
+- **Prices that you can update** in one place, visible immediately on every table.
+- **A fast page** that opens well on older phones and weak restaurant Wi-Fi.
+
+## Step by step
+1. Create your menu in the [Qrumy digital menu](/digital-menu/) editor: add categories, dishes, photos and prices.
+2. Generate a **dynamic QR code** for it. The code points to a short link, so you can change the menu later without changing the printed code.
+3. Download the code as PNG or SVG and print it on table tents, stickers or the window.
+4. Update the menu whenever you need to. The printed codes keep working.
+
+## Tips for restaurants
+- Print the code at least 3 cm wide and keep a light background behind it.
+- Add a short line next to it, such as "Scan for the menu", so guests know what to expect.
+- Keep one or two printed menus for guests who prefer paper.
+- Add a feedback link at the end of the menu. A short [QR survey](/qr-code-survey/) tells you what guests think before they leave a public review.
+
+## Static or dynamic?
+A static QR code that stores a PDF link cannot be changed once printed. A dynamic code can, and it also shows how many people scanned it and when. For menus, dynamic is almost always the better choice. Read more in [static vs dynamic QR codes](/blog/static-vs-dynamic/).

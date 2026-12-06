@@ -1,0 +1,33 @@
+title: QR kod boyutu ve baskı rehberi: her kod ilk seferde okunsun
+slug: qr-kod-baski-rehberi
+excerpt: Doğru boyut, kontrast, boşluk alanı ve dosya formatı, basılı bir QR kodun ilk denemede okunup okunmayacağını belirler. Baskı öncesi pratik kontrol listesi.
+keywords: qr kod boyutu, qr kod baskı, qr kod minimum boyut
+---
+Okunmayan bir QR kod hiç olmamasından daha kötüdür. Sorunların çoğu, kaçınması kolay birkaç baskı hatasından kaynaklanır.
+
+## Boyut
+- Kartvizit veya ürün etiketi gibi elde taranan bir kod için olağan minimum **2 × 2 cm**'dir.
+- Basit kural: kod, tarama mesafesinin yaklaşık onda biri kadar olmalıdır. 2 metreden okunan bir afiş için yaklaşık 20 cm'lik bir kod gerekir.
+- Dinamik QR kod kısa bir bağlantı içerir; desen daha sade olur ve küçük boyutta da okunur.
+
+## Kontrast ve renkler
+- Açık zemin üzerinde koyu kod en iyi sonucu verir. Koyu zemin üzerinde açık kod bazı telefonlarda okunmaz.
+- Kontrast güçlü kaldığı sürece marka renkleri kullanılabilir. Sarı, açık gri veya pastel kodlardan kaçının.
+- Kodu karışık bir fotoğrafın veya desenin üzerine koymayın.
+
+## Boşluk alanı
+Kodun çevresinde yaklaşık dört modül genişliğinde boş bir alan bırakın. Koda değen metin, çerçeve veya görseller onun bulunmasını zorlaştırır.
+
+## Logo
+Ortada küçük bir logo sorun değildir: QR kodlarda eksik parçaları kurtaran hata düzeltme vardır. Logoyu kod genişliğinin yaklaşık beşte birinden küçük tutun ve sonucu test edin.
+
+## Dosya formatı
+- **SVG** matbaa ve tasarımcılar için: her boyutta keskin kalır.
+- **PNG** belgeler ve ekranlar için; baskı için büyük boyutta indirin.
+
+## Basmadan önce test edin
+1. Son boyutta bir deneme kopyası basın.
+2. Bir iPhone ve bir Android telefonla, normal ve zayıf ışıkta tarayın.
+3. Doğru sayfanın açıldığını kontrol edin.
+
+Her iki formatta kodları ücretsiz [QR kod oluşturucu](/tr/qr-code-generator/) ile oluşturup indirebilirsiniz. Toplu basacağınız her şey için [dinamik QR kod](/tr/dynamic-qr-code-generator/) kullanın; böylece yanlış bir bağlantıyı yeniden basmadan düzeltebilirsiniz.

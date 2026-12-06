@@ -1,0 +1,29 @@
+title: QR kod ile müşteri geri bildirimi nasıl toplanır
+slug: qr-kod-ile-musteri-geri-bildirimi
+excerpt: Kısa bir anketi müşterilerinizin zaten bulunduğu yere koyun ve sorunları kötü yorumlara dönüşmeden önce öğrenin.
+keywords: müşteri geri bildirimi qr kod, qr anket, nps anketi
+---
+Memnun olmayan müşterilerin çoğu asla şikâyet etmez, sadece bir daha gelmez. Masadaki, fişteki veya tezgâhtaki bir QR kod, onlara hâlâ oradayken neyin yanlış gittiğini on saniyede söyleme imkânı verir; memnun müşterilere de bunu söyleme fırsatı tanır.
+
+## Geri bildirim QR kodu nereye konmalı
+- Kafe ve restoranlarda masalara, menülere ve fişlere.
+- Otellerde resepsiyona ve odalara.
+- Online siparişlerde ambalajlara ve teslimat poşetlerine.
+- Kasalara, deneme kabinlerine ve hizmet masalarına.
+
+## Anketi kısa tutun
+Bir ana soru ve en fazla iki üç ek soru sorun. İyi bir başlangıç Net Promoter Score sorusudur: 0–10 ölçeğinde "Bizi bir arkadaşınıza veya meslektaşınıza tavsiye etme olasılığınız nedir?", ardından "Neyi daha iyi yapabiliriz?". Kısa anketler çok daha fazla yanıt alır.
+
+## Her yanıtın nereden geldiğini bilin
+Her konuma kendi QR kodunu verin: şube, kat veya masa grubu başına bir tane. Böylece yerleri karşılaştırabilir ve bir sorunun tam olarak nerede başladığını görebilirsiniz.
+
+## Yanıtlara göre harekete geçin
+- Yeni yanıtları her gün okuyun ve olumsuz olanları bir çalışma arkadaşınıza atayın.
+- Dahili notlar ekleyin ve ele alındığında yanıtı çözüldü olarak işaretleyin.
+- Tek tek yanıtları değil, puanlarınızın haftalık eğilimini izleyin.
+
+## Gizliliğe saygı gösterin
+İletişim bilgilerini yalnızca gerçekten yanıt vermeyi planlıyorsanız ve yalnızca müşterinin onayıyla isteyin. Qrumy katılımcıların IP adreslerini saklamaz ve iletişim bilgilerini yalnızca onaydan sonra kaydeder.
+
+## Başlayın
+Qrumy'de bir [anket](/tr/qr-code-survey/) oluşturun, hazır bir NPS veya memnuniyet sorusu seçin, QR kodunu basın ve bugün geri bildirim toplamaya başlayın. Beta süresince ücretsiz.

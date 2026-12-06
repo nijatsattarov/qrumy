@@ -1,0 +1,25 @@
+title: How to capture and follow up event leads with QR codes
+slug: event-lead-capture-qr
+excerpt: Trade-show conversations are easy to start and easy to lose. A QR-based lead process collects contacts at the stand and makes sure every lead gets a follow-up.
+keywords: event lead capture, trade show leads, qr code lead form
+---
+After a busy trade show, most teams come home with a pile of business cards, a few notes on phones and no clear idea of who is worth calling first. Leads go cold within days. A simple QR process fixes this.
+
+## At the stand
+1. Print a QR code on your stand, brochures and staff badges.
+2. Visitors scan it and leave their contact details in a short form on their own phone. No app and no badge scanner needed.
+3. Your staff add a quick note and a rating: **hot**, **warm** or **cold**.
+
+## What to ask in the form
+Keep it short. Name, company, email or phone, and one or two questions that help you qualify, such as "What are you interested in?" and "When do you plan to decide?". Every extra field lowers the number of people who finish.
+
+## After the event
+- Start with the **hot** leads within 48 hours, while the conversation is still fresh.
+- Assign each lead to a colleague and set a task with a due date.
+- Use follow-up templates for the first email, then personalise one or two lines.
+- Track every lead through a simple pipeline, from new to contacted to won or lost.
+
+## Measure the event
+Count how many leads you collected, how many were hot, and how many turned into meetings or sales. Next time, you will know which event was worth the stand.
+
+Qrumy's [event lead capture](/event-lead-capture/) does all of this in one place: QR lead forms, qualification, pipeline, tasks and follow-up templates. It is free during the beta.

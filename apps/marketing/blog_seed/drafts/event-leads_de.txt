@@ -1,0 +1,25 @@
+title: Messe-Leads mit QR-Codes erfassen und nachfassen
+slug: messe-leads-qr-code
+excerpt: Gespräche auf der Messe sind schnell begonnen und schnell vergessen. Ein QR-basierter Ablauf erfasst Kontakte am Stand und sorgt dafür, dass jeder Lead nachverfolgt wird.
+keywords: leads auf messen erfassen, messe leads, qr code leadformular
+---
+Nach einer vollen Messe kommen die meisten Teams mit einem Stapel Visitenkarten, ein paar Notizen im Handy und ohne klare Vorstellung zurück, wen sie zuerst anrufen sollen. Leads kühlen innerhalb weniger Tage ab. Ein einfacher QR-Ablauf ändert das.
+
+## Am Stand
+1. Drucken Sie einen QR-Code auf Ihren Stand, Ihre Broschüren und die Namensschilder des Teams.
+2. Besucher scannen ihn und hinterlassen ihre Kontaktdaten in einem kurzen Formular auf dem eigenen Handy. Weder App noch Badge-Scanner nötig.
+3. Ihr Team ergänzt eine kurze Notiz und eine Einstufung: **heiß**, **warm** oder **kalt**.
+
+## Was im Formular stehen sollte
+Halten Sie es kurz. Name, Firma, E-Mail oder Telefon und ein bis zwei Fragen zur Qualifizierung, etwa „Wofür interessieren Sie sich?“ und „Wann möchten Sie entscheiden?“. Jedes zusätzliche Feld senkt die Zahl der Ausfüllenden.
+
+## Nach der Messe
+- Beginnen Sie innerhalb von 48 Stunden mit den **heißen** Leads, solange das Gespräch frisch ist.
+- Weisen Sie jeden Lead einer Kollegin oder einem Kollegen zu und legen Sie eine Aufgabe mit Fälligkeit an.
+- Nutzen Sie Vorlagen für die erste E-Mail und passen Sie ein bis zwei Zeilen persönlich an.
+- Verfolgen Sie jeden Lead in einer einfachen Pipeline: neu, kontaktiert, gewonnen oder verloren.
+
+## Die Messe messen
+Zählen Sie, wie viele Leads Sie gesammelt haben, wie viele davon heiß waren und wie viele zu Terminen oder Aufträgen wurden. Beim nächsten Mal wissen Sie, welche Messe sich gelohnt hat.
+
+Die [Messe-Lead-Erfassung](/de/event-lead-capture/) von Qrumy erledigt all das an einem Ort: QR-Formulare, Qualifizierung, Pipeline, Aufgaben und Nachfass-Vorlagen. Während der Beta kostenlos.

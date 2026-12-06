@@ -1,0 +1,33 @@
+title: QR kodun ölçüsü və çapı: hər kod ilk dəfədən skan olunsun
+slug: qr-kod-cap-beledcisi
+excerpt: Düzgün ölçü, kontrast, boş kənar və fayl formatı çap olunmuş QR kodun ilk cəhddən skan olunub-olunmayacağını müəyyən edir. Çapdan əvvəl praktik siyahı.
+keywords: qr kod ölçüsü, qr kod çapı, qr kodun minimum ölçüsü
+---
+Skan olunmayan QR kod heç olmamasından da pisdir. Problemlərin çoxu qarşısını almaq asan olan bir neçə çap səhvindən yaranır.
+
+## Ölçü
+- Vizit kart və ya məhsul etiketi kimi əldən skan olunan kod üçün adi minimum **2 × 2 sm**-dir.
+- Sadə qayda: kodun ölçüsü skan məsafəsinin təxminən onda biri olmalıdır. 2 metrdən oxunan afişa üçün təxminən 20 sm kod lazımdır.
+- Dinamik QR kod qısa link saxlayır, ona görə naxışı sadədir və kiçik ölçüdə də oxunur.
+
+## Kontrast və rənglər
+- Açıq fonda tünd kod ən yaxşı işləyir. Tünd fonda açıq kod bəzi telefonlarda oxunmur.
+- Kontrast güclü qaldıqca brend rəngləri olar. Sarı, açıq boz və ya pastel kodlardan qaçın.
+- Kodu qarışıq şəkil və ya naxış üzərinə qoymayın.
+
+## Boş kənar
+Kodun ətrafında təxminən dörd modul enində boş sahə saxlayın. Koda toxunan mətn, çərçivə və ya şəkil onun tapılmasını çətinləşdirir.
+
+## Loqo
+Mərkəzdə kiçik loqo problem deyil: QR kodda itən hissələri bərpa edən xəta düzəltmə var. Loqonu kodun eninin təxminən beşdə birindən kiçik saxlayın və nəticəni yoxlayın.
+
+## Fayl formatı
+- **SVG** mətbəə və dizaynerlər üçün: istənilən ölçüdə kəskin qalır.
+- **PNG** sənədlər və ekranlar üçün; çap üçün böyük ölçüdə yükləyin.
+
+## Çapdan əvvəl yoxlayın
+1. Son ölçüdə bir sınaq nüsxəsi çap edin.
+2. iPhone və Android telefonla, normal və zəif işıqda skan edin.
+3. Düzgün səhifənin açıldığını yoxlayın.
+
+Hər iki formatda kodu pulsuz [QR kod generatoru](/az/qr-code-generator/) ilə yarada və yükləyə bilərsiniz. Çox sayda çap edəcəyiniz hər şey üçün [dinamik QR kod](/az/dynamic-qr-code-generator/) istifadə edin ki, səhv linki yenidən çap etmədən düzəldə biləsiniz.

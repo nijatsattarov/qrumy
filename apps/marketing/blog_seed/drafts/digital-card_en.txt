@@ -1,0 +1,27 @@
+title: Digital business cards: how they work and why teams switch
+slug: digital-business-card-guide
+excerpt: A digital business card shares your contacts, links and photo with one scan, saves straight to the phone's address book and never runs out.
+keywords: digital business card, qr business card, vcard qr code
+---
+Paper business cards get lost, run out before a trade show and go out of date when someone changes their phone number. A digital business card is a small web page with your details, shared by QR code or link.
+
+## How it works
+1. You create a card with your name, job title, photo, phone, email, website, location and social media.
+2. Qrumy gives the card a QR code and a short link.
+3. The person you meet scans the code with their phone camera. The card opens in the browser, no app needed.
+4. One tap on **Save contact** adds you to their address book.
+
+## Why teams use digital cards
+- **Always current**: change a phone number or job title once and every shared card shows the new details.
+- **Consistent brand**: choose a template and your colours, and use them for the whole team.
+- **Measurable**: see how many people viewed a card, saved the contact or clicked a link.
+- **Nothing to reprint**: new employees get a card in minutes.
+
+## Where to put your card's QR code
+- On the back of a printed card, if you still hand them out.
+- In your email signature and on your laptop sticker.
+- On your trade-show badge or stand.
+- On a phone lock screen, so you can show it in person.
+
+## vCard QR code or digital card?
+A [vCard QR code](/vcard-qr-code-generator/) stores your contact details inside the code itself. It is free and works offline, but it cannot be changed after printing and has no photo, links or statistics. A [digital business card](/digital-business-card/) can be edited at any time and shows much more. Many people use both: a vCard code for a quick save, and a digital card for everything else.

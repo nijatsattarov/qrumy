@@ -1,0 +1,32 @@
+title: Statik ve dinamik QR kod: hangisini kullanmalısınız?
+slug: statik-ve-dinamik-qr-kod-farki
+excerpt: İkisi de aynı görünür, ancak yalnızca biri basıldıktan sonra değiştirilebilir ve kaç kişinin taradığını gösterir.
+keywords: statik qr kod, dinamik qr kod, fark
+---
+Statik ve dinamik QR kodlar aynı görünür, ancak basıldıktan sonra çok farklı davranırlar. Doğru seçim, menüleri, ambalajları ve afişleri yeniden basmaktan sizi kurtarır.
+
+## Statik QR kod nedir?
+Statik QR kod, içeriği doğrudan desende saklar: bir web adresi, Wi-Fi bilgileri, bir telefon numarası veya düz metin. Telefon onu herhangi bir sunucuya bağlanmadan okur.
+- Sonsuza kadar çalışır ve hiçbir hizmete bağlı değildir.
+- İçeriği asla değiştirilemez. Bir yazım hatası veya yeni bir web adresi yeni bir kod demektir.
+- Taramalar sayılamaz.
+
+## Dinamik QR kod nedir?
+Dinamik QR kod kısa bir bağlantı içerir (örneğin qrumy.com/q/AbC123). Biri kodu taradığında bağlantı onu seçtiğiniz hedefe gönderir ve bu hedefi istediğiniz zaman değiştirebilirsiniz.
+- **Basımdan sonra düzenleme**: hedefi yeniden basmadan değiştirin.
+- **Tarama istatistikleri**: kaç kişinin, ne zaman, hangi cihazlardan ve hangi ülkelerden taradığını görün.
+- **Kontrol**: kodu duraklatın, bir son kullanma tarihi belirleyin veya yeni bir kampanyaya taşıyın.
+- Bağlantı kısa olduğu için desen sade kalır; küçük basıldığında bile hızlı okunur.
+
+## Hangisini seçmelisiniz?
+Wi-Fi ağı veya kendiniz için basılmış bir kartvizit gibi hiç değişmeyecek şeyler için **statik** kod kullanın.
+Müşterinin gördüğü her şey için **dinamik** kod kullanın: menüler, ambalajlar, el ilanları, afişler, kartvizitler, ürün etiketleri ve geri bildirim formları. Fiyatlar, bağlantılar ve kampanyalar değişir; basılı kodlarınız değişmek zorunda kalmamalı.
+
+## Her seferinde okunan kodlar için ipuçları
+- Güçlü kontrast kullanın: açık zemin üzerinde koyu desen.
+- Kodun çevresinde boş bir kenar bırakın.
+- Yakından okunacak kodu yaklaşık 2 × 2 cm'den küçük basmayın; uzaktan okunan afişler için daha büyük yapın.
+- Büyük bir baskıdan önce basılı kodu iki üç farklı telefonla test edin.
+
+## Başlayın
+Qrumy'de [dinamik QR kodlar](/tr/dynamic-qr-code-generator/) oluşturabilir, onları renklerinizle ve logonuzla markalayabilir ve her taramayı takip edebilirsiniz. Beta süresince ücretsiz. Basit bir statik kodu ise kayıt olmadan ücretsiz [QR kod oluşturucu](/tr/qr-code-generator/) ile hazırlayabilirsiniz.

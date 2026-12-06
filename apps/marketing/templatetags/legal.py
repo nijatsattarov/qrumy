@@ -43,6 +43,7 @@ def legal_markup(text: str) -> str:
 
 _BOLD = re.compile(r"\*\*(.+?)\*\*")
 _LINK = re.compile(r"\[([^\]\n]+)\]\((https?://[^\s)]+|/[^\s)]*)\)")
+_STEP = re.compile(r"^\d{1,2}\. ")
 _IMAGE = re.compile(r"^!\[([^\]\n]*)\]\((/media/public/[^\s)]+)\)$")
 
 
@@ -57,11 +58,11 @@ def _inline(escaped: str) -> str:
 
 @register.filter
 def content_markup(text: str) -> str:
-    """Blog formatting: ##/### headings, "- " lists, **bold**, [text](url) links and
+    """Blog formatting: ##/### headings, "- " and "1. " lists, **bold**, [text](url) links and
     ![alt](/media/public/…) images on their own line. Input is escaped first; only these
     patterns become markup, links must be http(s) or site-relative, and images must be
     files uploaded to the site (the CSP blocks other hosts anyway)."""
-    out, para, items = [], [], []
+    out, para, items, steps = [], [], [], []
 
     def flush():
         if para:
@@ -70,6 +71,9 @@ def content_markup(text: str) -> str:
         if items:
             out.append("<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>")
             items.clear()
+        if steps:
+            out.append("<ol>" + "".join(f"<li>{i}</li>" for i in steps) + "</ol>")
+            steps.clear()
 
     for raw in (text or "").splitlines():
         stripped = raw.strip()
@@ -88,11 +92,15 @@ def content_markup(text: str) -> str:
             flush()
             out.append(f"<h2>{_inline(line[3:])}</h2>")
         elif stripped.startswith("- "):
-            if para:
+            if para or steps:
                 flush()
             items.append(_inline(line[2:]))
+        elif _STEP.match(stripped):
+            if para or items:
+                flush()
+            steps.append(_inline(escape(_STEP.sub("", stripped, count=1))))
         else:
-            if items:
+            if items or steps:
                 flush()
             para.append(_inline(line))
     flush()

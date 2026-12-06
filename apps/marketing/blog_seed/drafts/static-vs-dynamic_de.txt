@@ -1,0 +1,32 @@
+title: Statischer oder dynamischer QR-Code: Welcher ist der richtige?
+slug: statischer-oder-dynamischer-qr-code
+excerpt: Beide sehen gleich aus, aber nur einer lässt sich nach dem Druck ändern und zeigt, wie viele Menschen ihn gescannt haben.
+keywords: statischer qr code, dynamischer qr code, unterschied
+---
+Statische und dynamische QR-Codes sehen gleich aus, verhalten sich nach dem Druck aber sehr unterschiedlich. Die richtige Wahl erspart Ihnen den Nachdruck von Speisekarten, Verpackungen und Plakaten.
+
+## Was ist ein statischer QR-Code?
+Ein statischer QR-Code speichert den Inhalt direkt im Muster: eine Webadresse, WLAN-Daten, eine Telefonnummer oder Text. Das Handy liest ihn, ohne einen Server zu kontaktieren.
+- Er funktioniert für immer und hängt von keinem Dienst ab.
+- Der Inhalt lässt sich nie ändern. Ein Tippfehler oder eine neue Webadresse bedeutet einen neuen Code.
+- Scans können nicht gezählt werden.
+
+## Was ist ein dynamischer QR-Code?
+Ein dynamischer QR-Code enthält einen kurzen Link (zum Beispiel qrumy.com/q/AbC123). Beim Scannen führt der Link zu dem Ziel, das Sie festlegen, und dieses Ziel können Sie jederzeit ändern.
+- **Nach dem Druck ändern**: das Ziel anpassen, ohne neu zu drucken.
+- **Scan-Statistiken**: sehen, wie viele Menschen gescannt haben, wann, mit welchen Geräten und aus welchen Ländern.
+- **Kontrolle**: einen Code pausieren, ein Ablaufdatum setzen oder ihn einer neuen Kampagne zuordnen.
+- Das Muster bleibt einfach, weil der Link kurz ist, und lässt sich auch klein gedruckt schnell scannen.
+
+## Welchen sollten Sie wählen?
+Nutzen Sie einen **statischen** Code für Dinge, die sich nie ändern, etwa ein WLAN-Netz oder eine Visitenkarte für sich selbst.
+Nutzen Sie einen **dynamischen** Code für alles, was Kunden sehen: Speisekarten, Verpackungen, Flyer, Plakate, Visitenkarten, Produktetiketten und Feedback-Formulare. Preise, Links und Aktionen ändern sich, Ihre gedruckten Codes sollten das nicht müssen.
+
+## Tipps für Codes, die immer funktionieren
+- Achten Sie auf starken Kontrast: dunkles Muster auf hellem Grund.
+- Lassen Sie einen freien Rand um den Code.
+- Drucken Sie Codes für kurze Distanz nicht kleiner als etwa 2 × 2 cm; Plakate brauchen größere Codes.
+- Testen Sie den gedruckten Code vor einer großen Auflage mit zwei oder drei Handys.
+
+## Loslegen
+In Qrumy erstellen Sie [dynamische QR-Codes](/de/dynamic-qr-code-generator/), gestalten sie mit Ihren Farben und Ihrem Logo und verfolgen jeden Scan. Während der Beta kostenlos. Einen einfachen statischen Code erstellen Sie ohne Anmeldung mit dem kostenlosen [QR-Code-Generator](/de/qr-code-generator/).

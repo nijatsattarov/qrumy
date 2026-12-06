@@ -1,0 +1,27 @@
+title: Wi-Fi ağınızı QR kod ile nasıl paylaşırsınız
+slug: wifi-qr-kod-rehberi
+excerpt: Misafirler bir kez tarar ve ağınıza bağlanır, uzun şifreyi harf harf söylemenize gerek kalmaz. Wi-Fi QR kod nasıl oluşturulur ve nereye konur.
+keywords: wifi qr kod, wifi paylaşma, wifi şifre qr kod
+---
+Uzun bir Wi-Fi şifresini harf harf okumak hem yavaştır hem de hataya açıktır. Wi-Fi QR kod, misafirlerin ağa tek taramayla bağlanmasını sağlar: telefon kamerası ağ adını ve şifreyi okur ve bağlanmayı önerir.
+
+## Wi-Fi QR kod nasıl oluşturulur
+1. Ücretsiz [Wi-Fi QR kod oluşturucuyu](/tr/wifi-qr-code-generator/) açın. Kayıt gerekmez.
+2. Ağ adını (SSID) büyük-küçük harflere dikkat ederek tam olarak yazın.
+3. Güvenlik türünü seçin (genellikle WPA/WPA2) ve şifreyi girin.
+4. Kodu baskı için PNG, tasarım dosyaları için SVG olarak indirin.
+5. Basmadan önce iki farklı telefonla test edin.
+
+## Nereye konmalı
+- **Kafe ve restoranlar**: masa kartlarında, menü kodunun yanında.
+- **Otel ve pansiyonlar**: odada, anahtar kartı tutucusunda veya resepsiyonda.
+- **Ofisler**: toplantı odalarında ve resepsiyonda, ayrı bir misafir ağıyla.
+- **Evde**: buzdolabının üzerinde veya modemin yanında.
+
+## Ağınızı güvende tutun
+- Ofis bilgisayarlarının ve yazıcıların bağlı olduğu ağı değil, bir **misafir ağını** paylaşın.
+- Wi-Fi QR kod şifreyi okunabilir biçimde içerir. Fotoğrafını çeken herkes bağlanabilir; bu yüzden onu yalnızca misafirlerinizin görebileceği yere koyun.
+- Şifreyi değiştirirseniz yeni bir kod basın. Wi-Fi kodu statiktir: bilgiler kodun içinde saklanır.
+
+## Diğer kodlarla birlikte
+Pek çok mekan Wi-Fi kodunu bir [dijital menü](/tr/digital-menu/) ya da kısa bir anketle yan yana koyar. Her kodun yanına "Wi-Fi" ve "Menü" gibi açık bir etiket ekleyin ki misafir doğru kodu tarasın.

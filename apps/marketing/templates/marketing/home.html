@@ -48,6 +48,7 @@
         <ul class="mt-5 space-y-2 border-t border-line pt-5 text-sm">
           {% for point in p.points %}<li class="flex items-start gap-2">{% icon 'check' 'size-4 mt-0.5 shrink-0 text-accent-500' %}{{ point }}</li>{% endfor %}
         </ul>
+        {% if p.page %}<a href="{% url p.page %}" class="mt-5 inline-flex items-center gap-1 text-sm font-medium text-accent-600 hover:underline">{% blocktranslate with name=p.name %}Learn more about {{ name }}{% endblocktranslate %}{% icon 'arrow-right' 'size-4' %}</a>{% endif %}
       </article>
       {% endfor %}
     </div>

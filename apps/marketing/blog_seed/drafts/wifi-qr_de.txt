@@ -1,0 +1,27 @@
+title: So teilen Sie Ihr WLAN mit einem QR-Code
+slug: wlan-qr-code-ratgeber
+excerpt: Gäste scannen einmal und sind im Netz, ohne ein langes Passwort zu buchstabieren. So erstellen Sie einen WLAN-QR-Code und platzieren ihn richtig.
+keywords: wlan qr code, wlan teilen qr code, wifi qr code
+---
+Ein langes WLAN-Passwort Buchstabe für Buchstabe vorzulesen dauert und führt zu Fehlern. Mit einem WLAN-QR-Code verbinden sich Gäste mit einem Scan: Die Handykamera liest Netzwerkname und Passwort und bietet die Verbindung an.
+
+## So erstellen Sie einen WLAN-QR-Code
+1. Öffnen Sie den kostenlosen [WLAN-QR-Code-Generator](/de/wifi-qr-code-generator/). Keine Anmeldung nötig.
+2. Geben Sie den Netzwerknamen (SSID) genau so ein, wie er angezeigt wird, inklusive Groß- und Kleinschreibung.
+3. Wählen Sie die Verschlüsselung, meist WPA/WPA2, und tippen Sie das Passwort ein.
+4. Laden Sie den Code als PNG für den Druck oder als SVG für Layoutdateien herunter.
+5. Testen Sie ihn vor dem Druck mit zwei verschiedenen Handys.
+
+## Wo er hingehört
+- **Cafés und Restaurants**: auf Tischaufstellern neben dem Speisekarten-Code.
+- **Hotels und Pensionen**: im Zimmer, an der Schlüsselkartenhülle oder an der Rezeption.
+- **Büros**: in Besprechungsräumen und am Empfang, mit einem eigenen Gästenetz.
+- **Zu Hause**: am Kühlschrank oder neben dem Router.
+
+## Schützen Sie Ihr Netzwerk
+- Teilen Sie ein **Gästenetz**, nicht das Netz Ihrer Bürocomputer und Drucker.
+- Ein WLAN-QR-Code enthält das Passwort lesbar. Wer ihn fotografiert, kann sich verbinden. Platzieren Sie ihn daher nur dort, wo Ihre Gäste ihn sehen.
+- Wenn Sie das Passwort ändern, drucken Sie einen neuen Code. Ein WLAN-Code ist statisch: Die Daten stehen im Code selbst.
+
+## Kombiniert mit anderen Codes
+Viele Betriebe platzieren den WLAN-Code neben einer [digitalen Speisekarte](/de/digital-menu/) oder einer kurzen Umfrage. Beschriften Sie jeden Code klar, etwa „WLAN“ und „Speisekarte“, damit Gäste den richtigen scannen.

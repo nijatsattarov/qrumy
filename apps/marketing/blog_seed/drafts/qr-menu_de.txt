@@ -1,0 +1,27 @@
+title: So erstellen Sie eine QR-Code-Speisekarte für Ihr Restaurant
+slug: qr-code-speisekarte-restaurant
+excerpt: Mit einer QR-Speisekarte sehen Gäste Gerichte und Preise auf dem eigenen Handy, und Sie ändern sie in Sekunden, ohne eine einzige Seite neu zu drucken.
+keywords: qr code speisekarte, digitale speisekarte, qr menü restaurant
+---
+Gedruckte Speisekarten sind veraltet, sobald sich ein Preis ändert oder ein Gericht ausverkauft ist. Eine QR-Code-Speisekarte löst das: Gäste scannen den Code am Tisch und öffnen Ihre aktuelle Karte im Browser ihres Handys, ganz ohne App.
+
+## Was eine gute QR-Speisekarte braucht
+- **Kategorien** wie Vorspeisen, Hauptgerichte, Desserts und Getränke, damit Gäste schnell finden, was sie suchen.
+- **Fotos und kurze Beschreibungen** für die Gerichte, die Sie öfter verkaufen möchten.
+- **Preise, die Sie an einer Stelle ändern** und die sofort an jedem Tisch sichtbar sind.
+- **Eine schnelle Seite**, die auch auf älteren Handys und bei schwachem WLAN gut lädt.
+
+## Schritt für Schritt
+1. Erstellen Sie Ihre Karte im Editor der [digitalen Speisekarte von Qrumy](/de/digital-menu/): Kategorien, Gerichte, Fotos und Preise hinzufügen.
+2. Erzeugen Sie dafür einen **dynamischen QR-Code**. Der Code führt auf einen kurzen Link, daher können Sie die Karte später ändern, ohne den gedruckten Code zu ändern.
+3. Laden Sie den Code als PNG oder SVG herunter und drucken Sie ihn auf Tischaufsteller, Aufkleber oder das Schaufenster.
+4. Aktualisieren Sie die Karte, wann immer Sie möchten. Die gedruckten Codes funktionieren weiter.
+
+## Tipps für Restaurants
+- Drucken Sie den Code mindestens 3 cm breit auf hellem Hintergrund.
+- Schreiben Sie einen kurzen Hinweis daneben, etwa „Scannen für die Speisekarte“.
+- Halten Sie ein oder zwei gedruckte Karten für Gäste bereit, die Papier bevorzugen.
+- Fügen Sie am Ende der Karte einen Feedback-Link ein. Eine kurze [QR-Umfrage](/de/qr-code-survey/) zeigt Ihnen, was Gäste denken, bevor sie eine öffentliche Bewertung schreiben.
+
+## Statisch oder dynamisch?
+Ein statischer QR-Code mit einem PDF-Link lässt sich nach dem Druck nicht mehr ändern. Ein dynamischer schon, und er zeigt außerdem, wie oft und wann er gescannt wurde. Für Speisekarten ist ein dynamischer Code fast immer die bessere Wahl.

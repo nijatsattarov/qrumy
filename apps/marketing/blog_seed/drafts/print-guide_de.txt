@@ -1,0 +1,33 @@
+title: QR-Code-Größe und Druck: So wird jeder Code gescannt
+slug: qr-code-druck-ratgeber
+excerpt: Größe, Kontrast, Ruhezone und Dateiformat entscheiden, ob ein gedruckter QR-Code beim ersten Versuch funktioniert. Eine praktische Checkliste vor dem Druck.
+keywords: qr code größe, qr code drucken, qr code mindestgröße
+---
+Ein QR-Code, der sich nicht scannen lässt, ist schlimmer als gar keiner. Die meisten Probleme entstehen durch ein paar Druckfehler, die sich leicht vermeiden lassen.
+
+## Größe
+- Übliches Minimum sind **2 × 2 cm** für Codes, die aus der Hand gescannt werden, etwa auf Visitenkarten oder Produktetiketten.
+- Faustregel: Der Code sollte etwa ein Zehntel des Scanabstands groß sein. Ein Plakat, das aus 2 Metern gelesen wird, braucht rund 20 cm.
+- Dynamische QR-Codes enthalten einen kurzen Link, daher ist das Muster einfacher und bleibt auch klein gut lesbar.
+
+## Kontrast und Farben
+- Dunkler Code auf hellem Hintergrund funktioniert am besten. Helle Codes auf dunklem Grund scheitern auf manchen Handys.
+- Markenfarben sind in Ordnung, solange der Kontrast stark bleibt. Vermeiden Sie gelbe, hellgraue oder pastellfarbene Codes.
+- Setzen Sie den Code nicht auf ein unruhiges Foto oder Muster.
+
+## Ruhezone
+Lassen Sie rund um den Code einen leeren Rand von etwa vier Modulen. Text, Rahmen oder Bilder, die den Code berühren, erschweren das Erkennen.
+
+## Logo
+Ein kleines Logo in der Mitte ist kein Problem: QR-Codes haben eine Fehlerkorrektur, die fehlende Teile ausgleicht. Halten Sie das Logo unter etwa einem Fünftel der Codebreite und testen Sie das Ergebnis.
+
+## Dateiformat
+- **SVG** für Druckereien und Designer: bleibt in jeder Größe scharf.
+- **PNG** für Dokumente und Bildschirme; für den Druck eine große Datei herunterladen.
+
+## Vor dem Druck testen
+1. Drucken Sie ein Testexemplar in der endgültigen Größe.
+2. Scannen Sie es mit einem iPhone und einem Android-Handy, bei normalem und schwachem Licht.
+3. Prüfen Sie, ob die richtige Seite öffnet.
+
+Codes in beiden Formaten erstellen Sie mit dem kostenlosen [QR-Code-Generator](/de/qr-code-generator/). Für alles, was Sie in größerer Auflage drucken, nutzen Sie einen [dynamischen QR-Code](/de/dynamic-qr-code-generator/), damit sich ein falscher Link ohne Nachdruck korrigieren lässt.

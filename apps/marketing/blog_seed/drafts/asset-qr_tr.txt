@@ -1,0 +1,31 @@
+title: Ekipman QR etiketleri: bakım ve arızaları tek taramayla takip edin
+slug: ekipman-qr-etiketleri-bakim
+excerpt: Her makineye ve alete bir QR etiket yapıştırın. Personel tarayarak varlığın geçmişini görür veya arıza bildirir; yöneticiler de neyin ne sıklıkla bozulduğunu görür.
+keywords: varlık qr kod, ekipman qr etiket, bakım takibi qr
+---
+Birçok şirkette ekipman bilgileri kimsenin güncellemediği bir tabloda durur, arızalar telefonla bildirilir ya da hiç bildirilmez. Her varlığa yapıştırılan bir QR etiket, doğru bilgiyi tam ihtiyaç duyulan yere taşır.
+
+## Nasıl çalışır
+1. Her varlık için bir profil oluşturun: ad, konum, seri numarası, fotoğraflar ve kullanım kılavuzu gibi belgeler.
+2. QR etiketini basın ve makineye, alete, araca veya mobilyaya yapıştırın.
+3. Tarayan herkes varlığın herkese açık profilini görür. Personel aynı sayfadan açıklama ve fotoğrafla arıza bildirebilir.
+4. Sorumlu ekip bildirimi alır, sorunu giderir ve işi bakım geçmişine kaydeder.
+
+## Ne kazanırsınız
+- **Daha hızlı arıza bildirimi**: form aramak ve telefon etmek yok. Tarama saniyeler sürer.
+- **Tam geçmiş**: her arıza ve bakım işi varlıkla birlikte saklanır.
+- **Net konumlar**: varlıkları bina, kat ve odaya göre düzenleyin.
+- **Daha iyi kararlar**: en sık hangi varlıkların bozulduğunu görün ve yenilemeyi planlayın.
+
+## Nerede işe yarar
+- Makine ve aletleri olan fabrika ve atölyelerde.
+- Mobilya, klima ve BT ekipmanı olan otel, ofis ve okullarda.
+- Müşterilere ekipman veren kiralama şirketlerinde.
+- Birçok tesise bakan tesis yönetimi ekiplerinde.
+
+## Etiketler için ipuçları
+- Dış mekân veya endüstriyel kullanım için dayanıklı, suya dayanıklı etiketler kullanın.
+- Etiketi makinenin arkasına değil, kolay ulaşılan bir yere yapıştırın.
+- "Sorun bildirmek için tarayın" gibi kısa bir not ekleyin.
+
+Qrumy'nin [QR ile varlık yönetimi](/tr/qr-code-asset-management/) modülünü deneyin, beta süresince ücretsiz.

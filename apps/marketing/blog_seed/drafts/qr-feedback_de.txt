@@ -1,0 +1,29 @@
+title: Kundenfeedback mit einem QR-Code sammeln
+slug: kundenfeedback-mit-qr-code
+excerpt: Platzieren Sie eine kurze Umfrage dort, wo Ihre Kunden ohnehin sind, und erfahren Sie von Problemen, bevor daraus schlechte Bewertungen werden.
+keywords: kundenfeedback qr code, qr code umfrage, nps umfrage
+---
+Die meisten unzufriedenen Kunden beschweren sich nie, sie kommen einfach nicht wieder. Ein QR-Code auf dem Tisch, dem Kassenbon oder der Theke gibt ihnen eine Möglichkeit, in zehn Sekunden zu sagen, was schiefgelaufen ist, solange sie noch da sind, und zufriedenen Kunden eine Möglichkeit, das ebenfalls zu sagen.
+
+## Wo ein Feedback-QR-Code hingehört
+- Auf Tische, Speisekarten und Kassenbons in Cafés und Restaurants.
+- An die Rezeption und in die Zimmer von Hotels.
+- Auf Verpackungen und Lieferbeutel bei Online-Bestellungen.
+- An Kassen, Umkleidekabinen und Servicetheken.
+
+## Halten Sie die Umfrage kurz
+Stellen Sie eine Hauptfrage und höchstens zwei oder drei Folgefragen. Ein guter Anfang ist die Net-Promoter-Score-Frage: „Wie wahrscheinlich ist es, dass Sie uns einem Freund oder Kollegen empfehlen?“ auf einer Skala von 0 bis 10, gefolgt von „Was können wir besser machen?“. Kurze Umfragen bekommen deutlich mehr Antworten.
+
+## Wissen, woher jede Antwort kommt
+Geben Sie jedem Standort einen eigenen QR-Code: einen pro Filiale, Etage oder Tischgruppe. So vergleichen Sie Standorte und sehen genau, wo ein Problem entstanden ist.
+
+## Auf Antworten reagieren
+- Lesen Sie neue Antworten täglich und weisen Sie negative einer Kollegin oder einem Kollegen zu.
+- Fügen Sie interne Notizen hinzu und markieren Sie eine Antwort als erledigt, wenn sie bearbeitet ist.
+- Beobachten Sie den Verlauf Ihrer Werte Woche für Woche, nicht einzelne Antworten.
+
+## Datenschutz respektieren
+Fragen Sie Kontaktdaten nur ab, wenn Sie wirklich antworten möchten, und nur mit Einwilligung. Qrumy speichert keine IP-Adressen der Teilnehmenden und Kontaktdaten erst nach Einwilligung.
+
+## Loslegen
+Erstellen Sie eine [Umfrage in Qrumy](/de/qr-code-survey/), wählen Sie eine fertige NPS- oder Zufriedenheitsfrage, drucken Sie den QR-Code und sammeln Sie noch heute Feedback. Während der Beta kostenlos.

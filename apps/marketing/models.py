@@ -51,6 +51,10 @@ class Post(models.Model):
     keywords = models.CharField(_("keywords"), max_length=255, blank=True,
                                 help_text=_("Optional, comma-separated."))
     author_name = models.CharField(_("author"), max_length=80, default="Qrumy")
+    translation_group = models.SlugField(
+        _("translation group"), max_length=80, blank=True, db_index=True,
+        help_text=_("Optional. Give the language versions of the same article the same key "
+                    "(for example static-vs-dynamic) so search engines link them."))
     published_at = models.DateTimeField(_("published at"), null=True, blank=True,
                                         help_text=_("Empty = draft (not shown to anyone). "
                                                     "A future time schedules the post."))
@@ -76,6 +80,13 @@ class Post(models.Model):
     @property
     def is_published(self) -> bool:
         return bool(self.published_at and self.published_at <= timezone.now())
+
+    def translations(self):
+        """Published versions of this article in the other languages."""
+        if not self.translation_group:
+            return Post.objects.none()
+        return (Post.objects.published().filter(translation_group=self.translation_group)
+                .exclude(language=self.language))
 
     @property
     def reading_minutes(self) -> int:

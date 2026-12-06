@@ -28,7 +28,10 @@ def test_post_page_seo_and_markup(client):
     assert "<h2>What is a static QR code?</h2>" in body
     assert '"@type": "BlogPosting"' in body and 'property="og:type" content="article"' in body
     assert 'rel="alternate" hreflang="en"' in body
-    assert 'rel="alternate" hreflang="az"' not in body
+    # Linked to its published Azerbaijani version (same translation group) only.
+    az_url = "http://localhost:8000/az/blog/statik-ve-dinamik-qr-kod/"
+    assert f'rel="alternate" hreflang="az" href="{az_url}"' in body
+    assert 'rel="alternate" hreflang="ru"' not in body  # the Russian version is a draft
 
 
 def test_drafts_and_scheduled_posts_hidden(client):
@@ -40,8 +43,11 @@ def test_drafts_and_scheduled_posts_hidden(client):
     assert "/blog/later/" not in client.get("/sitemap.xml").content.decode()
 
 
-def test_other_language_slug_redirects_to_blog(client):
-    resp = client.get("/az/blog/static-vs-dynamic/")
+def test_other_language_slug_redirects_to_translation_or_blog(client):
+    resp = client.get("/az/blog/static-vs-dynamic/")  # its Azerbaijani version exists
+    assert resp.status_code == 302 and resp["Location"] == "/az/blog/statik-ve-dinamik-qr-kod/"
+    Post.objects.filter(slug="statik-ve-dinamik-qr-kod").update(translation_group="")
+    resp = client.get("/az/blog/static-vs-dynamic/")  # no linked version: that blog
     assert resp.status_code == 302 and resp["Location"] == "/az/blog/"
     assert client.get("/blog/does-not-exist/").status_code == 404
 

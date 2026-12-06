@@ -15,8 +15,8 @@
     <div class="divider my-1.5"></div>
     {% get_current_language as LANGUAGE_CODE %}
     <div class="flex items-center gap-1 px-3 py-1.5 text-xs text-muted">{% icon 'globe' 'size-4' %}
-      <a href="{% url 'switch_language' 'az' %}?next={{ request.get_full_path|urlencode }}" class="rounded px-2 py-1 no-underline {% if LANGUAGE_CODE == 'az' %}bg-canvas font-semibold text-ink{% else %}text-muted hover:text-ink{% endif %}">Azərbaycanca</a>
-      <a href="{% url 'switch_language' 'en' %}?next={{ request.get_full_path|urlencode }}" class="rounded px-2 py-1 no-underline {% if LANGUAGE_CODE == 'en' %}bg-canvas font-semibold text-ink{% else %}text-muted hover:text-ink{% endif %}">English</a>
+      <span class="sr-only">{% translate "Language" %}</span>
+      <span class="flex flex-wrap gap-1">{% get_available_languages as LANGS %}{% for code, _n in LANGS %}<a href="{% url 'switch_language' code %}?next={{ request.get_full_path|urlencode }}" lang="{{ code }}" class="rounded px-2 py-1 no-underline {% if LANGUAGE_CODE == code %}bg-canvas font-semibold text-ink{% else %}text-muted hover:text-ink{% endif %}">{{ code|lang_name }}</a>{% endfor %}</span>
     </div>
     <div class="divider my-1.5"></div>
     <form method="post" action="{% url 'account_logout' %}">{% csrf_token %}

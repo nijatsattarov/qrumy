@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Qrumy\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 06:32+0000\n"
+"POT-Creation-Date: 2026-12-06 14:00+0000\n"
 "PO-Revision-Date: 2026-11-25 00:00+0000\n"
 "Last-Translator: Qrumy team\n"
 "Language-Team: Azerbaijani\n"
@@ -74,12 +74,12 @@ msgid "Interface language"
 msgstr "İnterfeys dili"
 
 #: apps/accounts/legal.py:11 apps/marketing/admin.py:128
-#: templates/layouts/marketing.html:102
+#: templates/layouts/marketing.html:103
 msgid "Terms of Service"
 msgstr "İstifadə Şərtləri"
 
 #: apps/accounts/legal.py:12 apps/marketing/admin.py:129
-#: templates/layouts/marketing.html:102
+#: templates/layouts/marketing.html:103
 msgid "Privacy Policy"
 msgstr "Məxfilik Siyasəti"
 
@@ -88,9 +88,9 @@ msgid "document"
 msgstr "sənəd"
 
 #: apps/accounts/legal.py:15 apps/accounts/models.py:36
-#: apps/marketing/models.py:30 apps/marketing/models.py:131
-#: apps/marketing/models.py:191 apps/marketing/models.py:254
-#: apps/marketing/models.py:330
+#: apps/marketing/models.py:30 apps/marketing/models.py:142
+#: apps/marketing/models.py:202 apps/marketing/models.py:265
+#: apps/marketing/models.py:341
 msgid "language"
 msgstr "dil"
 
@@ -101,29 +101,29 @@ msgstr "versiya"
 #: apps/accounts/legal.py:17
 msgid "e.g. 2026-12-01. Increase it for every change users must accept again."
 msgstr ""
-"məs. 2026-12-01. İstifadəçilərin yenidən qəbul etməli olduğu hər "
-"dəyişiklikdə artırın."
+"məs. 2026-12-01. İstifadəçilərin yenidən qəbul etməli olduğu hər dəyişiklikdə"
+" artırın."
 
 #: apps/accounts/legal.py:19 apps/marketing/models.py:32
-#: apps/marketing/models.py:133 apps/marketing/models.py:193
+#: apps/marketing/models.py:144 apps/marketing/models.py:204
 #: apps/surveys/models.py:30
 msgid "title"
 msgstr "ad"
 
 #: apps/accounts/legal.py:20 apps/marketing/models.py:38
-#: apps/marketing/models.py:134
+#: apps/marketing/models.py:145
 msgid "text"
 msgstr "mətn"
 
 #: apps/accounts/legal.py:20
 msgid ""
-"Plain text. A line starting with “## ” is a heading, “- ” a list item; blank"
-" lines separate paragraphs."
+"Plain text. A line starting with “## ” is a heading, “- ” a list item; blank "
+"lines separate paragraphs."
 msgstr ""
 "Sadə mətn. “## ” ilə başlayan sətir başlıq, “- ” ilə başlayan sətir siyahı "
 "bəndidir; boş sətirlər abzasları ayırır."
 
-#: apps/accounts/legal.py:23 apps/marketing/models.py:54
+#: apps/accounts/legal.py:23 apps/marketing/models.py:58
 msgid "published at"
 msgstr "dərc vaxtı"
 
@@ -155,7 +155,7 @@ msgstr "e-poçt ünvanı"
 msgid "full name"
 msgstr "ad və soyad"
 
-#: apps/accounts/models.py:38 apps/marketing/models.py:130
+#: apps/accounts/models.py:38 apps/marketing/models.py:141
 #: apps/subscriptions/models.py:18
 msgid "active"
 msgstr "aktiv"
@@ -187,14 +187,13 @@ msgid ""
 "You own these organizations. Transfer ownership to someone else or delete "
 "them first (Organization settings → Owner actions):"
 msgstr ""
-"Bu təşkilatların sahibisiniz. Əvvəlcə sahibliyi başqasına ötürün və ya "
-"onları silin (Təşkilat ayarları → Sahib əməliyyatları):"
+"Bu təşkilatların sahibisiniz. Əvvəlcə sahibliyi başqasına ötürün və ya onları"
+" silin (Təşkilat ayarları → Sahib əməliyyatları):"
 
 #: apps/accounts/templates/accounts/delete.html:10
 msgid ""
-"This permanently deletes your account and removes you from all "
-"organizations. Content you created in organizations stays with those "
-"organizations."
+"This permanently deletes your account and removes you from all organizations."
+" Content you created in organizations stays with those organizations."
 msgstr ""
 "Bu, hesabınızı birdəfəlik silir və sizi bütün təşkilatlardan çıxarır. "
 "Təşkilatlarda yaratdığınız məzmun həmin təşkilatlarda qalır."
@@ -262,7 +261,7 @@ msgstr "skan"
 msgid "scans"
 msgstr "skan"
 
-#: apps/assets/apps.py:8 apps/marketing/views.py:32
+#: apps/assets/apps.py:8 apps/marketing/views.py:38
 #: apps/subscriptions/features.py:24
 msgid "Asset Management"
 msgstr "Aktivlərin İdarə Edilməsi"
@@ -384,7 +383,7 @@ msgstr "Foto və ya PDF"
 
 #: apps/assets/models.py:27 apps/assets/models.py:52 apps/assets/models.py:79
 #: apps/cards/models.py:49 apps/events/models.py:58
-#: apps/marketing/models.py:247 apps/menus/models.py:112
+#: apps/marketing/models.py:258 apps/menus/models.py:112
 #: apps/menus/models.py:165 apps/qr_management/models.py:35
 #: apps/qr_management/models.py:49 apps/qr_management/models.py:75
 #: apps/subscriptions/models.py:10 apps/surveys/models.py:116
@@ -656,7 +655,7 @@ msgstr "Ləğv edilib"
 msgid "problem"
 msgstr "problem"
 
-#: apps/assets/models.py:184 apps/marketing/models.py:159
+#: apps/assets/models.py:184 apps/marketing/models.py:170
 msgid "priority"
 msgstr "prioritet"
 
@@ -1240,8 +1239,7 @@ msgid "All statuses"
 msgstr "Bütün statuslar"
 
 #: apps/assets/templates/assets/list.html:32
-#: apps/assets/templates/assets/public/profile.html:14
-#: apps/menus/models.py:183
+#: apps/assets/templates/assets/public/profile.html:14 apps/menus/models.py:183
 msgid "Category"
 msgstr "Kateqoriya"
 
@@ -1606,14 +1604,14 @@ msgid ""
 "Qrumy is free during the beta. Paid plans will be introduced later, and we "
 "will notify you well in advance. Nothing is charged today."
 msgstr ""
-"Beta dövründə Qrumy pulsuzdur. Ödənişli planlar sonra təqdim olunacaq və "
-"sizə xeyli əvvəlcədən xəbər veriləcək. Hazırda heç bir ödəniş alınmır."
+"Beta dövründə Qrumy pulsuzdur. Ödənişli planlar sonra təqdim olunacaq və sizə"
+" xeyli əvvəlcədən xəbər veriləcək. Hazırda heç bir ödəniş alınmır."
 
 #: apps/billing/templates/billing/billing.html:25
 msgid "Usage"
 msgstr "İstifadə"
 
-#: apps/billing/templates/billing/billing.html:30 apps/marketing/views.py:58
+#: apps/billing/templates/billing/billing.html:30 apps/marketing/views.py:64
 msgid "Unlimited"
 msgstr "Limitsiz"
 
@@ -1633,16 +1631,15 @@ msgstr "Ödəniş tarixçəsi"
 msgid "No invoices yet."
 msgstr "Hələ heç bir hesab-faktura yoxdur."
 
-#: apps/cards/apps.py:8 apps/cards/navigation.py:11
-#: apps/cards/navigation.py:14 apps/cards/qr_type.py:21
-#: apps/cards/templates/cards/_editor.html:3
+#: apps/cards/apps.py:8 apps/cards/navigation.py:11 apps/cards/navigation.py:14
+#: apps/cards/qr_type.py:21 apps/cards/templates/cards/_editor.html:3
 #: apps/cards/templates/cards/_editor.html:4
 #: apps/cards/templates/cards/create.html:4
 #: apps/cards/templates/cards/list.html:3
 #: apps/cards/templates/cards/list.html:4
 #: apps/cards/templates/cards/list.html:8
 #: apps/cards/templates/cards/widgets/overview.html:3
-#: apps/marketing/views.py:22 apps/subscriptions/features.py:25
+#: apps/marketing/views.py:23 apps/subscriptions/features.py:25
 msgid "Qrumy Card"
 msgstr "Qrumy Card"
 
@@ -1779,7 +1776,7 @@ msgid "job title or slogan"
 msgstr "vəzifə və ya şüar"
 
 #: apps/cards/models.py:51 apps/events/models.py:118
-#: apps/marketing/models.py:250
+#: apps/marketing/models.py:261
 msgid "company"
 msgstr "şirkət"
 
@@ -1796,7 +1793,7 @@ msgid "cover image"
 msgstr "örtük şəkli"
 
 #: apps/cards/models.py:58 apps/events/models.py:117
-#: apps/marketing/models.py:196 apps/marketing/models.py:249
+#: apps/marketing/models.py:207 apps/marketing/models.py:260
 #: apps/menus/models.py:50
 msgid "phone"
 msgstr "telefon"
@@ -1806,7 +1803,7 @@ msgid "second phone"
 msgstr "ikinci telefon"
 
 #: apps/cards/models.py:60 apps/events/models.py:116
-#: apps/marketing/models.py:195 apps/marketing/models.py:248
+#: apps/marketing/models.py:206 apps/marketing/models.py:259
 #: apps/organizations/models.py:105 apps/surveys/models.py:145
 msgid "email"
 msgstr "e-poçt"
@@ -1816,12 +1813,11 @@ msgstr "e-poçt"
 msgid "website"
 msgstr "veb sayt"
 
-#: apps/cards/models.py:62 apps/marketing/models.py:199
-#: apps/menus/models.py:49
+#: apps/cards/models.py:62 apps/marketing/models.py:210 apps/menus/models.py:49
 msgid "address"
 msgstr "ünvan"
 
-#: apps/cards/models.py:63 apps/marketing/models.py:200
+#: apps/cards/models.py:63 apps/marketing/models.py:211
 msgid "map link"
 msgstr "xəritə linki"
 
@@ -1848,11 +1844,11 @@ msgstr "rəqəmsal kartlar"
 #: apps/cards/models.py:107 apps/cards/templates/cards/public/card.html:40
 #: apps/cards/views/manage.py:26
 #: apps/events/templates/events/public/portal.html:18
-#: apps/marketing/admin.py:128 apps/marketing/seo.py:185
+#: apps/marketing/admin.py:128 apps/marketing/seo.py:194
 #: apps/marketing/templates/marketing/contact.html:10
 #: apps/surveys/templates/surveys/response_detail.html:25
 #: templates/layouts/marketing.html:33 templates/layouts/marketing.html:54
-#: templates/layouts/marketing.html:88
+#: templates/layouts/marketing.html:89
 msgid "Contact"
 msgstr "Əlaqə"
 
@@ -1918,8 +1914,7 @@ msgstr "Aktiv"
 #: apps/marketing/admin.py:42 apps/marketing/admin.py:46
 #: apps/menus/templates/menus/_header.html:5
 #: apps/menus/templates/menus/list.html:21
-#: apps/menus/templates/menus/widgets/overview.html:6
-#: apps/surveys/models.py:21
+#: apps/menus/templates/menus/widgets/overview.html:6 apps/surveys/models.py:21
 #: apps/surveys/templates/surveys/_status_badge.html:1
 msgid "Draft"
 msgstr "Qaralama"
@@ -1985,16 +1980,15 @@ msgstr "Gəlin rəqəmsal kartınızı yaradaq"
 
 #: apps/cards/templates/cards/create.html:9
 msgid "Choose who it's for and a look. You can change everything later."
-msgstr ""
-"Kim üçün olduğunu və görünüşü seçin. Hər şeyi sonra dəyişə bilərsiniz."
+msgstr "Kim üçün olduğunu və görünüşü seçin. Hər şeyi sonra dəyişə bilərsiniz."
 
 #: apps/cards/templates/cards/list.html:9
 msgid ""
-"Digital business cards for you, your team or your company — shared by QR "
-"code or link."
+"Digital business cards for you, your team or your company — shared by QR code"
+" or link."
 msgstr ""
-"Sizin, komandanızın və ya şirkətinizin rəqəmsal vizit kartları — QR kod və "
-"ya link ilə paylaşılır."
+"Sizin, komandanızın və ya şirkətinizin rəqəmsal vizit kartları — QR kod və ya"
+" link ilə paylaşılır."
 
 #: apps/cards/templates/cards/list.html:36
 msgid "Create your first digital card"
@@ -2064,8 +2058,7 @@ msgstr "Ünvan"
 msgid "Find us online"
 msgstr "Bizi onlayn tapın"
 
-#: apps/cards/templates/cards/public/card.html:67
-#: apps/cards/views/manage.py:28
+#: apps/cards/templates/cards/public/card.html:67 apps/cards/views/manage.py:28
 msgid "Gallery"
 msgstr "Qalereya"
 
@@ -2154,7 +2147,7 @@ msgid "Publish card"
 msgstr "Kartı dərc et"
 
 #: apps/cards/templates/cards/steps/share.html:30
-#: apps/marketing/templates/marketing/home.html:83
+#: apps/marketing/templates/marketing/home.html:84
 #: apps/surveys/templates/surveys/_header.html:28
 #: apps/surveys/templates/surveys/share.html:3
 msgid "Share"
@@ -2189,8 +2182,8 @@ msgid ""
 "Put the link in your email signature and social profiles, and print the QR "
 "code on business cards, flyers or your shop window."
 msgstr ""
-"Linki e-poçt imzanıza və sosial profillərinizə əlavə edin, QR kodu isə vizit"
-" kartlarına, bukletlərə və ya vitrinə çap edin."
+"Linki e-poçt imzanıza və sosial profillərinizə əlavə edin, QR kodu isə vizit "
+"kartlarına, bukletlərə və ya vitrinə çap edin."
 
 #: apps/cards/templates/cards/steps/share.html:45
 #: apps/menus/templates/menus/share.html:38
@@ -2239,8 +2232,8 @@ msgstr "Kartı sil"
 
 #: apps/cards/templates/cards/steps/share.html:68
 msgid ""
-"This permanently deletes the card, its photos and statistics. Its QR code is"
-" paused."
+"This permanently deletes the card, its photos and statistics. Its QR code is "
+"paused."
 msgstr ""
 "Bu, kartı, fotolarını və statistikasını həmişəlik silir. QR kodu "
 "dayandırılır."
@@ -2375,8 +2368,8 @@ msgstr "%(n)s açıq nasazlıq bildirişi"
 
 #: apps/core/admin_dashboard.py:135
 msgid ""
-"No payments yet — online payments are not enabled during the free beta. Paid"
-" plans assigned by staff are counted above."
+"No payments yet — online payments are not enabled during the free beta. Paid "
+"plans assigned by staff are counted above."
 msgstr ""
 "Hələ ödəniş yoxdur — pulsuz beta dövründə onlayn ödənişlər aktiv deyil. "
 "İşçilər tərəfindən təyin edilmiş ödənişli planlar yuxarıda sayılır."
@@ -2509,7 +2502,7 @@ msgstr "yaradılma vaxtı"
 msgid "updated at"
 msgstr "yenilənmə vaxtı"
 
-#: apps/events/apps.py:8 apps/marketing/views.py:27
+#: apps/events/apps.py:8 apps/marketing/views.py:33
 #: apps/subscriptions/features.py:23
 msgid "Event Lead Capture"
 msgstr "Tədbirlərdə Müştəri Toplama"
@@ -2743,7 +2736,7 @@ msgstr "vəzifə"
 msgid "interests"
 msgstr "maraqlar"
 
-#: apps/events/models.py:121 apps/marketing/models.py:253
+#: apps/events/models.py:121 apps/marketing/models.py:264
 msgid "message"
 msgstr "mesaj"
 
@@ -3006,8 +2999,8 @@ msgid ""
 "This permanently deletes the event with all its leads, notes and tasks. Its "
 "QR codes are paused. Export the leads first if you need them."
 msgstr ""
-"Bu, tədbiri bütün müraciətləri, qeydləri və tapşırıqları ilə həmişəlik "
-"silir. QR kodları dayandırılır. Lazımdırsa, əvvəlcə müraciətləri ixrac edin."
+"Bu, tədbiri bütün müraciətləri, qeydləri və tapşırıqları ilə həmişəlik silir."
+" QR kodları dayandırılır. Lazımdırsa, əvvəlcə müraciətləri ixrac edin."
 
 #: apps/events/templates/events/lead_detail.html:19
 msgid "Collection point"
@@ -3343,18 +3336,18 @@ msgstr "Cavablandırılıb kimi qeyd et"
 msgid "Home page"
 msgstr "Ana səhifə"
 
-#: apps/marketing/admin.py:127 apps/marketing/templates/marketing/home.html:93
+#: apps/marketing/admin.py:127 apps/marketing/templates/marketing/home.html:94
 #: apps/marketing/templates/marketing/pricing.html:10
 #: templates/layouts/marketing.html:30 templates/layouts/marketing.html:51
-#: templates/layouts/marketing.html:85
+#: templates/layouts/marketing.html:86
 msgid "Pricing"
 msgstr "Qiymətlər"
 
 #: apps/marketing/admin.py:127
 #: apps/marketing/templates/marketing/blog_index.html:10
-#: apps/marketing/views.py:232 templates/404.html:23
+#: apps/marketing/views.py:297 templates/404.html:23
 #: templates/layouts/marketing.html:31 templates/layouts/marketing.html:52
-#: templates/layouts/marketing.html:86
+#: templates/layouts/marketing.html:87
 msgid "Blog"
 msgstr "Bloq"
 
@@ -3507,6 +3500,7 @@ msgstr "Baxış başına yaradılma"
 
 #: apps/marketing/free_stats.py:145
 #: templates/components/language_switcher.html:5
+#: templates/components/user_menu.html:18
 msgid "Language"
 msgstr "Dil"
 
@@ -3558,11 +3552,11 @@ msgstr "Aktiv etiketi"
 msgid "Equipment profile with fault reporting."
 msgstr "Nasazlıq bildirişi ilə avadanlıq profili."
 
-#: apps/marketing/generator.py:124
+#: apps/marketing/generator.py:125
 msgid "Fill in the fields to create your QR code."
 msgstr "QR kodunuzu yaratmaq üçün sahələri doldurun."
 
-#: apps/marketing/generator.py:127
+#: apps/marketing/generator.py:128
 #: apps/marketing/templates/marketing/generator/_preview.html:12
 #: apps/qr_management/templates/qr_management/_preview.html:11
 msgid "This design could not be scanned. Try more contrast or a smaller logo."
@@ -3603,7 +3597,7 @@ msgstr "Könüllü. Paylaşım üçün 1200×630 ölçüsü ən yaxşısıdır."
 msgid "cover description"
 msgstr "örtük şəklinin təsviri"
 
-#: apps/marketing/models.py:46 apps/marketing/models.py:331
+#: apps/marketing/models.py:46 apps/marketing/models.py:342
 msgid "SEO title"
 msgstr "SEO başlığı"
 
@@ -3611,7 +3605,7 @@ msgstr "SEO başlığı"
 msgid "Optional, 50–60 characters. Empty: the title."
 msgstr "Könüllü, 50–60 simvol. Boş: başlıq istifadə olunur."
 
-#: apps/marketing/models.py:49 apps/marketing/models.py:334
+#: apps/marketing/models.py:49 apps/marketing/models.py:345
 msgid "meta description"
 msgstr "meta təsvir"
 
@@ -3619,7 +3613,7 @@ msgstr "meta təsvir"
 msgid "Optional, 120–160 characters. Empty: the summary."
 msgstr "Könüllü, 120–160 simvol. Boş: qısa xülasə istifadə olunur."
 
-#: apps/marketing/models.py:51 apps/marketing/models.py:337
+#: apps/marketing/models.py:51 apps/marketing/models.py:348
 msgid "keywords"
 msgstr "açar sözlər"
 
@@ -3632,108 +3626,120 @@ msgid "author"
 msgstr "müəllif"
 
 #: apps/marketing/models.py:55
+msgid "translation group"
+msgstr "tərcümə qrupu"
+
+#: apps/marketing/models.py:56
+msgid ""
+"Optional. Give the language versions of the same article the same key (for "
+"example static-vs-dynamic) so search engines link them."
+msgstr ""
+"İstəyə bağlı. Eyni məqalənin dil versiyalarına eyni açarı verin (məsələn "
+"static-vs-dynamic) ki, axtarış sistemləri onları əlaqələndirsin."
+
+#: apps/marketing/models.py:59
 msgid "Empty = draft (not shown to anyone). A future time schedules the post."
 msgstr ""
 "Boş = qaralama (heç kimə göstərilmir). Gələcək vaxt yazını planlaşdırır."
 
-#: apps/marketing/models.py:64
+#: apps/marketing/models.py:68
 msgid "blog post"
 msgstr "blog yazısı"
 
-#: apps/marketing/models.py:65
+#: apps/marketing/models.py:69
 msgid "blog posts"
 msgstr "blog yazıları"
 
-#: apps/marketing/models.py:89 apps/marketing/models.py:94
-#: apps/marketing/models.py:135
+#: apps/marketing/models.py:100 apps/marketing/models.py:105
+#: apps/marketing/models.py:146
 msgid "image"
 msgstr "şəkil"
 
-#: apps/marketing/models.py:95
+#: apps/marketing/models.py:106
 msgid "images"
 msgstr "şəkillər"
 
-#: apps/marketing/models.py:113
+#: apps/marketing/models.py:124
 msgid "Home page only"
 msgstr "Yalnız ana səhifə"
 
-#: apps/marketing/models.py:114
+#: apps/marketing/models.py:125
 msgid "All public pages (home, pricing, blog)"
 msgstr "Bütün ictimai səhifələr (ana səhifə, qiymətlər, bloq)"
 
-#: apps/marketing/models.py:115
+#: apps/marketing/models.py:126
 msgid "Customer dashboard"
 msgstr "Müştəri paneli"
 
-#: apps/marketing/models.py:116
+#: apps/marketing/models.py:127
 msgid "Public pages and dashboard"
 msgstr "İctimai səhifələr və panel"
 
-#: apps/marketing/models.py:119
+#: apps/marketing/models.py:130
 msgid "Everyone"
 msgstr "Hamı"
 
-#: apps/marketing/models.py:120
+#: apps/marketing/models.py:131
 msgid "Visitors who are not signed in"
 msgstr "Daxil olmamış ziyarətçilər"
 
-#: apps/marketing/models.py:121
+#: apps/marketing/models.py:132
 msgid "Signed-in customers"
 msgstr "Daxil olmuş müştərilər"
 
-#: apps/marketing/models.py:124
+#: apps/marketing/models.py:135
 msgid "Once (until the visitor closes it)"
 msgstr "Bir dəfə (ziyarətçi bağlayana qədər)"
 
-#: apps/marketing/models.py:125
+#: apps/marketing/models.py:136
 msgid "At most once a day"
 msgstr "Gündə ən çox bir dəfə"
 
-#: apps/marketing/models.py:126
+#: apps/marketing/models.py:137
 msgid "Once per visit"
 msgstr "Hər ziyarətdə bir dəfə"
 
-#: apps/marketing/models.py:128
+#: apps/marketing/models.py:139
 msgid "internal name"
 msgstr "daxili ad"
 
-#: apps/marketing/models.py:129
+#: apps/marketing/models.py:140
 msgid "Only visible in the admin."
 msgstr "Yalnız admin paneldə görünür."
 
-#: apps/marketing/models.py:132
+#: apps/marketing/models.py:143
 msgid "All languages"
 msgstr "Bütün dillər"
 
-#: apps/marketing/models.py:137
+#: apps/marketing/models.py:148
 msgid "Optional. Shown above the title."
 msgstr "Könüllü. Başlığın üstündə göstərilir."
 
-#: apps/marketing/models.py:138
+#: apps/marketing/models.py:149
 msgid "badge"
 msgstr "nişan"
 
-#: apps/marketing/models.py:139
+#: apps/marketing/models.py:150
 msgid "Small label, e.g. “-30%” or “New”."
 msgstr "Kiçik etiket, məs. “-30%” və ya “Yeni”."
 
-#: apps/marketing/models.py:140
+#: apps/marketing/models.py:151
 msgid "discount code"
 msgstr "endirim kodu"
 
-#: apps/marketing/models.py:141
+#: apps/marketing/models.py:152
 msgid "Optional. Shown with a copy button."
 msgstr "Könüllü. Kopyala düyməsi ilə göstərilir."
 
-#: apps/marketing/models.py:142
+#: apps/marketing/models.py:153
 msgid "button text"
 msgstr "düymənin mətni"
 
-#: apps/marketing/models.py:144
+#: apps/marketing/models.py:155
 msgid "button link"
 msgstr "düymənin linki"
 
-#: apps/marketing/models.py:145
+#: apps/marketing/models.py:156
 msgid ""
 "A page of this site (e.g. /pricing/) or a full https:// link. Empty: the "
 "button goes to sign-up."
@@ -3741,174 +3747,173 @@ msgstr ""
 "Saytın səhifəsi (məs. /pricing/) və ya tam https:// link. Boş: düymə "
 "qeydiyyata aparır."
 
-#: apps/marketing/models.py:147
+#: apps/marketing/models.py:158
 msgid "where to show"
 msgstr "harada göstərilsin"
 
-#: apps/marketing/models.py:149
+#: apps/marketing/models.py:160
 msgid "who sees it"
 msgstr "kim görsün"
 
-#: apps/marketing/models.py:151
+#: apps/marketing/models.py:162
 msgid "how often"
 msgstr "nə qədər tez-tez"
 
-#: apps/marketing/models.py:153
+#: apps/marketing/models.py:164
 msgid "delay (seconds)"
 msgstr "gecikmə (saniyə)"
 
-#: apps/marketing/models.py:154
+#: apps/marketing/models.py:165
 msgid "0 shows it immediately."
 msgstr "0 dərhal göstərir."
 
-#: apps/marketing/models.py:155
+#: apps/marketing/models.py:166
 msgid "starts"
 msgstr "başlayır"
 
-#: apps/marketing/models.py:156
+#: apps/marketing/models.py:167
 msgid "ends"
 msgstr "bitir"
 
-#: apps/marketing/models.py:157
+#: apps/marketing/models.py:168
 msgid "Empty = no end date."
 msgstr "Boş = bitmə tarixi yoxdur."
 
-#: apps/marketing/models.py:159
+#: apps/marketing/models.py:170
 msgid "If several offers apply, the highest wins."
 msgstr "Bir neçə təklif uyğun gələrsə, ən yüksək olan göstərilir."
 
-#: apps/marketing/models.py:167
+#: apps/marketing/models.py:178
 msgid "pop-up offer"
 msgstr "popup təklif"
 
-#: apps/marketing/models.py:168
+#: apps/marketing/models.py:179
 msgid "pop-up offers"
 msgstr "popup təkliflər"
 
-#: apps/marketing/models.py:177
+#: apps/marketing/models.py:188
 msgid "Use a site page like /pricing/ or a https:// link."
 msgstr "/pricing/ kimi sayt səhifəsi və ya https:// link istifadə edin."
 
-#: apps/marketing/models.py:180
+#: apps/marketing/models.py:191
 msgid "The end must be after the start."
 msgstr "Bitmə vaxtı başlamadan sonra olmalıdır."
 
-#: apps/marketing/models.py:194
+#: apps/marketing/models.py:205
 msgid "intro text"
 msgstr "giriş mətni"
 
-#: apps/marketing/models.py:197
+#: apps/marketing/models.py:208
 msgid "WhatsApp number"
 msgstr "WhatsApp nömrəsi"
 
-#: apps/marketing/models.py:198
+#: apps/marketing/models.py:209
 msgid "With country code, e.g. +994501234567."
 msgstr "Ölkə kodu ilə, məs. +994501234567."
 
-#: apps/marketing/models.py:201
-msgid ""
-"Optional Google Maps link. Without it the address opens in Google Maps."
+#: apps/marketing/models.py:212
+msgid "Optional Google Maps link. Without it the address opens in Google Maps."
 msgstr "Könüllü Google Maps linki. Olmasa, ünvan Google Maps-də açılır."
 
-#: apps/marketing/models.py:203
+#: apps/marketing/models.py:214
 msgid "working hours"
 msgstr "iş saatları"
 
-#: apps/marketing/models.py:204
+#: apps/marketing/models.py:215
 msgid "e.g. Mon–Fri 09:00–18:00"
 msgstr "məs. B.e.–Cümə 09:00–18:00"
 
-#: apps/marketing/models.py:205
+#: apps/marketing/models.py:216
 msgid "show the contact form"
 msgstr "əlaqə formasını göstər"
 
-#: apps/marketing/models.py:207
+#: apps/marketing/models.py:218
 msgid "send messages to"
 msgstr "mesajları bu ünvana göndər"
 
-#: apps/marketing/models.py:208
+#: apps/marketing/models.py:219
 msgid "New form messages are emailed here. Empty: only saved in the admin."
 msgstr ""
-"Formadan gələn yeni mesajlar bu ünvana göndərilir. Boş: yalnız admin paneldə"
-" saxlanılır."
+"Formadan gələn yeni mesajlar bu ünvana göndərilir. Boş: yalnız admin paneldə "
+"saxlanılır."
 
-#: apps/marketing/models.py:210
+#: apps/marketing/models.py:221
 msgid "message after sending"
 msgstr "göndərdikdən sonra mesaj"
 
-#: apps/marketing/models.py:211
+#: apps/marketing/models.py:222
 msgid "Empty: a standard thank-you text."
 msgstr "Boş: standart təşəkkür mətni."
 
-#: apps/marketing/models.py:216 apps/marketing/models.py:217
+#: apps/marketing/models.py:227 apps/marketing/models.py:228
 msgid "contact page"
 msgstr "əlaqə səhifəsi"
 
-#: apps/marketing/models.py:242
+#: apps/marketing/models.py:253
 msgid "General question"
 msgstr "Ümumi sual"
 
-#: apps/marketing/models.py:243
+#: apps/marketing/models.py:254
 msgid "Plans and pricing"
 msgstr "Planlar və qiymətlər"
 
-#: apps/marketing/models.py:244
+#: apps/marketing/models.py:255
 msgid "Help with my account"
 msgstr "Hesabımla bağlı kömək"
 
-#: apps/marketing/models.py:245
+#: apps/marketing/models.py:256
 msgid "Partnership"
 msgstr "Əməkdaşlıq"
 
-#: apps/marketing/models.py:251
+#: apps/marketing/models.py:262
 msgid "topic"
 msgstr "mövzu"
 
-#: apps/marketing/models.py:255
+#: apps/marketing/models.py:266
 msgid "handled"
 msgstr "cavablandırılıb"
 
-#: apps/marketing/models.py:256
+#: apps/marketing/models.py:267
 msgid "internal notes"
 msgstr "daxili qeydlər"
 
-#: apps/marketing/models.py:257
+#: apps/marketing/models.py:268
 msgid "received"
 msgstr "daxil olub"
 
-#: apps/marketing/models.py:261
+#: apps/marketing/models.py:272
 msgid "contact message"
 msgstr "əlaqə mesajı"
 
-#: apps/marketing/models.py:262
+#: apps/marketing/models.py:273
 msgid "contact messages"
 msgstr "əlaqə mesajları"
 
-#: apps/marketing/models.py:272
+#: apps/marketing/models.py:283
 msgid "title suffix"
 msgstr "başlıq sonluğu"
 
-#: apps/marketing/models.py:273
+#: apps/marketing/models.py:284
 msgid "Added to page titles that do not already contain the brand name."
 msgstr "Brend adı olmayan səhifə başlıqlarının sonuna əlavə olunur."
 
-#: apps/marketing/models.py:276
+#: apps/marketing/models.py:287
 msgid "default social image"
 msgstr "standart sosial şəkil"
 
-#: apps/marketing/models.py:278
+#: apps/marketing/models.py:289
 msgid ""
-"1200×630. Used when a page has no image of its own. Empty: the built-in "
-"Qrumy image."
+"1200×630. Used when a page has no image of its own. Empty: the built-in Qrumy"
+" image."
 msgstr ""
 "1200×630. Səhifənin öz şəkli olmadıqda istifadə olunur. Boş: daxili Qrumy "
 "şəkli."
 
-#: apps/marketing/models.py:281
+#: apps/marketing/models.py:292
 msgid "Google Search Console verification code"
 msgstr "Google Search Console təsdiq kodu"
 
-#: apps/marketing/models.py:282
+#: apps/marketing/models.py:293
 msgid ""
 "Only the content value of the HTML tag Google gives you, e.g. “abc123…”. "
 "Leave empty if you verify by DNS."
@@ -3916,57 +3921,57 @@ msgstr ""
 "Google-un verdiyi HTML teqin yalnız content dəyəri, məs. “abc123…”. DNS ilə "
 "təsdiqləyirsinizsə, boş saxlayın."
 
-#: apps/marketing/models.py:284
+#: apps/marketing/models.py:295
 msgid "Bing verification code"
 msgstr "Bing təsdiq kodu"
 
-#: apps/marketing/models.py:286
+#: apps/marketing/models.py:297
 msgid "Yandex verification code"
 msgstr "Yandex təsdiq kodu"
 
-#: apps/marketing/models.py:289
+#: apps/marketing/models.py:300
 msgid "official social profiles"
 msgstr "rəsmi sosial profillər"
 
-#: apps/marketing/models.py:290
+#: apps/marketing/models.py:301
 msgid ""
-"One link per line (Instagram, LinkedIn, Facebook…). Used in the Organization"
-" structured data."
+"One link per line (Instagram, LinkedIn, Facebook…). Used in the Organization "
+"structured data."
 msgstr ""
 "Hər sətirdə bir link (Instagram, LinkedIn, Facebook…). Organization "
 "strukturlaşdırılmış məlumatında istifadə olunur."
 
-#: apps/marketing/models.py:295 apps/marketing/models.py:296
-#: apps/marketing/models.py:299
+#: apps/marketing/models.py:306 apps/marketing/models.py:307
+#: apps/marketing/models.py:310
 msgid "SEO settings"
 msgstr "SEO ayarları"
 
-#: apps/marketing/models.py:329
+#: apps/marketing/models.py:340
 msgid "page"
 msgstr "səhifə"
 
-#: apps/marketing/models.py:332
+#: apps/marketing/models.py:343
 msgid "50–60 characters work best. Empty: built-in title."
 msgstr "50–60 simvol ən yaxşısıdır. Boş: daxili başlıq."
 
-#: apps/marketing/models.py:335
+#: apps/marketing/models.py:346
 msgid "120–160 characters. Shown under the title in Google. Empty: built-in."
 msgstr ""
 "120–160 simvol. Google-da başlığın altında göstərilir. Boş: daxili mətn."
 
-#: apps/marketing/models.py:338
+#: apps/marketing/models.py:349
 msgid ""
-"Comma-separated, e.g. “free qr code generator, wifi qr code”. Google ignores"
-" this tag for ranking; use the words in the title, H1 and text."
+"Comma-separated, e.g. “free qr code generator, wifi qr code”. Google ignores "
+"this tag for ranking; use the words in the title, H1 and text."
 msgstr ""
 "Vergüllə ayrılmış, məs. “pulsuz qr kod generatoru, wifi qr kod”. Google "
 "sıralamada bu teqi nəzərə almır; sözləri başlıqda, H1-də və mətndə işlədin."
 
-#: apps/marketing/models.py:341
+#: apps/marketing/models.py:352
 msgid "focus keyword"
 msgstr "əsas açar söz"
 
-#: apps/marketing/models.py:342
+#: apps/marketing/models.py:353
 msgid ""
 "The main search phrase of this page. The admin checks whether it appears in "
 "the title and description."
@@ -3974,78 +3979,76 @@ msgstr ""
 "Bu səhifənin əsas axtarış ifadəsi. Admin onun başlıqda və təsvirdə olub-"
 "olmadığını yoxlayır."
 
-#: apps/marketing/models.py:344
+#: apps/marketing/models.py:355
 msgid "H1 heading"
 msgstr "H1 başlığı"
 
-#: apps/marketing/models.py:345
+#: apps/marketing/models.py:356
 msgid "Optional. Empty: built-in heading."
 msgstr "Könüllü. Boş: daxili başlıq."
 
-#: apps/marketing/models.py:346
+#: apps/marketing/models.py:357
 msgid "social image"
 msgstr "sosial şəkil"
 
-#: apps/marketing/models.py:348
+#: apps/marketing/models.py:359
 msgid "1200×630. Empty: the default social image."
 msgstr "1200×630. Boş: standart sosial şəkil."
 
-#: apps/marketing/models.py:349
+#: apps/marketing/models.py:360
 msgid "hide from search engines (noindex)"
 msgstr "axtarış sistemlərindən gizlət (noindex)"
 
-#: apps/marketing/models.py:354 apps/marketing/models.py:355
+#: apps/marketing/models.py:365 apps/marketing/models.py:366
 msgid "page SEO"
 msgstr "səhifə SEO-su"
 
-#: apps/marketing/models.py:388
+#: apps/marketing/models.py:399
 msgid "site event"
 msgstr "sayt hadisəsi"
 
-#: apps/marketing/models.py:389
+#: apps/marketing/models.py:400
 msgid "site events"
 msgstr "sayt hadisələri"
 
-#: apps/marketing/models.py:400 apps/marketing/models.py:401
+#: apps/marketing/models.py:411 apps/marketing/models.py:412
 msgid "free QR generator statistics"
 msgstr "pulsuz QR generator statistikası"
 
-#: apps/marketing/seo.py:165
+#: apps/marketing/seo.py:174
 msgid "Free QR Code Generator – Create & Download QR Codes | Qrumy"
 msgstr "Pulsuz QR Kod Generatoru – QR Kod Yaradın və Yükləyin | Qrumy"
 
-#: apps/marketing/seo.py:166
+#: apps/marketing/seo.py:175
 msgid ""
 "Create free QR codes for URLs, WiFi, email, phone, WhatsApp and more. "
-"Customize your QR code and download PNG or SVG instantly. No signup "
-"required."
+"Customize your QR code and download PNG or SVG instantly. No signup required."
 msgstr ""
 "Link, Wi-Fi, e-poçt, telefon, WhatsApp və s. üçün pulsuz QR kod yaradın. "
 "Dizaynı fərdiləşdirin və PNG və ya SVG-ni dərhal yükləyin. Qeydiyyat lazım "
 "deyil."
 
-#: apps/marketing/seo.py:169
+#: apps/marketing/seo.py:178
 msgid "Free QR Code Generator – Create QR Codes Instantly"
 msgstr "Pulsuz QR Kod Generatoru – Bir Anda QR Kod Yaradın"
 
-#: apps/marketing/seo.py:170
+#: apps/marketing/seo.py:179
 msgid "Pricing – Free Beta, Simple Plans | Qrumy"
 msgstr "Qiymətlər – Pulsuz Beta, Sadə Planlar | Qrumy"
 
-#: apps/marketing/seo.py:171
+#: apps/marketing/seo.py:180
 msgid ""
 "Qrumy is free during the beta: dynamic QR codes, analytics, digital cards, "
 "menus, surveys and more. See the planned plans and limits."
 msgstr ""
 "Qrumy beta dövründə pulsuzdur: dinamik QR kodlar, analitika, rəqəmsal "
-"kartlar, menyular, sorğular və s. Planlaşdırılan planlara və limitlərə "
-"baxın."
+"kartlar, menyular, sorğular və s. Planlaşdırılan planlara və limitlərə baxın."
 
-#: apps/marketing/seo.py:174
+#: apps/marketing/seo.py:183
 msgid "QR Code Guides & Business Tips – Qrumy Blog"
 msgstr "QR Kod Bələdçiləri və Biznes Məsləhətləri – Qrumy Bloqu"
 
-#: apps/marketing/seo.py:175
+#: apps/marketing/seo.py:184
 msgid ""
 "Guides and news about QR codes, customer feedback and asset management from "
 "the Qrumy team."
@@ -4078,7 +4081,7 @@ msgid "Join the free beta"
 msgstr "Pulsuz betaya qoşulun"
 
 #: apps/marketing/templates/marketing/_post_card.html:5
-#: apps/marketing/templates/marketing/blog_post.html:14
+#: apps/marketing/templates/marketing/blog_post.html:15
 #, python-format
 msgid "%(m)s min read"
 msgid_plural "%(m)s min read"
@@ -4122,20 +4125,20 @@ msgstr "Daha köhnə yazılar"
 msgid "No posts yet. Check back soon."
 msgstr "Hələ yazı yoxdur. Tezliklə yenidən baxın."
 
-#: apps/marketing/templates/marketing/blog_post.html:14
+#: apps/marketing/templates/marketing/blog_post.html:15
 msgid "Updated"
 msgstr "Yenilənib"
 
-#: apps/marketing/templates/marketing/blog_post.html:18
+#: apps/marketing/templates/marketing/blog_post.html:19
 #: templates/layouts/marketing.html:75
 msgid "Free QR tools"
 msgstr "Pulsuz QR alətləri"
 
-#: apps/marketing/templates/marketing/blog_post.html:22
+#: apps/marketing/templates/marketing/blog_post.html:23
 msgid "Try Qrumy for free"
 msgstr "Qrumy-ni pulsuz sınayın"
 
-#: apps/marketing/templates/marketing/blog_post.html:23
+#: apps/marketing/templates/marketing/blog_post.html:24
 msgid ""
 "Dynamic QR codes, feedback surveys and asset tracking — free while Qrumy is "
 "in beta."
@@ -4143,13 +4146,13 @@ msgstr ""
 "Dinamik QR kodlar, rəy sorğuları və aktivlərin izlənməsi — Qrumy beta "
 "mərhələsində olduğu müddətdə pulsuz."
 
-#: apps/marketing/templates/marketing/blog_post.html:24
-#: apps/marketing/templates/marketing/home.html:127
+#: apps/marketing/templates/marketing/blog_post.html:25
+#: apps/marketing/templates/marketing/home.html:128
 #: templates/layouts/marketing.html:41 templates/layouts/marketing.html:60
 msgid "Get Started Free"
 msgstr "Pulsuz başlayın"
 
-#: apps/marketing/templates/marketing/blog_post.html:30
+#: apps/marketing/templates/marketing/blog_post.html:31
 msgid "More from the blog"
 msgstr "Bloqdan digər yazılar"
 
@@ -4208,8 +4211,8 @@ msgid ""
 "Free, no sign-up. Static codes keep working forever, but they cannot be "
 "edited or tracked after printing."
 msgstr ""
-"Pulsuz, qeydiyyatsız. Statik kodlar həmişə işləyir, lakin çapdan sonra "
-"onları dəyişmək və ya izləmək olmur."
+"Pulsuz, qeydiyyatsız. Statik kodlar həmişə işləyir, lakin çapdan sonra onları"
+" dəyişmək və ya izləmək olmur."
 
 #: apps/marketing/templates/marketing/generator/_section.html:50
 msgid "Need more than a static code?"
@@ -4225,6 +4228,7 @@ msgid "Open app"
 msgstr "Tətbiqi aç"
 
 #: apps/marketing/templates/marketing/generator/_section.html:53
+#: apps/marketing/templates/marketing/product.html:116
 msgid "Create a free account"
 msgstr "Pulsuz hesab yaradın"
 
@@ -4234,9 +4238,9 @@ msgstr "Pulsuz QR kod generatoru — qeydiyyatsız"
 
 #: apps/marketing/templates/marketing/home.html:15
 msgid ""
-"Create QR codes for websites, WiFi, WhatsApp, email, phone numbers and more."
-" Customize your QR code, add your logo and download instantly — free, with "
-"no registration."
+"Create QR codes for websites, WiFi, WhatsApp, email, phone numbers and more. "
+"Customize your QR code, add your logo and download instantly — free, with no "
+"registration."
 msgstr ""
 "Saytlar, Wi-Fi, WhatsApp, e-poçt, telefon nömrələri və s. üçün QR kod "
 "yaradın. Dizaynı fərdiləşdirin, loqonuzu əlavə edin və dərhal yükləyin — "
@@ -4251,8 +4255,8 @@ msgid ""
 "Each generator has its own instructions, examples and answers to common "
 "questions."
 msgstr ""
-"Hər generatorun öz təlimatı, nümunələri və tez-tez verilən suallara "
-"cavabları var."
+"Hər generatorun öz təlimatı, nümunələri və tez-tez verilən suallara cavabları"
+" var."
 
 #: apps/marketing/templates/marketing/home.html:35
 msgid "One platform"
@@ -4264,8 +4268,8 @@ msgstr "Bir QR platforması. Çoxsaylı biznes həlləri."
 
 #: apps/marketing/templates/marketing/home.html:37
 msgid ""
-"One account, one team and one QR infrastructure — with products you switch "
-"on as you need them."
+"One account, one team and one QR infrastructure — with products you switch on"
+" as you need them."
 msgstr ""
 "Bir hesab, bir komanda və vahid QR infrastrukturu — ehtiyac duyduqca "
 "aktivləşdirdiyiniz məhsullarla."
@@ -4274,132 +4278,138 @@ msgstr ""
 msgid "Coming soon"
 msgstr "Tezliklə"
 
-#: apps/marketing/templates/marketing/home.html:54
-msgid ""
-"Qrumy is in beta. Products are released one by one. Beta members get each "
-"new product as soon as it ships."
-msgstr ""
-"Qrumy beta mərhələsindədir. Məhsullar bir-bir buraxılır. Beta istifadəçiləri"
-" hər yeni məhsulu buraxılan kimi əldə edir."
+#: apps/marketing/templates/marketing/home.html:51
+#, python-format
+msgid "Learn more about %(name)s"
+msgstr "%(name)s haqqında ətraflı"
 
-#: apps/marketing/templates/marketing/home.html:62
+#: apps/marketing/templates/marketing/home.html:55
+msgid ""
+"Qrumy is in beta. Products are released one by one. Beta members get each new"
+" product as soon as it ships."
+msgstr ""
+"Qrumy beta mərhələsindədir. Məhsullar bir-bir buraxılır. Beta istifadəçiləri "
+"hər yeni məhsulu buraxılan kimi əldə edir."
+
+#: apps/marketing/templates/marketing/home.html:63
 msgid "Use cases"
 msgstr "İstifadə nümunələri"
 
-#: apps/marketing/templates/marketing/home.html:63
+#: apps/marketing/templates/marketing/home.html:64
 msgid "Built for the way businesses actually use QR"
 msgstr "Bizneslərin QR-dan real istifadəsi üçün qurulub"
 
-#: apps/marketing/templates/marketing/home.html:66
+#: apps/marketing/templates/marketing/home.html:67
 msgid "Restaurants & hotels"
 msgstr "Restoranlar və otellər"
 
-#: apps/marketing/templates/marketing/home.html:66
+#: apps/marketing/templates/marketing/home.html:67
 msgid ""
-"Menus you can update without reprinting, and guest feedback from every "
-"table."
+"Menus you can update without reprinting, and guest feedback from every table."
 msgstr "Yenidən çap etmədən yenilənən menyular və hər masadan qonaq rəyləri."
 
-#: apps/marketing/templates/marketing/home.html:67
+#: apps/marketing/templates/marketing/home.html:68
 msgid "Retail"
 msgstr "Pərakəndə satış"
 
-#: apps/marketing/templates/marketing/home.html:67
+#: apps/marketing/templates/marketing/home.html:68
 msgid "Product information, coupons and satisfaction surveys at the shelf."
 msgstr "Rəfdə məhsul məlumatı, kuponlar və məmnuniyyət sorğuları."
 
-#: apps/marketing/templates/marketing/home.html:68
+#: apps/marketing/templates/marketing/home.html:69
 msgid "Manufacturing & facilities"
 msgstr "İstehsalat və obyektlər"
 
-#: apps/marketing/templates/marketing/home.html:68
+#: apps/marketing/templates/marketing/home.html:69
 msgid "Equipment profiles, fault reports and maintenance history from a scan."
 msgstr ""
 "Bir skanla avadanlıq profilləri, nasazlıq bildirişləri və texniki xidmət "
 "tarixçəsi."
 
-#: apps/marketing/templates/marketing/home.html:69
+#: apps/marketing/templates/marketing/home.html:70
 #: apps/organizations/models.py:29
 msgid "Events & exhibitions"
 msgstr "Tədbirlər və sərgilər"
 
-#: apps/marketing/templates/marketing/home.html:69
+#: apps/marketing/templates/marketing/home.html:70
 msgid "Capture and qualify leads at the stand, then follow up the same week."
 msgstr ""
 "Stenddə potensial müştəriləri toplayın, qiymətləndirin və elə həmin həftə "
 "əlaqə saxlayın."
 
-#: apps/marketing/templates/marketing/home.html:78
+#: apps/marketing/templates/marketing/home.html:79
+#: apps/marketing/templates/marketing/product.html:21
+#: apps/marketing/templates/marketing/product.html:62
 #: templates/layouts/marketing.html:29 templates/layouts/marketing.html:50
 msgid "How it works"
 msgstr "Necə işləyir"
 
-#: apps/marketing/templates/marketing/home.html:79
+#: apps/marketing/templates/marketing/home.html:80
 msgid "From scan to insight in three steps"
 msgstr "Skandan nəticəyə üç addımda"
 
-#: apps/marketing/templates/marketing/home.html:82
+#: apps/marketing/templates/marketing/home.html:83
 msgid "Create"
 msgstr "Yaradın"
 
-#: apps/marketing/templates/marketing/home.html:82
-msgid ""
-"Create a QR code, survey, event or asset profile in minutes, with your "
-"brand."
-msgstr ""
-"QR kod, sorğu, tədbir və ya aktiv profilini öz brendinizlə bir neçə dəqiqəyə"
-" yaradın."
-
 #: apps/marketing/templates/marketing/home.html:83
+msgid ""
+"Create a QR code, survey, event or asset profile in minutes, with your brand."
+msgstr ""
+"QR kod, sorğu, tədbir və ya aktiv profilini öz brendinizlə bir neçə dəqiqəyə "
+"yaradın."
+
+#: apps/marketing/templates/marketing/home.html:84
 msgid ""
 "Print it on menus, packaging, equipment or badges. Change the destination "
 "anytime."
 msgstr ""
-"Menyu, qablaşdırma, avadanlıq və ya bəyc üzərində çap edin. Ünvanı istənilən"
-" vaxt dəyişin."
+"Menyu, qablaşdırma, avadanlıq və ya bəyc üzərində çap edin. Ünvanı istənilən "
+"vaxt dəyişin."
 
-#: apps/marketing/templates/marketing/home.html:84
+#: apps/marketing/templates/marketing/home.html:85
 msgid "Act"
 msgstr "Hərəkət edin"
 
-#: apps/marketing/templates/marketing/home.html:84
+#: apps/marketing/templates/marketing/home.html:85
 msgid ""
-"See scans, feedback and leads in one dashboard, and assign follow-ups to "
-"your team."
+"See scans, feedback and leads in one dashboard, and assign follow-ups to your"
+" team."
 msgstr ""
 "Skanları, rəyləri və potensial müştəriləri bir paneldə görün, növbəti "
 "addımları komandanıza tapşırın."
 
-#: apps/marketing/templates/marketing/home.html:94
+#: apps/marketing/templates/marketing/home.html:95
 #: apps/marketing/templates/marketing/pricing.html:11
+#: apps/marketing/templates/marketing/product.html:16
+#: apps/marketing/views.py:212
 #: apps/organizations/templates/organizations/dashboard.html:22
 msgid "Free during the beta"
 msgstr "Beta dövründə pulsuz"
 
-#: apps/marketing/templates/marketing/home.html:95
+#: apps/marketing/templates/marketing/home.html:96
 msgid ""
 "Everything that is released is free while Qrumy is in beta. Paid plans come "
 "later, and we will tell you well in advance."
 msgstr ""
-"Qrumy beta mərhələsində olduğu müddətdə buraxılan hər şey pulsuzdur. "
-"Ödənişli planlar sonra gələcək və bunu sizə xeyli əvvəlcədən bildirəcəyik."
+"Qrumy beta mərhələsində olduğu müddətdə buraxılan hər şey pulsuzdur. Ödənişli"
+" planlar sonra gələcək və bunu sizə xeyli əvvəlcədən bildirəcəyik."
 
-#: apps/marketing/templates/marketing/home.html:98
+#: apps/marketing/templates/marketing/home.html:99
 msgid "See all plans"
 msgstr "Bütün planlara baxın"
 
-#: apps/marketing/templates/marketing/home.html:107
+#: apps/marketing/templates/marketing/home.html:108
 msgid "Questions, answered"
 msgstr "Suallar və cavablar"
 
-#: apps/marketing/templates/marketing/home.html:125
+#: apps/marketing/templates/marketing/home.html:126
 msgid "Turn QR interactions into business insights."
 msgstr "QR əlaqələrini biznes nəticələrinə çevirin."
 
-#: apps/marketing/templates/marketing/home.html:126
+#: apps/marketing/templates/marketing/home.html:127
 msgid ""
-"Join the free beta and get every new Qrumy product as soon as it is "
-"released."
+"Join the free beta and get every new Qrumy product as soon as it is released."
 msgstr ""
 "Pulsuz betaya qoşulun və hər yeni Qrumy məhsulunu buraxılan kimi əldə edin."
 
@@ -4424,6 +4434,72 @@ msgid ""
 msgstr ""
 "İllik ödənişdə iki ay pulsuz olacaq. Bütün qiymətlər ABŞ dolları ilə, "
 "vergilər daxil edilmədən göstərilib."
+
+#: apps/marketing/templates/marketing/product.html:16
+msgid "No credit card"
+msgstr "Kart tələb olunmur"
+
+#: apps/marketing/templates/marketing/product.html:20
+msgid "Start free"
+msgstr "Pulsuz başla"
+
+#: apps/marketing/templates/marketing/product.html:24
+msgid "Sign up with email or Google"
+msgstr "E-poçt və ya Google ilə qeydiyyat"
+
+#: apps/marketing/templates/marketing/product.html:25
+#: apps/marketing/views.py:32
+msgid "Works on any phone, no app"
+msgstr "İstənilən telefonda işləyir, tətbiq lazım deyil"
+
+#: apps/marketing/templates/marketing/product.html:26
+#: apps/marketing/views.py:31
+msgid "Edit anytime, no reprinting"
+msgstr "İstənilən vaxt redaktə, yenidən çap yoxdur"
+
+#: apps/marketing/templates/marketing/product.html:27
+msgid "Your team, roles and data in one place"
+msgstr "Komandanız, rollar və məlumatlar bir yerdə"
+
+#: apps/marketing/templates/marketing/product.html:40
+msgid "A real Qrumy screen with demo data."
+msgstr "Demo məlumatlarla real Qrumy ekranı."
+
+#: apps/marketing/templates/marketing/product.html:47
+#, python-format
+msgid "Why teams choose Qrumy for %(name)s"
+msgstr "Komandalar %(name)s üçün niyə Qrumy-ni seçir"
+
+#: apps/marketing/templates/marketing/product.html:70
+msgid "Who uses it"
+msgstr "Kimlər istifadə edir"
+
+#: apps/marketing/templates/marketing/product.html:80
+#: apps/marketing/templates/marketing/tool.html:63
+msgid "Frequently asked questions"
+msgstr "Tez-tez verilən suallar"
+
+#: apps/marketing/templates/marketing/product.html:95
+msgid "Works well with"
+msgstr "Bununla yaxşı işləyir"
+
+#: apps/marketing/templates/marketing/product.html:105
+msgid "Free QR tools, no sign-up:"
+msgstr "Pulsuz QR alətləri, qeydiyyatsız:"
+
+#: apps/marketing/templates/marketing/product.html:114
+#, python-format
+msgid "Start with %(name)s today"
+msgstr "%(name)s ilə bu gün başlayın"
+
+#: apps/marketing/templates/marketing/product.html:115
+msgid ""
+"Every released feature is free while Qrumy is in beta. Paid plans come later,"
+" and we will tell you well in advance."
+msgstr ""
+"Qrumy beta mərhələsində olduğu müddətdə buraxılmış bütün funksiyalar "
+"pulsuzdur. Ödənişli planlar sonra gələcək və bu barədə sizə əvvəlcədən xəbər "
+"verəcəyik."
 
 #: apps/marketing/templates/marketing/promo/_popup.html:8
 #: apps/menus/templates/menus/public/menu.html:71
@@ -4462,8 +4538,8 @@ msgstr "Statik — bu səhifədə pulsuz"
 
 #: apps/marketing/templates/marketing/tool.html:50
 msgid ""
-"The content is stored in the pattern. It works forever and needs no account,"
-" but it cannot be changed or tracked after printing."
+"The content is stored in the pattern. It works forever and needs no account, "
+"but it cannot be changed or tracked after printing."
 msgstr ""
 "Məzmun naxışda saxlanılır. Həmişə işləyir və hesab tələb etmir, amma çapdan "
 "sonra dəyişdirilə və izlənə bilməz."
@@ -4477,16 +4553,12 @@ msgid ""
 "The code opens a short link you can change at any time. See scans by day, "
 "device and country, pause the code or set an expiry date."
 msgstr ""
-"Kod istənilən vaxt dəyişə biləcəyiniz qısa linki açır. Skanları gün, cihaz "
-"və ölkə üzrə görün, kodu dayandırın və ya bitmə tarixi təyin edin."
+"Kod istənilən vaxt dəyişə biləcəyiniz qısa linki açır. Skanları gün, cihaz və"
+" ölkə üzrə görün, kodu dayandırın və ya bitmə tarixi təyin edin."
 
 #: apps/marketing/templates/marketing/tool.html:55
 msgid "Create a dynamic QR code"
 msgstr "Dinamik QR kod yaradın"
-
-#: apps/marketing/templates/marketing/tool.html:63
-msgid "Frequently asked questions"
-msgstr "Tez-tez verilən suallar"
 
 #: apps/marketing/templates/marketing/tool.html:77
 msgid "Related free QR generators"
@@ -4502,12 +4574,12 @@ msgstr ""
 "yazısını oxuyun və ya <a href=\"%(all_tools)s\">bütün pulsuz QR kod "
 "növlərinə</a> baxın."
 
-#: apps/marketing/views.py:12 apps/qr_management/apps.py:8
+#: apps/marketing/views.py:13 apps/qr_management/apps.py:8
 #: apps/subscriptions/features.py:21
 msgid "QR Management"
 msgstr "QR İdarəetmə"
 
-#: apps/marketing/views.py:13
+#: apps/marketing/views.py:14
 msgid ""
 "Create static and dynamic QR codes, brand them, change destinations after "
 "printing and see where every scan comes from."
@@ -4515,241 +4587,64 @@ msgstr ""
 "Statik və dinamik QR kodlar yaradın, onları brendləşdirin, çapdan sonra "
 "ünvanı dəyişin və hər skanın haradan gəldiyini görün."
 
-#: apps/marketing/views.py:15
+#: apps/marketing/views.py:16
 msgid "Dynamic codes you can edit anytime"
 msgstr "İstənilən vaxt redaktə edilə bilən dinamik kodlar"
 
-#: apps/marketing/views.py:15
+#: apps/marketing/views.py:16
 msgid "Custom colors, logo and frames"
 msgstr "Fərdi rənglər, loqo və çərçivələr"
 
-#: apps/marketing/views.py:16
+#: apps/marketing/views.py:17
 msgid "Scan analytics by date, device and country"
 msgstr "Tarix, cihaz və ölkəyə görə skan analitikası"
 
-#: apps/marketing/views.py:17 apps/subscriptions/features.py:22
+#: apps/marketing/views.py:18 apps/subscriptions/features.py:22
 #: apps/surveys/apps.py:8
 msgid "Surveys & Feedback"
 msgstr "Sorğular və Rəylər"
 
-#: apps/marketing/views.py:18
+#: apps/marketing/views.py:19
 msgid ""
-"Collect customer feedback with QR-powered surveys and track NPS, CSAT and "
-"CES over time."
+"Collect customer feedback with QR-powered surveys and track NPS, CSAT and CES"
+" over time."
 msgstr ""
 "QR əsaslı sorğularla müştəri rəylərini toplayın və NPS, CSAT, CES "
 "göstəricilərini zamanla izləyin."
 
-#: apps/marketing/views.py:20
+#: apps/marketing/views.py:21
 msgid "Builder with 14 question types"
 msgstr "14 sual növü olan qurucu"
 
-#: apps/marketing/views.py:20
+#: apps/marketing/views.py:21
 msgid "NPS, CSAT and CES scoring"
 msgstr "NPS, CSAT və CES hesablanması"
 
-#: apps/marketing/views.py:21
+#: apps/marketing/views.py:22
 msgid "Assign, tag and resolve responses"
 msgstr "Cavabları təyin edin, etiketləyin və həll edin"
 
-#: apps/marketing/views.py:23
+#: apps/marketing/views.py:24
 msgid ""
 "Digital business cards for people and companies: photo, contacts, location, "
 "social media and a gallery, shared by QR code or link."
 msgstr ""
-"Şəxslər və şirkətlər üçün rəqəmsal vizit kartları: foto, əlaqə, məkan, "
-"sosial şəbəkələr və qalereya, QR kod və ya link ilə paylaşılır."
+"Şəxslər və şirkətlər üçün rəqəmsal vizit kartları: foto, əlaqə, məkan, sosial"
+" şəbəkələr və qalereya, QR kod və ya link ilə paylaşılır."
 
-#: apps/marketing/views.py:25
+#: apps/marketing/views.py:26
 msgid "Four templates in your colours"
 msgstr "Rənglərinizdə dörd şablon"
 
-#: apps/marketing/views.py:25
+#: apps/marketing/views.py:26
 msgid "“Save contact” with one tap"
 msgstr "Bir toxunuşla “Kontaktı saxla”"
 
-#: apps/marketing/views.py:26
+#: apps/marketing/views.py:27
 msgid "Views, saved contacts and link clicks"
 msgstr "Baxışlar, saxlanılan kontaktlar və link klikləri"
 
-#: apps/marketing/views.py:28
-msgid ""
-"Turn trade-show and event conversations into qualified leads, then follow up"
-" before they go cold."
-msgstr ""
-"Sərgi və tədbirlərdəki söhbətləri qiymətləndirilmiş potensial müştərilərə "
-"çevirin və maraq soyumadan əlaqə saxlayın."
-
-#: apps/marketing/views.py:30
-msgid "Exhibitor lead capture by QR"
-msgstr "QR ilə iştirakçı stendində müştəri toplama"
-
-#: apps/marketing/views.py:30
-msgid "Hot / warm / cold qualification"
-msgstr "İsti / ilıq / soyuq qiymətləndirmə"
-
-#: apps/marketing/views.py:31
-msgid "Pipeline, tasks and follow-up templates"
-msgstr "Satış mərhələləri, tapşırıqlar və izləmə şablonları"
-
-#: apps/marketing/views.py:33
-msgid ""
-"Give every machine and tool a QR profile. Staff scan to see its history or "
-"report a fault in seconds."
-msgstr ""
-"Hər maşın və alətə QR profil verin. İşçilər skan edərək saniyələr ərzində "
-"tarixçəyə baxır və ya nasazlığı bildirir."
-
-#: apps/marketing/views.py:35
-msgid "QR profile for every asset"
-msgstr "Hər aktiv üçün QR profil"
-
-#: apps/marketing/views.py:35
-msgid "Fault reporting from a scan"
-msgstr "Skanla nasazlıq bildirişi"
-
-#: apps/marketing/views.py:36
-msgid "Maintenance history and locations"
-msgstr "Texniki xidmət tarixçəsi və yerləşmə"
-
-#: apps/marketing/views.py:37 apps/subscriptions/features.py:27
-msgid "Qrumy Intelligence"
-msgstr "Qrumy Intelligence"
-
-#: apps/marketing/views.py:38
-msgid "AI summaries and recommendations across feedback, leads and assets."
-msgstr ""
-"Rəylər, potensial müştərilər və aktivlər üzrə süni intellekt xülasələri və "
-"tövsiyələri."
-
-#: apps/marketing/views.py:39
-msgid "Feedback themes and sentiment"
-msgstr "Rəy mövzuları və əhval-ruhiyyə"
-
-#: apps/marketing/views.py:39
-msgid "Lead summaries"
-msgstr "Potensial müştəri xülasələri"
-
-#: apps/marketing/views.py:40
-msgid "Natural-language reports"
-msgstr "Təbii dildə hesabatlar"
-
-#: apps/marketing/views.py:41
-msgid "Qrumy Agency"
-msgstr "Qrumy Agency"
-
-#: apps/marketing/views.py:42
-msgid ""
-"Manage many client organizations from one workspace with client reports."
-msgstr ""
-"Çoxsaylı müştəri təşkilatlarını bir iş sahəsindən idarə edin və müştəri "
-"hesabatları hazırlayın."
-
-#: apps/marketing/views.py:43
-msgid "Client workspaces"
-msgstr "Müştəri iş sahələri"
-
-#: apps/marketing/views.py:43
-msgid "Client reporting"
-msgstr "Müştəri hesabatları"
-
-#: apps/marketing/views.py:43
-msgid "White-label options"
-msgstr "Öz brendinizlə istifadə imkanı"
-
-#: apps/marketing/views.py:66
-msgid "What is Qrumy?"
-msgstr "Qrumy nədir?"
-
-#: apps/marketing/views.py:67
-msgid ""
-"Qrumy is one platform for QR-powered business tools: QR code management, "
-"customer surveys, asset and equipment tracking, and event lead capture, with"
-" shared teams, permissions and analytics."
-msgstr ""
-"Qrumy QR əsaslı biznes alətləri üçün vahid platformadır: QR kodların idarə "
-"edilməsi, müştəri sorğuları, aktiv və avadanlıqların izlənməsi, tədbirlərdə "
-"potensial müştəri toplanması — ortaq komanda, icazələr və analitika ilə."
-
-#: apps/marketing/views.py:70
-msgid "Is Qrumy really free?"
-msgstr "Qrumy həqiqətən pulsuzdur?"
-
-#: apps/marketing/views.py:71
-msgid ""
-"Yes. During the beta every released feature is free, with fair-use limits. "
-"Paid plans will come later and existing users will be informed well in "
-"advance."
-msgstr ""
-"Bəli. Beta dövründə buraxılan bütün funksiyalar ədalətli istifadə limitləri "
-"ilə pulsuzdur. Ödənişli planlar sonra gələcək və mövcud istifadəçilərə xeyli"
-" əvvəlcədən məlumat veriləcək."
-
-#: apps/marketing/views.py:73
-msgid "Which products are available today?"
-msgstr "Hazırda hansı məhsullar mövcuddur?"
-
-#: apps/marketing/views.py:74
-msgid ""
-"QR Management, Surveys & Feedback, Qrumy Card, Digital Menu, Event Lead "
-"Capture and Asset Management are available now. Qrumy Intelligence (AI) and "
-"the Agency workspace come later; each product is marked as available on this"
-" page once it is released."
-msgstr ""
-"QR idarəetmə, Sorğular və rəylər, Qrumy Card, Rəqəmsal Menyu, Tədbirlərdə "
-"müştəri toplama və Aktivlərin idarə edilməsi artıq mövcuddur. Qrumy "
-"Intelligence (Süni intellekt) və Agentlik iş sahəsi sonra gələcək; hər "
-"məhsul buraxıldıqda bu səhifədə mövcud kimi qeyd olunur."
-
-#: apps/marketing/views.py:77
-msgid "What is a dynamic QR code?"
-msgstr "Dinamik QR kod nədir?"
-
-#: apps/marketing/views.py:78
-msgid ""
-"A dynamic QR code points to a short Qrumy link, so you can change where it "
-"leads after printing and see scan statistics. A static QR code stores the "
-"content directly and cannot be changed or tracked."
-msgstr ""
-"Dinamik QR kod qısa Qrumy linkinə yönləndirir, ona görə çapdan sonra da onun"
-" hara apardığını dəyişə və skan statistikasını görə bilərsiniz. Statik QR "
-"kod məzmunu birbaşa özündə saxlayır, dəyişdirilə və izlənilə bilməz."
-
-#: apps/marketing/views.py:81
-msgid "Can I use Qrumy with my team?"
-msgstr "Qrumy-dən komandamla istifadə edə bilərəmmi?"
-
-#: apps/marketing/views.py:82
-msgid ""
-"Yes. Invite colleagues to your organization and give each person a role — "
-"Owner, Admin, Manager, Member or Viewer. Each organization's data is private"
-" to that organization."
-msgstr ""
-"Bəli. Həmkarlarınızı təşkilatınıza dəvət edin və hər birinə rol verin — "
-"Sahib, Admin, Menecer, Üzv və ya İzləyici. Hər təşkilatın məlumatları yalnız"
-" həmin təşkilata məxsusdur."
-
-#: apps/marketing/views.py:84
-msgid "Is Qrumy available in Azerbaijani?"
-msgstr "Qrumy azərbaycan dilində mövcuddurmu?"
-
-#: apps/marketing/views.py:85
-msgid ""
-"Yes. Qrumy is available in English and Azerbaijani. You can switch the "
-"language at any time."
-msgstr ""
-"Bəli. Qrumy ingilis və azərbaycan dillərində mövcuddur. Dili istənilən vaxt "
-"dəyişə bilərsiniz."
-
-#: apps/marketing/views.py:106
-msgid "Free static QR code generator, no signup"
-msgstr "Pulsuz statik QR kod generatoru, qeydiyyatsız"
-
-#: apps/marketing/views.py:138 apps/marketing/views.py:232
-msgid "Home"
-msgstr "Ana səhifə"
-
-#: apps/menus/apps.py:8 apps/menus/navigation.py:11
+#: apps/marketing/views.py:28 apps/menus/apps.py:8 apps/menus/navigation.py:11
 #: apps/menus/navigation.py:14 apps/menus/qr_type.py:21
 #: apps/menus/templates/menus/builder.html:4
 #: apps/menus/templates/menus/create.html:4
@@ -4763,6 +4658,198 @@ msgstr "Ana səhifə"
 #: apps/subscriptions/features.py:26
 msgid "Digital Menu"
 msgstr "Rəqəmsal Menyu"
+
+#: apps/marketing/views.py:29
+msgid ""
+"A QR menu for restaurants, cafés and hotels: update dishes and prices "
+"instantly, without reprinting."
+msgstr ""
+"Restoran, kafe və otellər üçün QR menyu: yeməkləri və qiymətləri yenidən çap "
+"etmədən dərhal yeniləyin."
+
+#: apps/marketing/views.py:31
+msgid "Categories, photos and prices"
+msgstr "Kateqoriyalar, şəkillər və qiymətlər"
+
+#: apps/marketing/views.py:34
+msgid ""
+"Turn trade-show and event conversations into qualified leads, then follow up "
+"before they go cold."
+msgstr ""
+"Sərgi və tədbirlərdəki söhbətləri qiymətləndirilmiş potensial müştərilərə "
+"çevirin və maraq soyumadan əlaqə saxlayın."
+
+#: apps/marketing/views.py:36
+msgid "Exhibitor lead capture by QR"
+msgstr "QR ilə iştirakçı stendində müştəri toplama"
+
+#: apps/marketing/views.py:36
+msgid "Hot / warm / cold qualification"
+msgstr "İsti / ilıq / soyuq qiymətləndirmə"
+
+#: apps/marketing/views.py:37
+msgid "Pipeline, tasks and follow-up templates"
+msgstr "Satış mərhələləri, tapşırıqlar və izləmə şablonları"
+
+#: apps/marketing/views.py:39
+msgid ""
+"Give every machine and tool a QR profile. Staff scan to see its history or "
+"report a fault in seconds."
+msgstr ""
+"Hər maşın və alətə QR profil verin. İşçilər skan edərək saniyələr ərzində "
+"tarixçəyə baxır və ya nasazlığı bildirir."
+
+#: apps/marketing/views.py:41
+msgid "QR profile for every asset"
+msgstr "Hər aktiv üçün QR profil"
+
+#: apps/marketing/views.py:41
+msgid "Fault reporting from a scan"
+msgstr "Skanla nasazlıq bildirişi"
+
+#: apps/marketing/views.py:42
+msgid "Maintenance history and locations"
+msgstr "Texniki xidmət tarixçəsi və yerləşmə"
+
+#: apps/marketing/views.py:43 apps/subscriptions/features.py:27
+msgid "Qrumy Intelligence"
+msgstr "Qrumy Intelligence"
+
+#: apps/marketing/views.py:44
+msgid "AI summaries and recommendations across feedback, leads and assets."
+msgstr ""
+"Rəylər, potensial müştərilər və aktivlər üzrə süni intellekt xülasələri və "
+"tövsiyələri."
+
+#: apps/marketing/views.py:45
+msgid "Feedback themes and sentiment"
+msgstr "Rəy mövzuları və əhval-ruhiyyə"
+
+#: apps/marketing/views.py:45
+msgid "Lead summaries"
+msgstr "Potensial müştəri xülasələri"
+
+#: apps/marketing/views.py:46
+msgid "Natural-language reports"
+msgstr "Təbii dildə hesabatlar"
+
+#: apps/marketing/views.py:47
+msgid "Qrumy Agency"
+msgstr "Qrumy Agency"
+
+#: apps/marketing/views.py:48
+msgid ""
+"Manage many client organizations from one workspace with client reports."
+msgstr ""
+"Çoxsaylı müştəri təşkilatlarını bir iş sahəsindən idarə edin və müştəri "
+"hesabatları hazırlayın."
+
+#: apps/marketing/views.py:49
+msgid "Client workspaces"
+msgstr "Müştəri iş sahələri"
+
+#: apps/marketing/views.py:49
+msgid "Client reporting"
+msgstr "Müştəri hesabatları"
+
+#: apps/marketing/views.py:49
+msgid "White-label options"
+msgstr "Öz brendinizlə istifadə imkanı"
+
+#: apps/marketing/views.py:72
+msgid "What is Qrumy?"
+msgstr "Qrumy nədir?"
+
+#: apps/marketing/views.py:73
+msgid ""
+"Qrumy is one platform for QR-powered business tools: QR code management, "
+"customer surveys, asset and equipment tracking, and event lead capture, with "
+"shared teams, permissions and analytics."
+msgstr ""
+"Qrumy QR əsaslı biznes alətləri üçün vahid platformadır: QR kodların idarə "
+"edilməsi, müştəri sorğuları, aktiv və avadanlıqların izlənməsi, tədbirlərdə "
+"potensial müştəri toplanması — ortaq komanda, icazələr və analitika ilə."
+
+#: apps/marketing/views.py:76
+msgid "Is Qrumy really free?"
+msgstr "Qrumy həqiqətən pulsuzdur?"
+
+#: apps/marketing/views.py:77
+msgid ""
+"Yes. During the beta every released feature is free, with fair-use limits. "
+"Paid plans will come later and existing users will be informed well in "
+"advance."
+msgstr ""
+"Bəli. Beta dövründə buraxılan bütün funksiyalar ədalətli istifadə limitləri "
+"ilə pulsuzdur. Ödənişli planlar sonra gələcək və mövcud istifadəçilərə xeyli "
+"əvvəlcədən məlumat veriləcək."
+
+#: apps/marketing/views.py:79
+msgid "Which products are available today?"
+msgstr "Hazırda hansı məhsullar mövcuddur?"
+
+#: apps/marketing/views.py:80
+msgid ""
+"QR Management, Surveys & Feedback, Qrumy Card, Digital Menu, Event Lead "
+"Capture and Asset Management are available now. Qrumy Intelligence (AI) and "
+"the Agency workspace come later; each product is marked as available on this "
+"page once it is released."
+msgstr ""
+"QR idarəetmə, Sorğular və rəylər, Qrumy Card, Rəqəmsal Menyu, Tədbirlərdə "
+"müştəri toplama və Aktivlərin idarə edilməsi artıq mövcuddur. Qrumy "
+"Intelligence (Süni intellekt) və Agentlik iş sahəsi sonra gələcək; hər məhsul"
+" buraxıldıqda bu səhifədə mövcud kimi qeyd olunur."
+
+#: apps/marketing/views.py:83
+msgid "What is a dynamic QR code?"
+msgstr "Dinamik QR kod nədir?"
+
+#: apps/marketing/views.py:84
+msgid ""
+"A dynamic QR code points to a short Qrumy link, so you can change where it "
+"leads after printing and see scan statistics. A static QR code stores the "
+"content directly and cannot be changed or tracked."
+msgstr ""
+"Dinamik QR kod qısa Qrumy linkinə yönləndirir, ona görə çapdan sonra da onun "
+"hara apardığını dəyişə və skan statistikasını görə bilərsiniz. Statik QR kod "
+"məzmunu birbaşa özündə saxlayır, dəyişdirilə və izlənilə bilməz."
+
+#: apps/marketing/views.py:87
+msgid "Can I use Qrumy with my team?"
+msgstr "Qrumy-dən komandamla istifadə edə bilərəmmi?"
+
+#: apps/marketing/views.py:88
+msgid ""
+"Yes. Invite colleagues to your organization and give each person a role — "
+"Owner, Admin, Manager, Member or Viewer. Each organization's data is private "
+"to that organization."
+msgstr ""
+"Bəli. Həmkarlarınızı təşkilatınıza dəvət edin və hər birinə rol verin — "
+"Sahib, Admin, Menecer, Üzv və ya İzləyici. Hər təşkilatın məlumatları yalnız "
+"həmin təşkilata məxsusdur."
+
+#: apps/marketing/views.py:90
+msgid "Which languages is Qrumy available in?"
+msgstr "Qrumy hansı dillərdə mövcuddur?"
+
+#: apps/marketing/views.py:91
+msgid ""
+"The website and public pages are available in English, Azerbaijani, Russian, "
+"Turkish and German. The dashboard is fully translated into English and "
+"Azerbaijani. You can switch the language at any time."
+msgstr ""
+"Sayt və ictimai səhifələr ingilis, Azərbaycan, rus, türk və alman dillərində "
+"mövcuddur. İdarə paneli ingilis və Azərbaycan dillərinə tam tərcümə olunub. "
+"Dili istənilən vaxt dəyişə bilərsiniz."
+
+#: apps/marketing/views.py:119
+msgid "Free static QR code generator, no signup"
+msgstr "Pulsuz statik QR kod generatoru, qeydiyyatsız"
+
+#: apps/marketing/views.py:151 apps/marketing/views.py:205
+#: apps/marketing/views.py:297
+msgid "Home"
+msgstr "Ana səhifə"
 
 #: apps/menus/forms.py:20
 msgid "e.g. Main menu"
@@ -5121,8 +5208,8 @@ msgstr "Nümunə kateqoriyalar əlavə et"
 #: apps/menus/templates/menus/create.html:13
 msgid "Hot drinks, Main dishes and Desserts — rename or delete them any time."
 msgstr ""
-"İsti içkilər, Əsas yeməklər və Desertlər — istənilən vaxt adını dəyişin və "
-"ya silin."
+"İsti içkilər, Əsas yeməklər və Desertlər — istənilən vaxt adını dəyişin və ya"
+" silin."
 
 #: apps/menus/templates/menus/create.html:14
 msgid "Create menu"
@@ -5215,8 +5302,8 @@ msgstr "Rəqəmsal menyunuzu yaradın"
 
 #: apps/menus/templates/menus/list.html:31
 msgid ""
-"Guests scan the QR code on the table and see your menu with photos and "
-"prices on their phone. Change prices or mark items as sold out in seconds."
+"Guests scan the QR code on the table and see your menu with photos and prices"
+" on their phone. Change prices or mark items as sold out in seconds."
 msgstr ""
 "Qonaqlar masadakı QR kodu skan edir və menyunuzu foto və qiymətlərlə "
 "telefonda görür. Qiymətləri dəyişin və ya məhsulları saniyələr içində bitib "
@@ -5658,8 +5745,8 @@ msgstr "Bu dəvət artıq etibarlı deyil."
 msgid ""
 "This invitation was sent to %(email)s. Sign in with that email to accept it."
 msgstr ""
-"Bu dəvət %(email)s ünvanına göndərilib. Qəbul etmək üçün həmin e-poçtla "
-"daxil olun."
+"Bu dəvət %(email)s ünvanına göndərilib. Qəbul etmək üçün həmin e-poçtla daxil"
+" olun."
 
 #: apps/organizations/services.py:131
 msgid "This organization is not available."
@@ -5788,8 +5875,8 @@ msgstr "Addım 1/1"
 
 #: apps/organizations/templates/organizations/create.html:7
 msgid ""
-"An organization is your company's private workspace. You can invite your "
-"team and add more details later."
+"An organization is your company's private workspace. You can invite your team"
+" and add more details later."
 msgstr ""
 "Təşkilat şirkətinizin şəxsi iş sahəsidir. Komandanızı dəvət edə və "
 "təfərrüatları sonra əlavə edə bilərsiniz."
@@ -5872,8 +5959,8 @@ msgstr "Dəvəti qəbul et"
 #: apps/organizations/templates/organizations/email/invitation.txt:6
 #, python-format
 msgid ""
-"This link expires in %(days)s days. If you weren't expecting this email, you"
-" can ignore it."
+"This link expires in %(days)s days. If you weren't expecting this email, you "
+"can ignore it."
 msgstr ""
 "Bu linkin müddəti %(days)s gündən sonra bitir. Bu məktubu gözləmirdinizsə, "
 "ona məhəl qoymaya bilərsiniz."
@@ -5899,8 +5986,8 @@ msgstr "Komanda üzvü"
 #: apps/organizations/templates/organizations/invitation_accept.html:8
 #, python-format
 msgid ""
-"%(inviter)s invited <strong class=\"text-ink\">%(email)s</strong> to join as"
-" <strong class=\"text-ink\">%(role)s</strong>."
+"%(inviter)s invited <strong class=\"text-ink\">%(email)s</strong> to join as "
+"<strong class=\"text-ink\">%(role)s</strong>."
 msgstr ""
 "%(inviter)s <strong class=\"text-ink\">%(email)s</strong> ünvanını <strong "
 "class=\"text-ink\">%(role)s</strong> kimi qoşulmağa dəvət etdi."
@@ -6191,8 +6278,8 @@ msgid ""
 "Use a dark code color on a light background — many scanners cannot read "
 "inverted codes."
 msgstr ""
-"Açıq fonda tünd kod rəngi istifadə edin — bir çox skaner tərs rəngli kodları"
-" oxuya bilmir."
+"Açıq fonda tünd kod rəngi istifadə edin — bir çox skaner tərs rəngli kodları "
+"oxuya bilmir."
 
 #: apps/qr_management/engine/verify.py:37
 msgid "Increase the contrast between the code colors and the background."
@@ -6452,8 +6539,8 @@ msgstr ""
 
 #: apps/qr_management/services.py:50
 msgid ""
-"This design cannot be scanned reliably. Increase the contrast, make the logo"
-" smaller or choose simpler shapes."
+"This design cannot be scanned reliably. Increase the contrast, make the logo "
+"smaller or choose simpler shapes."
 msgstr ""
 "Bu dizayn etibarlı şəkildə skan olunmur. Kontrastı artırın, loqonu kiçildin "
 "və ya daha sadə formalar seçin."
@@ -6581,8 +6668,8 @@ msgstr "CSV-dən toplu yaratma"
 msgid ""
 "Create many dynamic website QR codes at once. You can edit each one later."
 msgstr ""
-"Bir dəfəyə çoxlu dinamik veb sayt QR kodu yaradın. Hər birini sonradan "
-"dəyişə bilərsiniz."
+"Bir dəfəyə çoxlu dinamik veb sayt QR kodu yaradın. Hər birini sonradan dəyişə"
+" bilərsiniz."
 
 #: apps/qr_management/templates/qr_management/bulk.html:9
 msgid "Bulk creation is not included in your current plan."
@@ -6619,8 +6706,8 @@ msgid ""
 "UTF-8 CSV, up to %(max_rows)s rows. All rows are checked first; if any row "
 "has an error, nothing is created."
 msgstr ""
-"UTF-8 CSV, ən çox %(max_rows)s sətir. Əvvəlcə bütün sətirlər yoxlanılır; hər"
-" hansı sətirdə xəta olarsa, heç nə yaradılmır."
+"UTF-8 CSV, ən çox %(max_rows)s sətir. Əvvəlcə bütün sətirlər yoxlanılır; hər "
+"hansı sətirdə xəta olarsa, heç nə yaradılmır."
 
 #: apps/qr_management/templates/qr_management/bulk.html:32
 msgid "Download template"
@@ -6664,8 +6751,8 @@ msgstr "Aktivləşdir"
 
 #: apps/qr_management/templates/qr_management/detail.html:23
 msgid ""
-"Delete this QR code? Printed copies will stop working and the short link "
-"will never be reused."
+"Delete this QR code? Printed copies will stop working and the short link will"
+" never be reused."
 msgstr ""
 "Bu QR kod silinsin? Çap olunmuş nüsxələr işləməyəcək və qısa link bir daha "
 "istifadə olunmayacaq."
@@ -6676,8 +6763,8 @@ msgstr "Bu QR kod silinsin?"
 
 #: apps/qr_management/templates/qr_management/detail.html:31
 msgid ""
-"This QR code was suspended by Qrumy because its destination breaks our "
-"rules. Scans show a 'disabled' page. Contact support if you think this is a "
+"This QR code was suspended by Qrumy because its destination breaks our rules."
+" Scans show a 'disabled' page. Contact support if you think this is a "
 "mistake."
 msgstr ""
 "Bu QR kod yönləndirdiyi ünvan qaydalarımızı pozduğu üçün Qrumy tərəfindən "
@@ -6698,8 +6785,7 @@ msgstr "Linki kopyala"
 
 #: apps/qr_management/templates/qr_management/detail.html:58
 msgid "Add ?utm_source=flyer to track where scans come from."
-msgstr ""
-"Skanların haradan gəldiyini izləmək üçün ?utm_source=flyer əlavə edin."
+msgstr "Skanların haradan gəldiyini izləmək üçün ?utm_source=flyer əlavə edin."
 
 #: apps/qr_management/templates/qr_management/detail.html:62
 msgid "Opens"
@@ -6727,12 +6813,12 @@ msgstr "Statik kod — analitika yoxdur"
 
 #: apps/qr_management/templates/qr_management/detail.html:96
 msgid ""
-"The content is stored directly in the pattern, so scans don't reach Qrumy "
-"and can't be counted or redirected. Create a dynamic code to edit it after "
+"The content is stored directly in the pattern, so scans don't reach Qrumy and"
+" can't be counted or redirected. Create a dynamic code to edit it after "
 "printing and see scan statistics."
 msgstr ""
-"Məzmun birbaşa naxışın içində saxlanılır, ona görə skanlar Qrumy-yə çatmır "
-"və sayıla və ya yönləndirilə bilmir. Çapdan sonra dəyişmək və skan "
+"Məzmun birbaşa naxışın içində saxlanılır, ona görə skanlar Qrumy-yə çatmır və"
+" sayıla və ya yönləndirilə bilmir. Çapdan sonra dəyişmək və skan "
 "statistikasını görmək üçün dinamik kod yaradın."
 
 #: apps/qr_management/templates/qr_management/form.html:3
@@ -7710,8 +7796,8 @@ msgstr "əsas rəng"
 #: apps/surveys/models.py:41
 msgid "Shown on the survey page. Defaults to your organization logo."
 msgstr ""
-"Sorğu səhifəsində göstərilir. Standart olaraq təşkilatınızın loqosu istifadə"
-" olunur."
+"Sorğu səhifəsində göstərilir. Standart olaraq təşkilatınızın loqosu istifadə "
+"olunur."
 
 #: apps/surveys/models.py:43
 msgid "thank-you title"
@@ -7884,8 +7970,7 @@ msgstr "Uzun mətn"
 
 #: apps/surveys/qtypes.py:134
 msgid "How likely are you to recommend us to a friend or colleague?"
-msgstr ""
-"Bizi dostunuza və ya həmkarınıza tövsiyə etmə ehtimalınız nə qədərdir?"
+msgstr "Bizi dostunuza və ya həmkarınıza tövsiyə etmə ehtimalınız nə qədərdir?"
 
 #: apps/surveys/qtypes.py:135
 msgid "How satisfied are you with your experience?"
@@ -8324,8 +8409,8 @@ msgstr "Əlaqə məlumatları və məxfilik"
 
 #: apps/surveys/templates/surveys/settings.html:26
 msgid ""
-"Qrumy never stores respondents' IP addresses. Contact details are only saved"
-" when the person gives consent."
+"Qrumy never stores respondents' IP addresses. Contact details are only saved "
+"when the person gives consent."
 msgstr ""
 "Qrumy cavab verənlərin IP ünvanlarını heç vaxt saxlamır. Əlaqə məlumatları "
 "yalnız şəxs razılıq verdikdə saxlanılır."
@@ -8463,6 +8548,18 @@ msgstr "İngilis dili"
 msgid "Azerbaijani"
 msgstr "Azərbaycan dili"
 
+#: config/settings/base.py:185
+msgid "Russian"
+msgstr "Rus dili"
+
+#: config/settings/base.py:186
+msgid "Turkish"
+msgstr "Türk dili"
+
+#: config/settings/base.py:186
+msgid "German"
+msgstr "Alman dili"
+
 #: templates/403.html:3 templates/403.html:10
 msgid "Access denied"
 msgstr "Giriş qadağandır"
@@ -8561,8 +8658,8 @@ msgid ""
 "If you didn't ask for a password reset, you can ignore this email — your "
 "password stays the same."
 msgstr ""
-"Şifrə bərpası istəməmisinizsə, bu məktuba məhəl qoymaya bilərsiniz — "
-"şifrəniz dəyişməz qalır."
+"Şifrə bərpası istəməmisinizsə, bu məktuba məhəl qoymaya bilərsiniz — şifrəniz"
+" dəyişməz qalır."
 
 #: templates/account/email/unknown_account_message.html:4
 msgid "No Qrumy account for this email"
@@ -8609,12 +8706,12 @@ msgstr "Müştəri cəlbi qıfı, son 30 gün"
 #, python-format
 msgid ""
 "From search engines: %(s)s tool page views · Google sign-ups: %(g)s · PNG "
-"%(p)s / SVG %(v)s downloads · Upgrade and dynamic QR clicks: %(c)s · Pricing"
-" views: %(pr)s"
+"%(p)s / SVG %(v)s downloads · Upgrade and dynamic QR clicks: %(c)s · Pricing "
+"views: %(pr)s"
 msgstr ""
 "Axtarış sistemlərindən: %(s)s alət səhifəsi baxışı · Google ilə qeydiyyat: "
-"%(g)s · PNG %(p)s / SVG %(v)s yükləmə · Plan və dinamik QR klikləri: %(c)s ·"
-" Qiymətlər baxışı: %(pr)s"
+"%(g)s · PNG %(p)s / SVG %(v)s yükləmə · Plan və dinamik QR klikləri: %(c)s · "
+"Qiymətlər baxışı: %(pr)s"
 
 #: templates/admin/index.html:58
 msgid ""
@@ -8673,9 +8770,9 @@ msgid ""
 "Counts by QR type start from the day this report was added. Homepage visits "
 "are not counted, only free tool page views."
 msgstr ""
-"Kukisiz və şəxsi məlumatsız anonim sayğaclar. Botlar sayılmır. QR növünə "
-"görə saylar bu hesabatın əlavə edildiyi gündən başlayır. Ana səhifə "
-"ziyarətləri sayılmır, yalnız pulsuz alət səhifələrinə baxışlar."
+"Kukisiz və şəxsi məlumatsız anonim sayğaclar. Botlar sayılmır. QR növünə görə"
+" saylar bu hesabatın əlavə edildiyi gündən başlayır. Ana səhifə ziyarətləri "
+"sayılmır, yalnız pulsuz alət səhifələrinə baxışlar."
 
 #: templates/base.html:8
 msgid ""
@@ -8683,14 +8780,13 @@ msgid ""
 "customer feedback, asset tracking and event lead capture in one platform."
 msgstr ""
 "Qrumy — daha ağıllı biznes əməliyyatları üçün QR texnologiyası: QR kodlar, "
-"müştəri rəyləri, aktiv izləmə və tədbirlərdə müştəri toplama bir "
-"platformada."
+"müştəri rəyləri, aktiv izləmə və tədbirlərdə müştəri toplama bir platformada."
 
 #: templates/components/user_menu.html:3
 msgid "Account menu"
 msgstr "Hesab menyusu"
 
-#: templates/layouts/account.html:14 templates/layouts/marketing.html:92
+#: templates/layouts/account.html:14 templates/layouts/marketing.html:93
 msgid "Account"
 msgstr "Hesab"
 
@@ -8748,12 +8844,12 @@ msgid "QR Generator"
 msgstr "QR Generator"
 
 #: templates/layouts/marketing.html:32 templates/layouts/marketing.html:53
-#: templates/layouts/marketing.html:87
+#: templates/layouts/marketing.html:88
 msgid "FAQ"
 msgstr "Tez-tez verilən suallar"
 
 #: templates/layouts/marketing.html:40 templates/layouts/marketing.html:59
-#: templates/layouts/marketing.html:94
+#: templates/layouts/marketing.html:95
 msgid "Sign in"
 msgstr "Daxil ol"
 
@@ -8761,11 +8857,11 @@ msgstr "Daxil ol"
 msgid "Product"
 msgstr "Məhsul"
 
-#: templates/layouts/marketing.html:95
+#: templates/layouts/marketing.html:96
 msgid "Create account"
 msgstr "Hesab yarat"
 
-#: templates/layouts/marketing.html:102
+#: templates/layouts/marketing.html:103
 msgid "Free beta — features are released step by step."
 msgstr "Pulsuz beta — funksiyalar mərhələ-mərhələ buraxılır."
 
@@ -8780,8 +8876,18 @@ msgstr "Google ilə davam et"
 #: templates/socialaccount/snippets/login.html:16
 #, python-format
 msgid ""
-"By continuing with Google you agree to the <a href=\"%(terms_url)s\">Terms "
-"of Service</a> and <a href=\"%(privacy_url)s\">Privacy Policy</a>."
+"By continuing with Google you agree to the <a href=\"%(terms_url)s\">Terms of"
+" Service</a> and <a href=\"%(privacy_url)s\">Privacy Policy</a>."
 msgstr ""
 "Google ilə davam etməklə <a href=\"%(terms_url)s\">İstifadə Şərtləri</a> və "
 "<a href=\"%(privacy_url)s\">Məxfilik Siyasəti</a> ilə razılaşırsınız."
+
+#~ msgid "Is Qrumy available in Azerbaijani?"
+#~ msgstr "Qrumy azərbaycan dilində mövcuddurmu?"
+
+#~ msgid ""
+#~ "Yes. Qrumy is available in English and Azerbaijani. You can switch the "
+#~ "language at any time."
+#~ msgstr ""
+#~ "Bəli. Qrumy ingilis və azərbaycan dillərində mövcuddur. Dili istənilən vaxt "
+#~ "dəyişə bilərsiniz."

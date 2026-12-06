@@ -1,0 +1,27 @@
+title: Restoran üçün QR kod menyunu necə yaratmalı
+slug: restoran-ucun-qr-kod-menyu
+excerpt: QR menyu qonaqlara yeməkləri və qiymətləri öz telefonlarında göstərir, sizə isə heç bir səhifəni yenidən çap etmədən saniyələr içində dəyişiklik etməyə imkan verir.
+keywords: qr kod menyu, restoran qr menyu, rəqəmsal menyu
+---
+Çap olunmuş menyu qiymət dəyişən və ya yemək bitən kimi köhnəlir. QR kod menyu bu problemi həll edir: qonaq masadakı kodu skan edir və aktual menyunu telefonunun brauzerində açır, heç bir tətbiq quraşdırmağa ehtiyac yoxdur.
+
+## Yaxşı QR menyuda nə olmalıdır
+- **Kateqoriyalar**: qəlyanaltılar, əsas yeməklər, desertlər və içkilər. Qonaq axtardığını tez tapır.
+- **Şəkillər və qısa təsvirlər**: daha çox satmaq istədiyiniz yeməklər üçün.
+- **Bir yerdən yenilənən qiymətlər**: dəyişiklik bütün masalarda dərhal görünür.
+- **Sürətli səhifə**: köhnə telefonlarda və zəif Wi-Fi-da da rahat açılır.
+
+## Addım-addım
+1. [Qrumy rəqəmsal menyu](/az/digital-menu/) redaktorunda menyunu yaradın: kateqoriyaları, yeməkləri, şəkilləri və qiymətləri əlavə edin.
+2. Onun üçün **dinamik QR kod** yaradın. Kod qısa linkə yönləndirir, ona görə menyunu sonradan çap olunmuş kodu dəyişmədən yeniləyə bilərsiniz.
+3. Kodu PNG və ya SVG kimi yükləyin və masa kartlarına, stikerlərə və ya vitrinə çap edin.
+4. Menyunu istədiyiniz vaxt yeniləyin. Çap olunmuş kodlar işləməyə davam edir.
+
+## Restoranlar üçün məsləhətlər
+- Kodu ən azı 3 sm enində çap edin və arxa fonu açıq rəngdə saxlayın.
+- Yanına "Menyu üçün skan edin" kimi qısa yazı əlavə edin.
+- Kağız menyu istəyən qonaqlar üçün bir-iki çap nüsxəsi saxlayın.
+- Menyunun sonuna rəy linki qoyun. Qısa [QR sorğu](/az/qr-code-survey/) qonaqların fikrini onlar ictimai rəy yazmazdan əvvəl öyrənməyə kömək edir.
+
+## Statik, yoxsa dinamik?
+PDF linki saxlayan statik QR kodu çapdan sonra dəyişmək olmur. Dinamik kodu isə dəyişmək olur, üstəlik neçə nəfərin nə vaxt skan etdiyini də göstərir. Menyu üçün demək olar ki, həmişə dinamik kod daha yaxşı seçimdir. Ətraflı: [statik və dinamik QR kod](/az/blog/statik-ve-dinamik-qr-kod/).

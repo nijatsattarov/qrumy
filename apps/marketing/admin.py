@@ -25,8 +25,8 @@ class PostImageInline(TabularInline):
 @admin.register(Post)
 class PostAdmin(ModelAdmin):
     list_display = ("title", "language", "state", "published_at", "updated_at")
-    list_filter = ("language",)
-    search_fields = ("title", "excerpt", "body")
+    list_filter = ("language", "translation_group")
+    search_fields = ("title", "excerpt", "body", "translation_group")
     prepopulated_fields = {"slug": ("title",)}
     inlines = [PostImageInline]
     actions = ["publish_now", "unpublish"]
@@ -35,7 +35,7 @@ class PostAdmin(ModelAdmin):
         (None, {"fields": ("language", "title", "slug", "excerpt", "body")}),
         (_("SEO"), {"fields": ("seo_title", "meta_description", "keywords")}),
         (_("Cover"), {"fields": ("cover", "cover_alt")}),
-        (_("Publishing"), {"fields": ("author_name", "published_at")}),
+        (_("Publishing"), {"fields": ("author_name", "translation_group", "published_at")}),
     )
 
     @display(description=_("Status"), label={_("Published"): "success",

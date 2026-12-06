@@ -115,9 +115,13 @@ To change them, open the admin → **Accounts → Legal documents**:
 
 ## 9. Blog
 Write posts in the admin → **Marketing → Blog posts**. Each post is written in one language
-(English or Azerbaijani) and appears at `/blog/<slug>/` or `/az/blog/<slug>/`. Leave
+(English, Azerbaijani, Russian, Turkish or German; give translations the same "translation
+group") and appears at `/blog/<slug>/` or `/az/blog/<slug>/`. Leave
 "published at" empty for a draft, set a future time to schedule. To put an image inside the
 text, upload it under "Images for the text", save, and paste the line shown into the text.
+
+Migration `marketing.0013` adds 36 articles as **drafts** (not visible) with cover images;
+review them and use the "Publish now" action. It never edits existing posts.
 
 ## 9a. Contact page
 `/contact/` and `/az/contact/`. Edit the texts and details in the admin → **Marketinq →

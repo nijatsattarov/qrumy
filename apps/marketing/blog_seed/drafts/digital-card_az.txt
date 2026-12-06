@@ -1,0 +1,27 @@
+title: Rəqəmsal vizit kart: necə işləyir və komandalar niyə keçir
+slug: reqemsal-vizit-kart-beledcisi
+excerpt: Rəqəmsal vizit kart əlaqə məlumatlarınızı, linklərinizi və şəklinizi bir skanla paylaşır, telefonun kontaktlarına birbaşa yazılır və heç vaxt bitmir.
+keywords: rəqəmsal vizit kart, qr vizit kart, vcard qr kod
+---
+Kağız vizit kartlar itir, sərgidən əvvəl bitir və kimsə telefon nömrəsini dəyişəndə köhnəlir. Rəqəmsal vizit kart məlumatlarınızın olduğu kiçik veb səhifədir və QR kod və ya link ilə paylaşılır.
+
+## Necə işləyir
+1. Adınız, vəzifəniz, şəkliniz, telefonunuz, e-poçtunuz, saytınız, ünvanınız və sosial şəbəkələrinizlə kart yaradırsınız.
+2. Qrumy karta QR kod və qısa link verir.
+3. Tanış olduğunuz şəxs kodu telefon kamerası ilə skan edir. Kart brauzerdə açılır, tətbiq lazım deyil.
+4. **Kontaktı yadda saxla** düyməsinə bir toxunuşla siz onun telefon kitabçasına əlavə olunursunuz.
+
+## Komandalar niyə rəqəmsal kartdan istifadə edir
+- **Həmişə aktual**: telefon nömrəsini və ya vəzifəni bir dəfə dəyişin, bütün paylaşılmış kartlarda yeni məlumat görünür.
+- **Vahid brend**: şablon və rənglərinizi seçin, bütün komanda üçün istifadə edin.
+- **Ölçülə bilən**: kartın neçə dəfə baxıldığını, kontaktın saxlanıldığını və ya linkə klik edildiyini görün.
+- **Yenidən çap yoxdur**: yeni işçi bir neçə dəqiqəyə kart alır.
+
+## Kartın QR kodunu harada yerləşdirməli
+- Hələ də kağız kart paylayırsınızsa, onun arxa tərəfində.
+- E-poçt imzanızda və noutbukunuzdakı stikerdə.
+- Sərgi bəycinizdə və ya stendinizdə.
+- Telefonun kilid ekranında, şəxsən göstərmək üçün.
+
+## vCard QR kod, yoxsa rəqəmsal kart?
+[vCard QR kod](/az/vcard-qr-code-generator/) əlaqə məlumatlarını kodun özündə saxlayır. Pulsuzdur və internetsiz işləyir, amma çapdan sonra dəyişmək olmur, şəkil, link və statistika yoxdur. [Rəqəmsal vizit kartı](/az/digital-business-card/) istənilən vaxt redaktə etmək olur və daha çox məlumat göstərir. Çoxları hər ikisindən istifadə edir.

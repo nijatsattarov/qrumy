@@ -1,0 +1,25 @@
+title: Tədbirlərdə QR kod ilə lid toplamaq və izləmək
+slug: tedbirlerde-qr-ile-lid-toplama
+excerpt: Sərgidə söhbətə başlamaq asandır, onu itirmək də. QR əsaslı proses stenddə kontaktları toplayır və hər lidin izlənilməsini təmin edir.
+keywords: tədbirdə lid toplama, sərgi lidləri, qr kod lid forması
+---
+Gərgin sərgidən sonra komandaların çoxu bir qalaq vizit kart, telefonda bir neçə qeyd və ilk kimə zəng etmək lazım olduğu barədə heç bir aydın fikir olmadan qayıdır. Lidlər bir neçə günə soyuyur. Sadə QR prosesi bunu həll edir.
+
+## Stenddə
+1. QR kodu stendinizə, broşürlərə və əməkdaşların bəyclərinə çap edin.
+2. Ziyarətçilər onu skan edir və öz telefonlarında qısa formada əlaqə məlumatlarını qoyur. Tətbiq və ya bəyc skaneri lazım deyil.
+3. Əməkdaşlarınız qısa qeyd və qiymət əlavə edir: **isti**, **ilıq** və ya **soyuq**.
+
+## Formada nə soruşmalı
+Qısa saxlayın. Ad, şirkət, e-poçt və ya telefon və qiymətləndirməyə kömək edən bir-iki sual: "Nə ilə maraqlanırsınız?", "Qərarı nə vaxt verməyi planlaşdırırsınız?". Hər əlavə sahə formanı tamamlayanların sayını azaldır.
+
+## Tədbirdən sonra
+- Söhbət hələ təzə ikən, 48 saat ərzində **isti** lidlərdən başlayın.
+- Hər lidi bir həmkara təyin edin və son tarixli tapşırıq yaradın.
+- İlk məktub üçün izləmə şablonlarından istifadə edin, sonra bir-iki sətri fərdiləşdirin.
+- Hər lidi sadə satış mərhələlərində izləyin: yeni, əlaqə saxlanılıb, qazanılıb və ya itirilib.
+
+## Tədbiri ölçün
+Neçə lid topladığınızı, neçəsinin isti olduğunu və neçəsinin görüşə və ya satışa çevrildiyini sayın. Növbəti dəfə hansı tədbirin stendə dəydiyini biləcəksiniz.
+
+Qrumy-nin [tədbirlərdə lid toplama](/az/event-lead-capture/) modulu bütün bunları bir yerdə edir: QR lid formaları, qiymətləndirmə, satış mərhələləri, tapşırıqlar və izləmə şablonları. Beta dövründə pulsuzdur.

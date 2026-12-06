@@ -80,4 +80,7 @@ def contact(request):
 
     meta = seo.page_meta(request, "contact", title=page.title,
                          description=page.intro[:160] or _("Contact the Qrumy team."))
+    meta["languages"] = seo.contact_languages()
+    if page.language != translation.get_language():
+        meta["noindex"] = True
     return render(request, "marketing/contact.html", {"page": page, "form": form, "seo": meta})

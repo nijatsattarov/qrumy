@@ -161,6 +161,15 @@ def defaults_for(page: str, language: str | None = None) -> dict:
                 return {}
             c = content(tool, language)
             return {"title": c["title"], "description": c["description"], "h1": c["h1"]}
+        if page.startswith("product:"):
+            from .seo_products import PRODUCTS_BY_SLUG
+            from .seo_products import content as product_content
+
+            product = PRODUCTS_BY_SLUG.get(page[8:])
+            if product is None:
+                return {}
+            c = product_content(product, language)
+            return {"title": c["title"], "description": c["description"], "h1": c["h1"]}
         texts = {
             "home": (_("Free QR Code Generator – Create & Download QR Codes | Qrumy"),
                      _("Create free QR codes for URLs, WiFi, email, phone, WhatsApp and more. "
@@ -196,6 +205,35 @@ SEO_PAGES = ["home", "pricing", "blog", "contact", "terms", "privacy"]
 
 
 def all_page_keys() -> list[str]:
+    from .seo_products import PRODUCTS
     from .seo_tools import TOOLS
 
-    return SEO_PAGES + [f"tool:{t.slug}" for t in TOOLS]
+    return (SEO_PAGES + [f"tool:{t.slug}" for t in TOOLS]
+            + [f"product:{p.slug}" for p in PRODUCTS])
+
+
+def legal_languages(kind: str) -> list[str]:
+    """Languages with a published legal document of their own (no fallback)."""
+    from django.utils import timezone
+
+    from apps.accounts.legal import LegalDocument
+
+    have = set(LegalDocument.objects.filter(kind=kind, published_at__lte=timezone.now())
+               .values_list("language", flat=True))
+    return [code for code, _n in settings.LANGUAGES if code in have]
+
+
+def contact_languages() -> list[str]:
+    """Languages whose contact page is written in that language."""
+    from .models import ContactPage
+
+    have = set(ContactPage.objects.values_list("language", flat=True))
+    return [code for code, _n in settings.LANGUAGES if code in have]
+
+
+def blog_languages() -> list[str]:
+    """Languages that have at least one published post (their blog list is worth indexing)."""
+    from .models import Post
+
+    have = set(Post.objects.published().values_list("language", flat=True))
+    return [code for code, _n in settings.LANGUAGES if code in have]

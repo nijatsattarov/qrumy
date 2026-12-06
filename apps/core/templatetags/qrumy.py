@@ -100,3 +100,21 @@ def bar_chart(values, labels=None, height=96, color="#4F7CFF"):
     return mark_safe(  # noqa: S308 — numbers and escaped titles only
         f'<svg viewBox="0 0 {total} {height}" preserveAspectRatio="none" class="h-24 w-full" '
         f'role="img" aria-hidden="true">{"".join(bars)}</svg>')
+
+
+@register.filter
+def lang_name(code: str) -> str:
+    """A language's name in that language (Azərbaycanca, Русский, Türkçe…)."""
+    from django.conf import settings
+
+    return settings.LANGUAGE_NATIVE_NAMES.get(code, code)
+
+
+@register.simple_tag
+def og_locales(current: str):
+    """(locale of the page, [locales of the other languages]) for Open Graph."""
+    from django.conf import settings
+
+    loc = settings.OG_LOCALES
+    return {"current": loc.get(current, "en_US"),
+            "alternates": [v for k, v in loc.items() if k != current]}
